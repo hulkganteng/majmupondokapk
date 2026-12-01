@@ -24,7 +24,9 @@ jobs:
         uses: gradle/actions/setup-gradle@v4
 
       - name: Run internal debug unit tests
-        run: ./gradlew testInternalDebugUnitTest
+        run: |
+          chmod +x gradlew
+          ./gradlew testInternalDebugUnitTest
 
       - name: Build Internal Release APK
         run: ./gradlew assembleInternalRelease

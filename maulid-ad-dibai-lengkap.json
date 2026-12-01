@@ -1,0 +1,920 @@
+{
+  "metadata": {
+    "judul": "Maulid Ad-Diba'i — Teks Lengkap",
+    "tanggal_scrape": "2026-12-01",
+    "bahasa": [
+      "Arab",
+      "Latin (Ad-Diba'i)",
+      "Indonesia (terjemahan)"
+    ],
+    "sumber_utama": [
+      {
+        "maulid": "Ad-Diba'i",
+        "sumber": "NU Wajak — quran.nuwajak.or.id (layanan islami NU Wajak)",
+        "url": "https://quran.nuwajak.or.id/maulid?koleksi=maulid-dibai",
+        "catatan": "145 bait, tiap bait memuat Arab + Latin + arti Indonesia. Urutan dipertahankan persis seperti di sumber (sumber tidak memberi judul bagian, jadi disajikan sebagai satu rangkaian bernomor 1-145)."
+      }
+    ],
+    "sumber_pembanding": [
+      "Barisan.co — Bacaan Maulid Syaroful Anam Lengkap & Bacaan Maulid Diba Lengkap (https://barisan.co/bacaan-maulid-syaroful-anam-lengkap-teks-arab-dan-terjemah/ dan https://barisan.co/bacaan-maulid-diba-lengkap-teks-arab-dan-keutamaannya/)",
+      "RCTI+ / SINDOnews mengutip NU Online — Bacaan Maulid Syaroful Anam Lengkap Arab, Latin dan Artinya",
+      "iNews.id — Bacaan Maulid Ad Diba, Lengkap Teks Arab, Latin, Artinya serta Pdf",
+      "Kemenag Lektur — katalog kitab Maulid Syaroful Anam (72 hlm, terjemahan Hj. Mursyidah), https://lektur.kemenag.go.id/karyaulamanusantara/asset/uploads/files/Maulid%20Syaroful%20Anam.pdf",
+      "Archive.org — Maulid Ad-Diba'i edisi alKisah (PDF), https://dn790000.ca.archive.org/0/items/ebook_aswaja/maulid_ad_dibai_alkisah.pdf"
+    ],
+    "catatan_penting": [
+      "Syaroful Anam sering dicetak menyatu dengan Ad-Diba'i; keduanya disajikan terpisah di sini sesuai sumber masing-masing.",
+      "Penyebutan pengarang Syaroful Anam berbeda-beda di literatur (al-Hariri / Ibnu Jauzi / dinisbatkan kepada Ad-Diba'i); file ini memakai atribusi yang tercantum di sumber pembanding tanpa memutuskan perbedaan itu.",
+      "Teks Arab dipertahankan dengan harakat seperti di sumber; kemungkinan ada perbedaan kecil ejaan/harakat antar cetakan.",
+      "Isi kitab adalah domain publik (karya klasik abad ke-9/15 H); terjemahan Indonesia mengikuti sumber yang dikutip."
+    ],
+    "jumlah": {
+      "bait": 145
+    }
+  },
+  "maulid": {
+    "id": "ad-dibai",
+    "judul": "Maulid Ad-Diba'i",
+    "judul_arab": "مَوْلِدُ الدِّيْبَعِي",
+    "pengarang": "al-Imam al-Jalil as-Sayyid as-Syaikh Abu Muhammad Abdurrahman ad-Diba'i asy-Syaibani az-Zubaidi al-Hasani (866–944 H)",
+    "deskripsi": "Kitab maulid berisi syair, shalawat, hadis dan ayat Al-Qur'an tentang kelahiran Nabi Muhammad SAW dan gambaran pribadinya; sangat populer di pesantren dan majelis shalawat Indonesia.",
+    "bagian": [
+      {
+        "judul_arab": null,
+        "judul": "Teks lengkap (rangkaian 1–145, sesuai urutan sumber)",
+        "items": [
+          {
+            "no": 1,
+            "arab": "يَا رَبِّ صَلِّ عَلَى مُحَمَّدْ ۞ يَا رَبِّ صَلِّ عَلَيْهِ وَسَلِّمْ",
+            "latin": "Yâ rabbi shalli ‘alâ Muhammad · yâ rabbi shalli ‘alaihi wa sallim",
+            "terjemahan": "Ya Allah, limpahkanlah shalawat kepada Nabi Muhammad. Ya Allah, limpahkanlah shalawat dan salam kepadanya."
+          },
+          {
+            "no": 2,
+            "arab": "يَا رَبِّ بَلِّغْهُ الْوَسِيْلَةْ ۞ يَا رَبِّ خُصَّهٗ بِالْفَضِيْلَةْ",
+            "latin": "Yâ rabbi balligh-hul-wasîlah · yâ rabbi khushshahu bil-fadlîlah",
+            "terjemahan": "Ya Allah, sampaikanlah beliau kepada kedudukan wasilah. Ya Allah, khususkanlah beliau dengan keutamaan."
+          },
+          {
+            "no": 3,
+            "arab": "يَا رَبِّ وَارْضَ عَنِ الصَّحَابَةْ ۞ يَا رَبِّ وَارْضَ عَنِ السُّلَالَةْ",
+            "latin": "Yâ rabbi wardla ‘anish-shaḫâbah · yâ rabbi wardla ‘anis-sulâlah",
+            "terjemahan": "Ya Allah, anugerahkanlah keridaan kepada para sahabat. Ya Allah, anugerahkanlah keridaan kepada keturunannya."
+          },
+          {
+            "no": 4,
+            "arab": "يَا رَبِّ وَارْضَ عَنِ الْمَشَايِخْ ۞ يَا رَبِّ فَارْحَمْ وَالِدِيْنَا",
+            "latin": "Yâ rabbi wardla ‘anil-masyâyikh · yâ rabbi farḫam wâlidînâ",
+            "terjemahan": "Ya Allah, anugerahkanlah keridaan kepada para guru. Ya Allah, rahmatilah kedua orang tua kami."
+          },
+          {
+            "no": 5,
+            "arab": "يَا رَبِّ وَارْحَمْنَا جَمِيْعًا ۞ يَا رَبِّ وَارْحَمْ كُلَّ مُسْلِمْ",
+            "latin": "Yâ rabbi warḫamnâ jamî‘an · yâ rabbi warḫam kulla muslim",
+            "terjemahan": "Ya Allah, rahmatilah kami semua. Ya Allah, rahmatilah setiap muslim."
+          },
+          {
+            "no": 6,
+            "arab": "يَا رَبِّ وَاغْفِرْ لِكُلِّ مُذْنِبْ ۞ يَا رَبِّ لَا تَقْطَعْ رَجَانَا",
+            "latin": "Yâ rabbi waghfir likulli mudznib · yâ rabbi lâ taqtha‘ rajânâ",
+            "terjemahan": "Ya Allah, ampunilah setiap orang yang berdosa. Ya Allah, jangan putuskan harapan kami."
+          },
+          {
+            "no": 7,
+            "arab": "يَا رَبِّ يَا سَامِعْ دُعَانَا ۞ يَا رَبِّ بَلِّغْنَا نَزُوْرُهْ",
+            "latin": "Yâ rabbi yâ sâmi‘ du‘ânâ · yâ rabbi ballighnâ nazûruh",
+            "terjemahan": "Ya Allah, wahai Yang Maha Mendengar doa kami. Ya Allah, berilah kami kesempatan menziarahinya."
+          },
+          {
+            "no": 8,
+            "arab": "يَا رَبِّ تَغْشَانَا بِنُوْرِهْ ۞ يَا رَبِّ حِفْظَانَكْ وَأَمَانَكْ",
+            "latin": "Yâ rabbi taghsyânâ binûrih · yâ rabbi ḫifdhânak wa amânak",
+            "terjemahan": "Ya Allah, selimutilah kami dengan cahayanya. Ya Allah, kami mengharap penjagaan dan keamanan-Mu."
+          },
+          {
+            "no": 9,
+            "arab": "يَا رَبِّ وَاسْكِنَّا جِنَانَكْ ۞ يَا رَبِّ أَجِرْنَا مِنْ عَذَابِكْ",
+            "latin": "Yâ rabbi waskinnâ jinânak · yâ rabbi ajirnâ min ‘adzâbik",
+            "terjemahan": "Ya Allah, tempatkanlah kami di surga-Mu. Ya Allah, lindungilah kami dari siksa-Mu."
+          },
+          {
+            "no": 10,
+            "arab": "يَا رَبِّ وَارْزُقْنَا الشَّهَادَةْ ۞ يَا رَبِّ حِطْنَا بِالسَّعَادَةْ",
+            "latin": "Yâ rabbi warzuqnâsy-syahâdah · yâ rabbi ḫithnâ bis-sa‘âdah",
+            "terjemahan": "Ya Allah, karuniakanlah kepada kami mati syahid. Ya Allah, liputilah kami dengan kebahagiaan."
+          },
+          {
+            "no": 11,
+            "arab": "يَا رَبِّ وَأَصْلِحْ كُلَّ مُصْلِحْ ۞ يَا رَبِّ وَاكْفِ كُلَّ مُؤْذِيْ",
+            "latin": "Yâ rabbi wa ashliḫ kulla mushliḫ · yâ rabbi wakfi kulla mu’dzî",
+            "terjemahan": "Ya Allah, perbaikilah setiap orang yang berbuat perbaikan. Ya Allah, cukupilah kami dari setiap orang yang menyakiti."
+          },
+          {
+            "no": 12,
+            "arab": "يَا رَبِّ نَخْتِمْ بِالْمُشَفَّعْ ۞ يَا رَبِّ صَلِّ عَلَيْهِ وَسَلِّمْ",
+            "latin": "Yâ rabbi nakhtim bil-musyaffa‘ · yâ rabbi shalli ‘alaihi wa sallim",
+            "terjemahan": "Ya Allah, akhirilah kami dengan memperoleh syafaat. Ya Allah, limpahkanlah shalawat dan salam kepadanya."
+          },
+          {
+            "no": 13,
+            "arab": "لَقَدْ جَآءَكُمْ رَسُوْلٌ مِّنْ أَنْفُسِكُمْ عَزِيْزٌ عَلَيْهِ مَا عَنِتُّمْ حَرِيْصٌ عَلَيْكُمْ بِالْمُؤْمِنِيْنَ رَءُوْفٌ رَّحِيْمٌ",
+            "latin": "Laqad jâ'akum rasûlun min anfusikum ‘azîzun ‘alaihi mâ ‘anittum ḫarîshun ‘alaikum bil-mu'minîna ra'ûfur raḫîm.",
+            "terjemahan": "Sungguh telah datang kepadamu seorang rasul dari kaummu sendiri; berat terasa olehnya penderitaanmu, ia sangat menginginkan kebaikan bagimu, dan terhadap orang-orang beriman ia sangat penyantun lagi penyayang."
+          },
+          {
+            "no": 14,
+            "arab": "إِنَّ اللهَ وَمَلَآئِكَتَهُ يُصَلُّوْنَ عَلَى النَّبِيِّ ۚ يَا أَيُّهَا الَّذِيْنَ آمَنُوْا صَلُّوْا عَلَيْهِ وَسَلِّمُوْا تَسْلِيْمًا",
+            "latin": "Innallâha wa malâ'ikatahu yushallûna ‘alan-nabiyyi, yâ ayyuhalladzîna âmanû shallû ‘alaihi wa sallimû taslîmâ.",
+            "terjemahan": "Sesungguhnya Allah dan para malaikat-Nya bershalawat untuk Nabi. Wahai orang-orang yang beriman, bershalawatlah untuk Nabi dan ucapkanlah salam dengan penuh penghormatan kepadanya."
+          },
+          {
+            "no": 15,
+            "arab": "يَارَسُوْلَ اللهِ سَلَامٌ عَلَيْكَ ۞ يَارَفِيْعَ اْلشَّانِ وَاْلدَّرَجِ",
+            "latin": "Yâ Rosûlallâh salâmun ‘alaik, yâ rofî’asy-syâni waddaroji",
+            "terjemahan": "Wahai utusan Allah, semoga keselamatan tetap padamu, Wahai yang berbudi luhur dan bermartabat tinggi"
+          },
+          {
+            "no": 16,
+            "arab": "عَطْفَةً يَا جِيْرَةَ الْعَلَمِ ۞ يَا أُهَيْلَ الْجُوْدِ وَالْكَرَمِ",
+            "latin": "‘Athfatan yâ jîratal-‘alami · yâ uhailal-jûdi wal-karami",
+            "terjemahan": "Curahkan kasih, wahai tetangga sang panji; wahai orang-orang yang dikenal dengan kemurahan dan kemuliaan."
+          },
+          {
+            "no": 17,
+            "arab": "نَحْنُ جِيْرَانٌ بِذَا الْحَرَمِ ۞ حَرَمِ الْإِحْسَانِ وَالْحَسَنِ",
+            "latin": "Naḫnu jîrânun bidzal-ḫarami · ḫaramil-iḫsâni wal-ḫasani",
+            "terjemahan": "Kami adalah tetangga di tanah haram ini, tanah haram tempat kebaikan dan kebajikan."
+          },
+          {
+            "no": 18,
+            "arab": "نَحْنُ مِنْ قَوْمٍ بِهِ سَكَنُوْا ۞ وَبِهِ مِنْ خَوْفِهِمْ أَمِنُوْا",
+            "latin": "Naḫnu min qaumin bihî sakanû · wa bihî min khaufihim aminû",
+            "terjemahan": "Kami berasal dari kaum yang menetap di sana, dan dengannya mereka memperoleh rasa aman dari ketakutan."
+          },
+          {
+            "no": 19,
+            "arab": "وَبِآيَاتِ الْقُرْآنِ عُنُوْا ۞ فَاتَّئِدْ فِيْنَا أَخَا الْوَهَنِ",
+            "latin": "Wa bi âyâtil-Qur'âni ‘unû · fatta'id fînâ akhal-wahani",
+            "terjemahan": "Dengan ayat-ayat Al-Qur'an mereka memperoleh perhatian; maka bersikaplah tenang terhadap kami, wahai saudara yang lemah."
+          },
+          {
+            "no": 20,
+            "arab": "نَعْرِفُ الْبَطْحَا وَتَعْرِفُنَا ۞ وَالصَّفَا وَالْبَيْتُ يَأْلَفُنَا",
+            "latin": "Na‘riful-bathḫâ wa ta‘rifunâ · wash-shafâ wal-baitu ya'lafunâ",
+            "terjemahan": "Kami mengenal Bathha dan Bathha mengenal kami; Shafa dan Baitullah pun akrab dengan kami."
+          },
+          {
+            "no": 21,
+            "arab": "وَلَنَا الْمَعْلَى وَخَيْفُ مِنًى ۞ فَاعْلَمَنْ هٰذَا وَكُنْ وَكُنِ",
+            "latin": "Wa lanal-ma‘lâ wa khaifu Minâ · fa‘laman hâdzâ wa kun wa kuni",
+            "terjemahan": "Kami memiliki Ma'la dan Khaif Mina; ketahuilah hal ini dan tetaplah teguh."
+          },
+          {
+            "no": 22,
+            "arab": "وَلَنَا خَيْرُ الْأَنَامِ أَبُ ۞ وَعَلِيُّ الْمُرْتَضَى حَسَبُ",
+            "latin": "Wa lanâ khairul-anâmi abu · wa ‘Aliyyul-murtadlâ ḫasabu",
+            "terjemahan": "Kami memiliki leluhur sebaik-baik manusia, dan Ali al-Murtadha menjadi kemuliaan nasab kami."
+          },
+          {
+            "no": 23,
+            "arab": "وَإِلَى السِّبْطَيْنِ نَنْتَسِبُ ۞ نَسَبًا مَا فِيْهِ مِنْ دَخَنِ",
+            "latin": "Wa ilas-sibthaini nantasibu · nasaban mâ fîhi min dakhani",
+            "terjemahan": "Kepada dua cucu Nabi kami bernasab, suatu nasab yang bersih tanpa noda."
+          },
+          {
+            "no": 24,
+            "arab": "كَمْ إِمَامٍ بَعْدَهُ خَلَفُوْا ۞ مِنْهُ سَادَاتٌ بِذَا عُرِفُوْا",
+            "latin": "Kam imâmin ba‘dahu khalafû · minhu sâdatun bidzâ ‘urifû",
+            "terjemahan": "Betapa banyak imam sesudahnya yang meneruskan; dari mereka lahir para sayyid yang dikenal dengan kemuliaan itu."
+          },
+          {
+            "no": 25,
+            "arab": "وَبِهٰذَا الْوَصْفِ قَدْ وُصِفُوْا ۞ مِنْ قَدِيْمِ الدَّهْرِ وَالزَّمَنِ",
+            "latin": "Wa bihâdzal-washfi qad wushifû · min qadîmid-dahri waz-zamani",
+            "terjemahan": "Dengan sifat itu mereka telah dikenal sejak dahulu sepanjang masa."
+          },
+          {
+            "no": 26,
+            "arab": "مِثْلُ زَيْنِ الْعَابِدِيْنَ عَلِيْ ۞ وَابْنِهِ الْبَاقِرِ خَيْرِ وَلِيْ",
+            "latin": "Mitslu Zainil-‘Âbidîna ‘Alî · wabnihil-Bâqiri khairi walî",
+            "terjemahan": "Seperti Ali Zainal Abidin dan putranya al-Baqir, seorang wali yang utama."
+          },
+          {
+            "no": 27,
+            "arab": "وَالْإِمَامِ الصَّادِقِ الْحَفِلِ ۞ وَعَلِيٍّ ذِي الْعُلَا الْيَقِنِ",
+            "latin": "Wal-imâmish-shâdiqil-ḫafili · wa ‘Aliyyin dzil-‘ulal-yaqini",
+            "terjemahan": "Juga Imam Ja'far ash-Shadiq yang penuh kemuliaan, dan Ali yang memiliki keluhuran serta keyakinan."
+          },
+          {
+            "no": 28,
+            "arab": "فَهُمُ الْقَوْمُ الَّذِيْنَ هُدُوْا ۞ وَبِفَضْلِ اللهِ قَدْ سَعِدُوْا",
+            "latin": "Fahumul-qaumul-ladzîna hudû · wa bifadlillâhi qad sa‘idû",
+            "terjemahan": "Merekalah kaum yang mendapat petunjuk dan dengan karunia Allah mereka berbahagia."
+          },
+          {
+            "no": 29,
+            "arab": "وَلِغَيْرِ اللهِ مَا قَصَدُوْا ۞ وَمَعَ الْقُرْآنِ فِيْ قَرَنِ",
+            "latin": "Wa lighairillâhi mâ qashadû · wa ma‘al-Qur'âni fî qarani",
+            "terjemahan": "Mereka tidak menuju selain Allah dan senantiasa bersama Al-Qur'an."
+          },
+          {
+            "no": 30,
+            "arab": "أَهْلُ بَيْتِ الْمُصْطَفَى الطُّهُرِ ۞ هُمْ أَمَانُ الْأَرْضِ فَاذَّكِرِ",
+            "latin": "Ahlu baitil-Mushthafath-thuhuri · hum amânul-ardhi fadzdzakiri",
+            "terjemahan": "Keluarga al-Musthafa yang suci adalah pengaman bumi; maka ingatlah."
+          },
+          {
+            "no": 31,
+            "arab": "شُبِّهُوْا بِالْأَنْجُمِ الزُّهُرِ ۞ مِثْلَ مَا قَدْ جَاءَ فِي السُّنَنِ",
+            "latin": "Syubbihû bil-anjumiz-zuhuri · mitsla mâ qad jâ'a fis-sunani",
+            "terjemahan": "Mereka diserupakan dengan bintang-bintang yang gemerlap, sebagaimana keterangan yang datang dalam sunnah."
+          },
+          {
+            "no": 32,
+            "arab": "وَسَفِيْنٌ لِلنَّجَاةِ إِذَا ۞ خِفْتَ مِنْ طُوْفَانِ كُلِّ أَذًى",
+            "latin": "Wa safînun linnajâti idzâ · khifta min thûfâni kulli adzâ",
+            "terjemahan": "Mereka bagaikan bahtera keselamatan ketika engkau takut menghadapi badai segala bahaya."
+          },
+          {
+            "no": 33,
+            "arab": "فَانْجُ فِيْهَا لَا تَكُوْنُ كَذَا ۞ وَاعْتَصِمْ بِاللهِ وَاسْتَعِنِ",
+            "latin": "Fanju fîhâ lâ takûnu kadzâ · wa‘tashim billâhi wasta‘ini",
+            "terjemahan": "Maka selamatlah di dalamnya; berpegang teguhlah kepada Allah dan mohonlah pertolongan-Nya."
+          },
+          {
+            "no": 34,
+            "arab": "رَبِّ فَانْفَعْنَا بِبَرْكَتِهِمْ ۞ وَاهْدِنَا الْحُسْنَى بِحُرْمَتِهِمْ",
+            "latin": "Rabbi fanfa‘nâ bibarakatihim · wahdinal-ḫusnâ biḫurmatihim",
+            "terjemahan": "Ya Tuhan, berilah kami manfaat melalui keberkahan mereka dan tunjukilah kami kepada kebaikan karena kehormatan mereka."
+          },
+          {
+            "no": 35,
+            "arab": "وَأَمِتْنَا فِيْ طَرِيْقَتِهِمْ ۞ وَمُعَافَاةٍ مِنَ الْفِتَنِ",
+            "latin": "Wa amitnâ fî tharîqatihim · wa mu‘âfâtin minal-fitani",
+            "terjemahan": "Wafatkanlah kami di jalan mereka dalam keadaan selamat dari berbagai fitnah."
+          },
+          {
+            "no": 36,
+            "arab": "اَلْحَمْدُ لِلّٰهِ الْقَوِيِّ الْغَالِبِ، اَلْوَلِيِّ الطَّالِبِ، اَلْبَاعِثِ الْوَارِثِ الْمَانِحِ السَّالِبِ، عَالِمِ الْكَائِنِ وَالْبَائِنِ وَالزَّائِلِ وَالذَّاهِبِ، يُسَبِّحُهُ الْآفِلُ وَالْمَائِلُ وَالطَّالِعُ وَالْغَارِبُ، وَيُوَحِّدُهُ النَّاطِقُ وَالصَّامِتُ وَالْجَامِدُ وَالذَّائِبُ، يَضْرِبُ بِعَدْلِهِ السَّاكِنُ وَيَسْكُنُ بِفَضْلِهِ الضَّارِبُ.",
+            "latin": "Al-ḫamdu lillâhil-qawiyyil-ghâlib, al-waliyyith-thâlib, al-bâ‘itsil-wâritsil-mâniḫis-sâlib, ‘âlimil-kâ'ini wal-bâ'ini waz-zâ'ili wadz-dzâhib, yusabbiḫuhul-âfilu wal-mâ'ilu wath-thâli‘u wal-ghârib, wa yuwaḫḫiduhun-nâthiqu wash-shâmitu wal-jâmidu wadz-dzâ'ib, yadlribu bi‘adlihis-sâkinu wa yaskunu bifadllilihid-dlârib.",
+            "terjemahan": "Segala puji bagi Allah Yang Mahakuat lagi Mahaperkasa, Sang Pelindung dan Penuntut, Yang membangkitkan, mewarisi, memberi, dan mengambil; Yang mengetahui segala yang ada, yang berpisah, yang lenyap, dan yang pergi. Semua yang terbenam, condong, terbit, dan terbenam bertasbih kepada-Nya; yang berbicara, diam, padat, dan cair mengesakan-Nya."
+          },
+          {
+            "no": 37,
+            "arab": "لَا إِلٰهَ إِلَّا اللهُ",
+            "latin": "Lâ ilâha illallâh.",
+            "terjemahan": "Tiada Tuhan selain Allah."
+          },
+          {
+            "no": 38,
+            "arab": "حَكِيْمٌ أَظْهَرَ بَدِيْعَ حِكَمِهٖ وَالْعَجَائِبِ فِيْ تَرْتِيْبِ تَرْكِيْبِ هٰذِهِ الْقَوَالِبِ، خَلَقَ مُخًّا وَعَظْمًا وَعَضُدًا وَعُرُوْقًا وَلَحْمًا وَجِلْدًا وَشَعْرًا بِنَظْمٍ مُؤْتَلِفٍ مُتَرَاكِبٍ، مِنْ مَاءٍ دَافِقٍ يَخْرُجُ مِنْ بَيْنِ الصُّلْبِ وَالتَّرَائِبِ.",
+            "latin": "Ḫakîmun adhhara badî‘a ḫikamihî wal-‘ajâ'iba fî tartîbi tarkîbi hâdzihil-qawâlib; khalaqa mukhkhan wa ‘adhman wa ‘adludan wa ‘urûqan wa laḫman wa jildan wa sya‘ran binadhmin mu'talifin mutarâkib, min mâ'in dâfiqin yakhruju min bainish-shulbi wat-tarâ'ib.",
+            "terjemahan": "Dia Mahabijaksana, menampakkan keindahan hikmah dan keajaiban-Nya dalam penyusunan bentuk manusia. Dia menciptakan otak, tulang, lengan, urat, daging, kulit, dan rambut dalam susunan yang serasi, dari air yang terpancar."
+          },
+          {
+            "no": 39,
+            "arab": "لَا إِلٰهَ إِلَّا اللهُ",
+            "latin": "Lâ ilâha illallâh.",
+            "terjemahan": "Tiada Tuhan selain Allah."
+          },
+          {
+            "no": 40,
+            "arab": "كَرِيْمٌ بَسَطَ لِخَلْقِهٖ بِسَاطَ كَرَمِهٖ وَالْمَوَاهِبِ، يَنْزِلُ فِيْ كُلِّ لَيْلَةٍ إِلَى سَمَاءِ الدُّنْيَا وَيُنَادِيْ: هَلْ مِنْ مُسْتَغْفِرٍ؟ هَلْ مِنْ تَائِبٍ؟ هَلْ مِنْ طَالِبِ حَاجَةٍ فَأُنِيْلَهُ الْمَطَالِبَ؟",
+            "latin": "Karîmun basatha likhalqihî bisâtha karamihî wal-mawâhib, yanzilu fî kulli lailatin ilâ samâ'id-dunyâ wa yunâdî: hal min mustaghfirin? hal min tâ'ibin? hal min thâlibi ḫâjatin fa-unîlahul-mathâlib?",
+            "terjemahan": "Dia Mahamulia, membentangkan kemurahan dan anugerah kepada makhluk-Nya. Pada setiap malam Dia menyeru: adakah yang memohon ampun, yang bertobat, atau yang memiliki hajat agar diberikan permohonannya?"
+          },
+          {
+            "no": 41,
+            "arab": "فَلَوْ رَأَيْتَ الْخُدَّامَ قِيَامًا عَلَى الْأَقْدَامِ وَقَدْ جَادُوْا بِالدُّمُوْعِ السَّوَاكِبِ، وَالْقَوْمَ بَيْنَ نَادِمٍ وَتَائِبٍ، وَخَائِفٍ لِنَفْسِهٖ يُعَاتِبُ، وَآبِقٍ مِنَ الذُّنُوْبِ إِلَيْهِ هَارِبٍ، فَلَا يَزَالُوْنَ فِي الْاِسْتِغْفَارِ حَتَّى يَكُفَّ كَفُّ النَّهَارِ ذُيُوْلَ الْغَيَاهِبِ، فَيَعُوْدُوْنَ وَقَدْ فَازُوْا بِالْمَطْلُوْبِ وَأَدْرَكُوْا رِضَا الْمَحْبُوْبِ وَلَمْ يَعُدْ أَحَدٌ مِنَ الْقَوْمِ وَهُوَ خَائِبٌ.",
+            "latin": "Falau ra'aital-khuddâma qiyâman ‘alal-aqdâmi wa qad jâdû bid-dumû‘is-sawâkib, wal-qauma baina nâdimin wa tâ'ibin, wa khâ'ifin linafsihî yu‘âtib, wa âbiqin minadz-dzunûbi ilaihi hârib; falâ yazâlûna fil-istighfâri ḫattâ yakuffa kaffun-nahâri dzuyûlal-ghayâhib, faya‘ûdûna wa qad fâzû bil-mathlûbi wa adrakû ridlâl-maḫbûbi wa lam ya‘ud aḫadun minal-qaumi wa huwa khâ'ib.",
+            "terjemahan": "Seandainya engkau melihat para hamba berdiri mengabdi dengan air mata yang mengalir: ada yang menyesal dan bertobat, ada yang takut lalu mencela dirinya, dan ada yang lari dari dosa menuju Allah. Mereka terus memohon ampun hingga siang menyingkap gelap malam, lalu kembali dengan memperoleh apa yang dicari dan keridaan Sang Kekasih."
+          },
+          {
+            "no": 42,
+            "arab": "لَا إِلٰهَ إِلَّا اللهُ",
+            "latin": "Lâ ilâha illallâh.",
+            "terjemahan": "Tiada Tuhan selain Allah."
+          },
+          {
+            "no": 43,
+            "arab": "فَسُبْحَانَهٗ وَتَعَالَى مِنْ مَلِكٍ أَوْجَدَ نُوْرَ نَبِيِّهٖ مُحَمَّدٍ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ مِنْ نُوْرِهٖ قَبْلَ أَنْ يَخْلُقَ آدَمَ مِنَ الطِّيْنِ اللَّازِبِ، وَعَرَضَ فَخْرَهٗ عَلَى الْأَشْيَاءِ وَقَالَ: هٰذَا سَيِّدُ الْأَنْبِيَاءِ وَأَجَلُّ الْأَصْفِيَاءِ وَأَكْرَمُ الْحَبَائِبِ.",
+            "latin": "Fasubḫânahû wa ta‘âlâ min malikin aujada nûra nabiyyihî Muḫammadin shallallâhu ‘alaihi wa sallama min nûrihî qabla an yakhluqa Âdama minath-thînil-lâzib; wa ‘aradha fakhrahû ‘alal-asyyâ'i wa qâla: hâdzâ sayyidul-anbiyâ'i wa ajallul-ashfiyâ'i wa akramul-ḫabâ'ib.",
+            "terjemahan": "Mahasuci dan Mahatinggi Sang Raja yang menciptakan cahaya Nabi-Nya Muhammad sebelum menciptakan Adam dari tanah yang melekat. Dia memperlihatkan kemuliaannya dan menyatakan bahwa beliau adalah pemimpin para nabi, yang paling agung dari orang-orang pilihan, dan yang paling mulia dari para kekasih."
+          },
+          {
+            "no": 44,
+            "arab": "اَللّٰهُمَّ صَلِّ وَسَلِّمْ وَبَارِكْ عَلَيْهِ وَعَلٰى اٰلِهِ",
+            "latin": "Allâhumma shalli wa sallim wa bârik ‘alaihi wa ‘alâ âlihi.",
+            "terjemahan": "Ya Allah, limpahkan shalawat, salam, dan keberkahan kepadanya serta kepada keluarganya."
+          },
+          {
+            "no": 45,
+            "arab": "قِيْلَ: هُوَ آدَمُ عَلَيْهِ السَّلَامُ؟ قَالَ: آدَمُ بِهِ أُنِيْلُهُ أَعْلَى الْمَرَاتِبِ. قِيْلَ: هُوَ نُوْحٌ عَلَيْهِ السَّلَامُ؟ قَالَ: نُوْحٌ بِهِ يَنْجُوْ مِنَ الْغَرَقِ وَيَهْلِكُ مَنْ خَالَفَهُ مِنَ الْأَهْلِ وَالْأَقَارِبِ.",
+            "latin": "Qîla: huwa Âdamu ‘alaihis-salâm? Qâla: Âdamu bihî unîluhu a‘lal-marâtib. Qîla: huwa Nûḫun ‘alaihis-salâm? Qâla: Nûḫun bihî yanjû minal-gharaqi wa yahliku man khâlafahu minal-ahli wal-aqârib.",
+            "terjemahan": "Ditanyakan: apakah ia Adam? Dijawab bahwa melalui kemuliaan cahaya itu Adam memperoleh derajat tinggi. Ditanyakan: apakah ia Nuh? Dijawab bahwa melalui kemuliaannya Nuh selamat dari tenggelam, sedangkan yang menyelisihinya binasa."
+          },
+          {
+            "no": 46,
+            "arab": "قِيْلَ: هُوَ إِبْرَاهِيْمُ عَلَيْهِ السَّلَامُ؟ قَالَ: إِبْرَاهِيْمُ بِهِ تَقُوْمُ حُجَّتُهُ عَلَى عُبَّادِ الْأَصْنَامِ وَالْكَوَاكِبِ. قِيْلَ: هُوَ مُوْسَى عَلَيْهِ السَّلَامُ؟ قَالَ: مُوْسَى أَخُوْهُ وَلٰكِنْ هٰذَا حَبِيْبٌ وَمُوْسَى كَلِيْمٌ وَمُخَاطِبٌ.",
+            "latin": "Qîla: huwa Ibrâhîmu ‘alaihis-salâm? Qâla: Ibrâhîmu bihî taqûmu ḫujjatuhu ‘alâ ‘ubbâdil-ashnâmi wal-kawâkib. Qîla: huwa Mûsâ ‘alaihis-salâm? Qâla: Mûsâ akhûhu wa lâkin hâdzâ ḫabîbun wa Mûsâ kalîmun wa mukhâthib.",
+            "terjemahan": "Ditanyakan: apakah ia Ibrahim? Melalui kemuliaan ini hujah Ibrahim tegak terhadap para penyembah berhala dan bintang. Ditanyakan: apakah ia Musa? Musa adalah saudara kenabian, tetapi yang dimaksud ini adalah Sang Kekasih, sedangkan Musa adalah kalimullah."
+          },
+          {
+            "no": 47,
+            "arab": "قِيْلَ: هُوَ عِيْسَى عَلَيْهِ السَّلَامُ؟ قَالَ: عِيْسَى يُبَشِّرُ بِهِ وَهُوَ بَيْنَ يَدَيْ نُبُوَّتِهِ كَالْحَاجِبِ.",
+            "latin": "Qîla: huwa ‘Îsâ ‘alaihis-salâm? Qâla: ‘Îsâ yubasysyiru bihî wa huwa baina yadai nubuwwatihi kal-ḫâjib.",
+            "terjemahan": "Ditanyakan: apakah ia Isa? Isa memberi kabar gembira tentang kedatangannya dan berada sebelum kenabiannya seperti seorang pembuka jalan."
+          },
+          {
+            "no": 48,
+            "arab": "قِيْلَ: فَمَنْ هٰذَا الْحَبِيْبُ الْكَرِيْمُ الَّذِيْ أَلْبَسْتَهُ حُلَّةَ الْوَقَارِ، وَتَوَّجْتَهُ بِتِيْجَانِ الْمَهَابَةِ وَالْاِفْتِخَارِ، وَنَشَرْتَ عَلَى رَأْسِهِ الْعَصَائِبِ؟ قَالَ: هُوَ نَبِيٌّ اسْتَخَرْتُهُ مِنْ لُؤَيِّ ابْنِ غَالِبٍ، يَمُوْتُ أَبُوْهُ وَأُمُّهُ وَيَكْفُلُهُ جَدُّهُ ثُمَّ عَمُّهُ الشَّقِيْقُ أَبُوْ طَالِبٍ.",
+            "latin": "Qîla: faman hâdzal-ḫabîbul-karîmul-ladzî albastahu ḫullatal-waqâri wa tawwajtahu bitîjânil-mahâbati wal-iftikhâri wa nasyarta ‘alâ ra'sihil-‘ashâ'ib? Qâla: huwa nabiyyun istakhartuhu min Lu'ayyibni Ghâlib; yamûtu abûhu wa ummuhu wa yakfuluhu jadduhu tsumma ‘ammuhusy-syaqîqu Abû Thâlib.",
+            "terjemahan": "Ditanyakan: siapakah kekasih mulia yang dianugerahi busana kewibawaan dan mahkota keagungan? Dijawab: ia seorang nabi pilihan dari keturunan Lu'ay bin Ghalib; ayah dan ibunya wafat, lalu ia diasuh kakeknya dan kemudian pamannya Abu Thalib."
+          },
+          {
+            "no": 49,
+            "arab": "اَللّٰهُمَّ صَلِّ وَسَلِّمْ وَبَارِكْ عَلَيْهِ وَعَلٰى اٰلِهِ",
+            "latin": "Allâhumma shalli wa sallim wa bârik ‘alaihi wa ‘alâ âlihi.",
+            "terjemahan": "Ya Allah, limpahkan shalawat, salam, dan keberkahan kepadanya serta kepada keluarganya."
+          },
+          {
+            "no": 50,
+            "arab": "يُبْعَثُ مِنْ تِهَامَةَ بَيْنَ يَدَيِ الْقِيَامَةِ، فِيْ ظَهْرِهٖ عَلَامَةٌ تُظِلُّهُ الْغَمَامَةُ، تُطِيْعُهُ السَّحَائِبُ، فَجْرِيُّ الْجَبِيْنِ لَيْلِيُّ الذَّوَائِبِ، أَلْفِيُّ الْأَنْفِ مِيْمِيُّ الْفَمِ نُوْنِيُّ الْحَاجِبِ، سَمْعُهٗ يَسْمَعُ صَرِيْرَ الْقَلَمِ، بَصَرُهٗ إِلَى السَّبْعِ الطِّبَاقِ ثَاقِبٌ.",
+            "latin": "Yub‘atsu min Tihâmata baina yadayil-qiyâmah, fî dhahrihî ‘alâmatun tudhilluhul-ghamâmah, tuthî‘uhus-saḫâ'ib, fajriyyul-jabîni lailiyyudz-dzawâ'ib, alfiyyul-anfi mîmiyyul-fammi nûniyyul-ḫâjib, sam‘uhu yasma‘u sharîral-qalami, basharuhu ilas-sab‘ith-thibâqi tsâqib.",
+            "terjemahan": "Ia diutus dari Tihamah menjelang hari kiamat. Di punggungnya terdapat tanda kenabian; awan menaunginya dan tunduk kepadanya. Dahinya bercahaya, rambutnya hitam laksana malam, dan rupa wajahnya digambarkan sangat indah."
+          },
+          {
+            "no": 51,
+            "arab": "قَدَمَاهُ قَبَّلَهُمَا الْبَعِيْرُ فَأَزَالَا مَا اشْتَكَاهُ مِنَ الْمِحَنِ وَالنَّوَائِبِ، آمَنَ بِهِ الضَّبُّ وَسَلَّمَتْ عَلَيْهِ الْأَشْجَارُ وَخَاطَبَتْهُ الْأَحْجَارُ وَحَنَّ إِلَيْهِ الْجِذْعُ حَنِيْنَ حَزِيْنٍ نَادِبٍ.",
+            "latin": "Qadamâhu qabbalahumal-ba‘îru fa-azâlâ masytakâhu minal-miḫani wan-nawâ'ib; âmana bihidh-dlabbu wa sallamat ‘alaihil-asyjâru wa khâthabathul-aḫjâru wa ḫanna ilaihil-jidz‘u ḫanîna ḫazînin nâdib.",
+            "terjemahan": "Kedua kakinya dicium unta hingga hilang keluhan yang dideritanya. Biawak membenarkannya, pepohonan memberi salam, batu-batu berbicara kepadanya, dan batang kurma merintih karena rindu kepadanya."
+          },
+          {
+            "no": 52,
+            "arab": "يَدَاهُ تَظْهَرُ بَرَكَتُهُمَا فِي الْمَطَاعِمِ وَالْمَشَارِبِ، قَلْبُهٗ لَا يَغْفُلُ وَلَا يَنَامُ وَلٰكِنْ لِلْخِدْمَةِ عَلَى الدَّوَامِ مُرَاقِبٌ، إِنْ أُوْذِيَ يَعْفُ وَلَا يُعَاقِبُ، وَإِنْ خُوْصِمَ يَصْمُتْ وَلَا يُجَاوِبُ.",
+            "latin": "Yadâhu tadhharu barakatuhumâ fil-mathâ‘imi wal-masyârib; qalbuhu lâ yaghfulu wa lâ yanâmu wa lâkin lil-khidmati ‘alad-dawâmi murâqib; in ûdziya ya‘fu wa lâ yu‘âqib, wa in khûshima yashmut wa lâ yujâwib.",
+            "terjemahan": "Keberkahan tampak melalui kedua tangannya pada makanan dan minuman. Hatinya tidak lalai dari pengabdian. Jika disakiti ia memaafkan dan tidak membalas; jika dimusuhi ia memilih diam dan tidak membalas dengan keburukan."
+          },
+          {
+            "no": 53,
+            "arab": "أَرْفَعُهٗ إِلَى أَشْرَفِ الْمَرَاتِبِ، فِيْ رَكْبَةٍ لَا تَنْبَغِيْ قَبْلَهٗ وَلَا بَعْدَهٗ لِرَاكِبٍ، فِيْ مَوْكِبٍ مِنَ الْمَلَائِكَةِ يَفُوْقُ عَلَى سَائِرِ الْمَوَاكِبِ.",
+            "latin": "Arfa‘uhu ilâ asyrafil-marâtib, fî rakbatin lâ tanbaghî qablahu wa lâ ba‘dahu lirâkib, fî maukibin minal-malâ'ikati yafûqu ‘alâ sâ'iril-mawâkib.",
+            "terjemahan": "Ia diangkat ke martabat yang paling mulia, dalam perjalanan yang tidak diberikan kepada seorang pengendara sebelum maupun sesudahnya, bersama rombongan malaikat."
+          },
+          {
+            "no": 54,
+            "arab": "فَإِذَا ارْتَقَى عَلَى الْكَوْنَيْنِ وَانْفَصَلَ عَنِ الْعَالَمَيْنِ، وَوَصَلَ إِلَى قَابِ قَوْسَيْنِ، كُنْتُ لَهٗ أَنَا النَّدِيْمَ وَالْمُخَاطِبَ.",
+            "latin": "Fa idzârtaqâ ‘alal-kaunaini wan-fashala ‘anil-‘âlamaini wa washala ilâ qâbi qausaini, kuntu lahu anan-nadîma wal-mukhâthib.",
+            "terjemahan": "Ketika ia naik melampaui dua alam dan sampai pada kedekatan yang amat tinggi, ia dimuliakan dengan munajat dan percakapan."
+          },
+          {
+            "no": 55,
+            "arab": "اَللّٰهُمَّ صَلِّ وَسَلِّمْ وَبَارِكْ عَلَيْهِ وَعَلٰى اٰلِهِ",
+            "latin": "Allâhumma shalli wa sallim wa bârik ‘alaihi wa ‘alâ âlihi.",
+            "terjemahan": "Ya Allah, limpahkan shalawat, salam, dan keberkahan kepadanya serta kepada keluarganya."
+          },
+          {
+            "no": 56,
+            "arab": "ثُمَّ أَرُدُّهٗ مِنَ الْعَرْشِ قَبْلَ أَنْ يَبْرُدَ الْفَرْشُ، وَقَدْ نَالَ جَمِيْعَ الْمَآرِبِ، فَإِذَا شُرِّفَتْ تُرْبَةُ طَيْبَةَ مِنْهُ بِأَشْرَفِ قَالِبٍ، سَعَتْ إِلَيْهِ أَرْوَاحُ الْمُحِبِّيْنَ عَلَى الْأَقْدَامِ وَالنَّجَائِبِ.",
+            "latin": "Tsumma arudduhu minal-‘arsyi qabla an yabrudal-farsyu, wa qad nâla jamî‘al-ma'ârib; fa idzâ syurrifat turbatu Thaibata minhu bi-asyrafi qâlib, sa‘at ilaihi arwâḫul-muḫibbîna ‘alal-aqdâmi wan-najâ'ib.",
+            "terjemahan": "Kemudian ia dikembalikan dari ‘Arsy sebelum alas tidurnya menjadi dingin, setelah memperoleh segala yang dikehendaki. Ketika tanah Thaibah dimuliakan oleh jasadnya, ruh para pecinta bergegas menuju kepadanya dengan berjalan kaki maupun berkendara."
+          },
+          {
+            "no": 57,
+            "arab": "صَلَاةُ اللهِ مَا لَاحَتْ كَوَاكِبْ ۞ عَلَى أَحْمَدْ خَيْرِ مَنْ رَكِبَ النَّجَائِبْ",
+            "latin": "Shalâtullâhi mâ lâḫat kawâkib · ‘alâ Aḫmada khairi man rakiban-najâ'ib",
+            "terjemahan": "Semoga shalawat Allah tercurah selama bintang-bintang bercahaya kepada Ahmad, sebaik-baik orang yang menunggang kendaraan."
+          },
+          {
+            "no": 58,
+            "arab": "حَدَى حَادِي السُّرَى بِاسْمِ الْحَبَائِبْ ۞ فَهَزَّ الشُّكْرُ أَعْطَافَ الرَّكَائِبْ",
+            "latin": "Ḫadâ ḫâdis-surâ bismil-ḫabâ'ib · fahazzasy-syukru a‘thâfar-rakâ'ib",
+            "terjemahan": "Pengiring perjalanan malam bernyanyi dengan menyebut nama para kekasih, sehingga rasa syukur menggerakkan rombongan tunggangan."
+          },
+          {
+            "no": 59,
+            "arab": "أَلَمْ تَرَهَا وَقَدْ مَدَّتْ خُطَاهَا ۞ وَسَالَتْ مِنْ مَدَامِعِهَا سَحَائِبْ",
+            "latin": "Alam tarahâ wa qad maddat khuthâhâ · wa sâlat min madâmi‘ihâ saḫâ'ib",
+            "terjemahan": "Tidakkah engkau melihat langkahnya semakin panjang, sementara air matanya mengalir bagaikan awan hujan?"
+          },
+          {
+            "no": 60,
+            "arab": "وَمَالَتْ لِلْحِمَى طَرَبًا وَحَنَّتْ ۞ إِلَى تِلْكَ الْمَعَالِمِ وَالْمَلَاعِبْ",
+            "latin": "Wa mâlat lil-ḫimâ tharaban wa ḫannat · ilâ tilkal-ma‘âlimi wal-malâ‘ib",
+            "terjemahan": "Ia condong menuju tanah haram dengan gembira dan rindu kepada tempat-tempat yang dikenal itu."
+          },
+          {
+            "no": 61,
+            "arab": "فَدَعْ جَذْبَ الزِّمَامِ وَلَا تَسُقْهَا ۞ فَقَائِدُ شَوْقِهَا لِلْحَيِّ جَاذِبْ",
+            "latin": "Fada‘ jadzbaz-zimâmi wa lâ tasuqhâ · faqâ'idu syauqihâ lil-ḫayyi jâdzib",
+            "terjemahan": "Biarkan tali kekangnya dan jangan memaksanya berjalan; kerinduannya kepada sang kekasihlah yang menariknya."
+          },
+          {
+            "no": 62,
+            "arab": "فَهِمْ طَرَبًا كَمَا هَامَتْ وَإِلَّا ۞ فَإِنَّكَ فِيْ طَرِيْقِ الْحُبِّ كَاذِبْ",
+            "latin": "Fahim tharaban kamâ hâmat wa illâ · fa innaka fî tharîqil-ḫubbi kâdzib",
+            "terjemahan": "Pahamilah kegembiraan dan kerinduannya; jika tidak, engkau belum benar dalam jalan cinta."
+          },
+          {
+            "no": 63,
+            "arab": "أَمَا هٰذَا الْعَقِيْقُ بَدَا وَهٰذِيْ ۞ قِبَابُ الْحَيِّ لَاحَتْ وَالْمَضَارِبْ",
+            "latin": "Amâ hâdzal-‘aqîqu badâ wa hâdzî · qibâbul-ḫayyi lâḫat wal-madlârib",
+            "terjemahan": "Bukankah lembah Aqiq telah tampak, dan kubah-kubah perkampungan telah terlihat?"
+          },
+          {
+            "no": 64,
+            "arab": "وَتِلْكَ الْقُبَّةُ الْخَضْرَاءُ وَفِيْهَا ۞ نَبِيٌّ نُوْرُهٗ يَجْلُو الْغَيَاهِبْ",
+            "latin": "Wa tilkal-qubbatul-khadlrâ'u wa fîhâ · nabiyyun nûruhu yajlul-ghayâhib",
+            "terjemahan": "Itulah kubah hijau; di dalamnya terdapat Nabi yang cahayanya menyingkap segala kegelapan."
+          },
+          {
+            "no": 65,
+            "arab": "وَقَدْ صَحَّ الرِّضَا وَدَنَا التَّلَاقِيْ ۞ وَقَدْ جَاءَ الْهَنَا مِنْ كُلِّ جَانِبْ",
+            "latin": "Wa qad shaḫḫar-ridlâ wa danat-talâqî · wa qad jâ'al-hanâ min kulli jânib",
+            "terjemahan": "Keridaan telah nyata dan perjumpaan semakin dekat; kegembiraan datang dari segala penjuru."
+          },
+          {
+            "no": 66,
+            "arab": "فَقُلْ لِلنَّفْسِ دُوْنَكِ وَالتَّمَلِّيْ ۞ فَمَا دُوْنَ الْحَبِيْبِ الْيَوْمَ حَاجِبْ",
+            "latin": "Faqul linnafsi dûnaki wat-tamallî · famâ dûnal-ḫabîbil-yauma ḫâjib",
+            "terjemahan": "Katakan kepada jiwa: nikmatilah perjumpaan ini, karena hari ini tidak ada penghalang antara dirimu dan Sang Kekasih."
+          },
+          {
+            "no": 67,
+            "arab": "تَمَلَّى بِالْحَبِيْبِ بِكُلِّ قَصْدٍ ۞ فَقَدْ حَصَلَ الْهَنَا وَالضِّدُّ غَائِبْ",
+            "latin": "Tamallâ bil-ḫabîbi bikulli qashdin · faqad ḫashalal-hanâ wadh-dliddu ghâ'ib",
+            "terjemahan": "Penuhilah segala tujuanmu dengan cinta kepada Sang Kekasih; kegembiraan pun datang dan segala lawannya menghilang."
+          },
+          {
+            "no": 68,
+            "arab": "نَبِيُّ اللهِ خَيْرُ الْخَلْقِ جَمْعًا ۞ لَهٗ أَعْلَى الْمَنَاصِبِ وَالْمَرَاتِبْ",
+            "latin": "Nabiyyullâhi khairul-khalqi jam‘an · lahu a‘lal-manâshibi wal-marâtib",
+            "terjemahan": "Nabi Allah adalah sebaik-baik seluruh makhluk; baginya kedudukan dan martabat yang tertinggi."
+          },
+          {
+            "no": 69,
+            "arab": "لَهُ الْجَاهُ الرَّفِيْعُ لَهُ الْمَعَالِيْ ۞ لَهُ الشَّرَفُ الْمُؤَبَّدُ وَالْمَنَاقِبْ",
+            "latin": "Lahul-jâhur-rafî‘u lahul-ma‘âlî · lahusy-syaraful-mu'abbadu wal-manâqib",
+            "terjemahan": "Baginya kedudukan yang tinggi, segala keluhuran, kemuliaan yang abadi, dan berbagai keutamaan."
+          },
+          {
+            "no": 70,
+            "arab": "فَلَوْ أَنَّا سَعَيْنَا كُلَّ يَوْمٍ ۞ عَلَى الْأَحْدَاقِ لَا فَوْقَ النَّجَائِبْ",
+            "latin": "Falau annâ sa‘ainâ kulla yaumin · ‘alal-aḫdâqi lâ fauqan-najâ'ib",
+            "terjemahan": "Seandainya setiap hari kami menuju kepadanya bahkan dengan mata sebagai pijakan, bukan dengan kendaraan, itu pun belum sebanding dengan cintanya."
+          },
+          {
+            "no": 71,
+            "arab": "وَلَوْ أَنَّا عَمِلْنَا كُلَّ حِيْنٍ ۞ لِأَحْمَدَ مَوْلِدًا قَدْ كَانَ وَاجِبْ",
+            "latin": "Wa lau annâ ‘amilnâ kulla ḫînin · li-Aḫmada maulidan qad kâna wâjib",
+            "terjemahan": "Seandainya setiap waktu kami menyelenggarakan peringatan kelahiran Ahmad, hal itu layak dilakukan sebagai ungkapan syukur dan cinta."
+          },
+          {
+            "no": 72,
+            "arab": "عَلَيْهِ مِنَ الْمُهَيْمِنِ كُلَّ وَقْتٍ ۞ صَلَاةٌ مَا بَدَا نُوْرُ الْكَوَاكِبْ",
+            "latin": "‘Alaihi minal-Muhaimini kulla waqtin · shalâtun mâ badâ nûrul-kawâkib",
+            "terjemahan": "Semoga dari Allah Yang Maha Menjaga selalu tercurah shalawat kepadanya selama cahaya bintang masih tampak."
+          },
+          {
+            "no": 73,
+            "arab": "تَعُمُّ الْآلَ وَالْأَصْحَابَ طُرًّا ۞ جَمِيْعَهُمْ وَعِتْرَتَهُ الْأَطَايِبْ",
+            "latin": "Ta‘ummul-âla wal-ashḫâba thurran · jamî‘ahum wa ‘itratahul-athâyib",
+            "terjemahan": "Shalawat itu juga meliputi seluruh keluarga, sahabat, dan keturunannya yang baik."
+          },
+          {
+            "no": 74,
+            "arab": "فَسُبْحَانَ مَنْ خَصَّهٗ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ بِأَشْرَفِ الْمَنَاصِبِ وَالْمَرَاتِبِ، أَحْمَدُهٗ عَلَى مَا مَنَحَ مِنَ الْمَوَاهِبِ، وَأَشْهَدُ أَنْ لَا إِلٰهَ إِلَّا اللهُ وَحْدَهٗ لَا شَرِيْكَ لَهٗ رَبُّ الْمَشَارِقِ وَالْمَغَارِبِ، وَأَشْهَدُ أَنَّ سَيِّدَنَا مُحَمَّدًا عَبْدُهٗ وَرَسُوْلُهُ الْمَبْعُوْثُ إِلَى سَائِرِ الْأَعَاجِمِ وَالْأَعَارِبِ.",
+            "latin": "Fasubḫâna man khashshahu shallallâhu ‘alaihi wa sallama bi-asyrafil-manâshibi wal-marâtib; aḫmaduhu ‘alâ mâ manaḫa minal-mawâhib; wa asyhadu an lâ ilâha illallâhu waḫdahu lâ syarîka lahu rabbul-masyâriqi wal-maghârib; wa asyhadu anna sayyidanâ Muḫammadan ‘abduhu wa rasûluhul-mab‘ûtsu ilâ sâ'iril-a‘âjimi wal-a‘âribi.",
+            "terjemahan": "Mahasuci Allah yang mengkhususkan Nabi Muhammad SAW dengan kedudukan dan martabat yang paling mulia. Aku memuji-Nya atas segala karunia, bersaksi bahwa tiada Tuhan selain Allah Yang Esa tanpa sekutu, Tuhan timur dan barat, dan bersaksi bahwa junjungan kami Muhammad adalah hamba dan utusan-Nya yang diutus kepada seluruh bangsa."
+          },
+          {
+            "no": 75,
+            "arab": "صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ وَعَلَى آلِهِ وَأَصْحَابِهٖ أُولِي الْمَآثِرِ وَالْمَنَاقِبِ، صَلَاةً وَسَلَامًا دَائِمَيْنِ مُتَلَازِمَيْنِ يَأْتِيْ قَائِلُهُمَا يَوْمَ الْقِيَامَةِ غَيْرَ خَائِبٍ.",
+            "latin": "Shallallâhu ‘alaihi wa sallama wa ‘alâ âlihî wa ashḫâbihî ulil-ma'âtsiri wal-manâqib, shalâtan wa salâman dâ'imaini mutalâzimaini ya'tî qâ'iluhumâ yaumal-qiyâmati ghaira khâ'ib.",
+            "terjemahan": "Semoga Allah melimpahkan shalawat dan salam kepada beliau, keluarga, dan para sahabatnya yang memiliki jejak kemuliaan; semoga orang yang membacanya datang pada hari kiamat tanpa kerugian."
+          },
+          {
+            "no": 76,
+            "arab": "أَوَّلُ مَا نَسْتَفْتِحُ بِإِيْرَادِ حَدِيْثَيْنِ وَرَدَا عَنْ نَبِيٍّ كَانَ قَدْرُهٗ عَظِيْمًا، وَنَسَبُهٗ كَرِيْمًا، وَصِرَاطُهٗ مُسْتَقِيْمًا.",
+            "latin": "Awwalu mâ nastaftiḫu bi-îrâdi ḫadîtsaini waradâ ‘an nabiyyin kâna qadruhu ‘adhîman, wa nasabuhu karîman, wa shirâthuhu mustaqîman.",
+            "terjemahan": "Pertama-tama kami membuka dengan menyampaikan dua riwayat tentang seorang Nabi yang sangat agung kedudukannya, mulia nasabnya, dan lurus jalannya."
+          },
+          {
+            "no": 77,
+            "arab": "قَالَ فِيْ حَقِّهٖ مَنْ لَمْ يَزَلْ سَمِيْعًا عَلِيْمًا: إِنَّ اللهَ وَمَلَائِكَتَهٗ يُصَلُّوْنَ عَلَى النَّبِيِّ، يَا أَيُّهَا الَّذِيْنَ آمَنُوْا صَلُّوْا عَلَيْهِ وَسَلِّمُوْا تَسْلِيْمًا.",
+            "latin": "Qâla fî ḫaqqihî man lam yazal samî‘an ‘alîman: innallâha wa malâ'ikatahu yushallûna ‘alan-nabiyyi, yâ ayyuhalladzîna âmanû shallû ‘alaihi wa sallimû taslîmâ.",
+            "terjemahan": "Allah Yang Maha Mendengar dan Maha Mengetahui berfirman tentang beliau: sesungguhnya Allah dan para malaikat-Nya bershalawat untuk Nabi; wahai orang-orang beriman, bershalawatlah kepadanya dan ucapkan salam dengan penuh penghormatan."
+          },
+          {
+            "no": 78,
+            "arab": "اَلْحَدِيْثُ الْأَوَّلُ عَنْ بَحْرِ الْعِلْمِ الدَّافِقِ، وَلِسَانِ الْقُرْآنِ النَّاطِقِ، أَوْحَدِ عُلَمَاءِ النَّاسِ، سَيِّدِنَا عَبْدِ اللهِ بْنِ سَيِّدِنَا الْعَبَّاسِ رَضِيَ اللهُ عَنْهُمَا، أَنَّ رَسُوْلَ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ أَنَّهٗ قَالَ:",
+            "latin": "Al-ḫadîtsul-awwalu ‘an baḫril-‘ilmid-dâfiqi wa lisânil-Qur'ânin-nâthiqi, auḫadi ‘ulamâ'in-nâsi, sayyidinâ ‘Abdillâhibni sayyidinal-‘Abbâsi radliyallâhu ‘anhumâ, anna Rasûlallâhi shallallâhu ‘alaihi wa sallama annahu qâla:",
+            "terjemahan": "Hadis pertama diriwayatkan dari Sayyidina Abdullah bin Abbas RA, seorang ulama yang luas ilmunya dan penjelas Al-Qur'an, dari Rasulullah SAW bahwa beliau bersabda:"
+          },
+          {
+            "no": 79,
+            "arab": "إِنَّ قُرَيْشًا كَانَتْ نُوْرًا بَيْنَ يَدَيِ اللهِ عَزَّ وَجَلَّ قَبْلَ أَنْ يَخْلُقَ آدَمَ بِأَلْفَيْ عَامٍ، يُسَبِّحُ اللهَ ذٰلِكَ النُّوْرُ وَتُسَبِّحُ الْمَلَائِكَةُ بِتَسْبِيْحِهٖ.",
+            "latin": "Inna Quraisyan kânat nûran baina yadayillâhi ‘azza wa jalla qabla an yakhluqa Âdama bi-alfai ‘âmin, yusabbiḫullâha dzâlikan-nûru wa tusabbiḫul-malâ'ikatu bitasbîḫih.",
+            "terjemahan": "Sesungguhnya Quraisy—yang dimaksud dalam riwayat ini sebagai cahaya kenabian—telah berupa cahaya di hadapan Allah sebelum penciptaan Adam selama dua ribu tahun; cahaya itu bertasbih kepada Allah dan para malaikat ikut bertasbih."
+          },
+          {
+            "no": 80,
+            "arab": "فَلَمَّا خَلَقَ اللهُ آدَمَ أَوْدَعَ ذٰلِكَ النُّوْرَ فِيْ طِيْنَتِهٖ. قَالَ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ: فَأَهْبَطَنِيَ اللهُ عَزَّ وَجَلَّ إِلَى الْأَرْضِ فِيْ ظَهْرِ آدَمَ، وَحَمَلَنِيْ فِي السَّفِيْنَةِ فِيْ صُلْبِ نُوْحٍ، وَجَعَلَنِيْ فِيْ صُلْبِ الْخَلِيْلِ إِبْرَاهِيْمَ حِيْنَ قُذِفَ بِهٖ فِي النَّارِ.",
+            "latin": "Falammâ khalaqallâhu Âdama auda‘a dzâlikan-nûra fî thînatih. Qâla shallallâhu ‘alaihi wa sallam: fa-ahbathaniyallâhu ‘azza wa jalla ilal-ardli fî dhahri Âdam, wa ḫamalanî fis-safînati fî shulbi Nûḫ, wa ja‘alanî fî shulbil-khalîli Ibrâhîma ḫîna qudzifa bihî fin-nâr.",
+            "terjemahan": "Ketika Allah menciptakan Adam, cahaya itu diletakkan pada asal penciptaannya. Nabi SAW bersabda bahwa Allah menurunkannya ke bumi melalui keturunan Adam, membawanya dalam bahtera melalui sulbi Nuh, lalu menempatkannya pada sulbi Ibrahim ketika beliau dilempar ke dalam api."
+          },
+          {
+            "no": 81,
+            "arab": "وَلَمْ يَزَلِ اللهُ عَزَّ وَجَلَّ يُنَقِّلُنِيْ مِنَ الْأَصْلَابِ الطَّاهِرَةِ إِلَى الْأَرْحَامِ الزَّكِيَّةِ الْفَاخِرَةِ، حَتَّى أَخْرَجَنِيَ اللهُ مِنْ بَيْنِ أَبَوَيَّ وَهُمَا لَمْ يَلْتَقِيَا عَلَى سِفَاحٍ قَطُّ.",
+            "latin": "Wa lam yazalillâhu ‘azza wa jalla yunaqqilunî minal-ashlâbith-thâhirati ilal-arḫâmiz-zakiyyatil-fâkhirati, ḫattâ akhrajaniyallâhu min baini abawayya wa humâ lam yaltaqiyâ ‘alâ sifâḫin qaththu.",
+            "terjemahan": "Allah terus memindahkan nasabku dari sulbi-sulbi yang suci menuju rahim-rahim yang bersih dan mulia, hingga Allah melahirkanku melalui kedua orang tuaku yang tidak pernah bertemu dalam hubungan zina."
+          },
+          {
+            "no": 82,
+            "arab": "اَلْحَدِيْثُ الثَّانِيُّ عَنْ عَطَاءِ بْنِ يَسَارٍ، عَنْ كَعْبِ الْأَحْبَارِ، قَالَ: عَلَّمَنِيْ أَبِي التَّوْرَاةَ إِلَّا سِفْرًا وَاحِدًا كَانَ يَخْتِمُهٗ وَيُدْخِلُهُ الصُّنْدُوْقَ، فَلَمَّا مَاتَ أَبِيْ فَتَحْتُهٗ فَإِذَا فِيْهِ نَبِيٌّ يَخْرُجُ آخِرَ الزَّمَانِ، مَوْلِدُهٗ بِمَكَّةَ، وَهِجْرَتُهٗ بِالْمَدِيْنَةِ، وَسُلْطَانُهٗ بِالشَّامِ.",
+            "latin": "Al-ḫadîtsuts-tsânî ‘an ‘Athâ'ibni Yasâr, ‘an Ka‘bil-Aḫbâr, qâla: ‘allamanî abit-Taurâta illâ sifran wâḫidan kâna yakhtimuhu wa yudkhiluhush-shundûqa; falammâ mâta abî fataḫtuhu fa idzâ fîhi nabiyyun yakhruju âkhiraz-zamân, mauliduhu bi-Makkata, wa hijratuhu bil-Madînah, wa sulthânuhu bisy-Syâm.",
+            "terjemahan": "Hadis kedua diriwayatkan dari Atha' bin Yasar dari Ka'b al-Ahbar. Ia berkata bahwa ayahnya mengajarkan Taurat kepadanya kecuali satu lembar yang disimpan. Setelah ayahnya wafat, ia membukanya dan mendapati keterangan tentang seorang Nabi akhir zaman: lahir di Makkah, berhijrah ke Madinah, dan pengaruhnya sampai ke Syam."
+          },
+          {
+            "no": 83,
+            "arab": "يَقُصُّ شَعْرَهٗ وَيَتَّزِرُ عَلَى وَسَطِهِ، يَكُوْنُ خَيْرَ الْأَنْبِيَاءِ وَأُمَّتُهٗ خَيْرَ الْأُمَمِ، يُكَبِّرُوْنَ اللهَ تَعَالَى عَلَى كُلِّ شَرَفٍ، يَصُفُّوْنَ فِي الصَّلَاةِ كَصُفُوْفِهِمْ فِي الْقِتَالِ، قُلُوْبُهُمْ مَصَاحِفُهُمْ، يَحْمَدُوْنَ اللهَ تَعَالَى عَلَى كُلِّ شِدَّةٍ وَرَخَاءٍ.",
+            "latin": "Yaqushshu sya‘rahu wa yattaziru ‘alâ wasathih; yakûnu khairal-anbiyâ'i wa ummatuhu khairal-umam; yukabbirûnallâha ta‘âlâ ‘alâ kulli syaraf; yashuffûna fish-shalâti kashufûfihim fil-qitâl; qulûbuhum mashâḫifuhum; yaḫmadûnallâha ta‘âlâ ‘alâ kulli syiddatin wa rakhâ'.",
+            "terjemahan": "Ia memelihara penampilan dengan sederhana; ia menjadi sebaik-baik nabi dan umatnya sebaik-baik umat. Mereka mengagungkan Allah, berbaris rapi dalam shalat, hati mereka dipenuhi Al-Qur'an, dan mereka memuji Allah dalam kesulitan maupun kelapangan."
+          },
+          {
+            "no": 84,
+            "arab": "ثُلُثٌ يَدْخُلُوْنَ الْجَنَّةَ بِغَيْرِ حِسَابٍ، وَثُلُثٌ يَأْتُوْنَ بِذُنُوْبِهِمْ وَخَطَايَاهُمْ فَيُغْفَرُ لَهُمْ، وَثُلُثٌ يَأْتُوْنَ بِذُنُوْبٍ وَخَطَايَا عِظَامٍ.",
+            "latin": "Tsulutsun yadkhulûnal-jannata bighairi ḫisâb; wa tsulutsun ya'tûna bidzunûbihim wa khathâyâhum fayughfaru lahum; wa tsulutsun ya'tûna bidzunûbin wa khathâyâ ‘idhâm.",
+            "terjemahan": "Sepertiga dari mereka masuk surga tanpa hisab; sepertiga datang membawa dosa dan kesalahan lalu diampuni; sepertiga lainnya datang dengan dosa dan kesalahan yang besar."
+          },
+          {
+            "no": 85,
+            "arab": "فَيَقُوْلُ اللهُ تَعَالَى لِلْمَلَائِكَةِ: اذْهَبُوْا وَزِنُوْهُمْ. فَيَقُوْلُوْنَ: يَا رَبَّنَا وَجَدْنَاهُمْ أَسْرَفُوْا عَلَى أَنْفُسِهِمْ وَوَجَدْنَا أَعْمَالَهُمْ مِنَ الذُّنُوْبِ كَأَمْثَالِ الْجِبَالِ، غَيْرَ أَنَّهُمْ يَشْهَدُوْنَ أَنْ لَا إِلٰهَ إِلَّا اللهُ وَأَنَّ مُحَمَّدًا رَسُوْلُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ.",
+            "latin": "Fayaqûlullâhu ta‘âlâ lil-malâ'ikati: idzhabû wazinûhum. Fayaqûlûna: yâ Rabbanâ wajadnâhum asrafû ‘alâ anfusihim wa wajadnâ a‘mâlahum minadz-dzunûbi ka-amtsâlil-jibâl, ghaira annahum yasyhadûna an lâ ilâha illallâh wa anna Muḫammadan Rasûlullâhi shallallâhu ‘alaihi wa sallam.",
+            "terjemahan": "Allah memerintahkan para malaikat untuk menimbang mereka. Para malaikat berkata bahwa dosa mereka bagaikan gunung, namun mereka tetap bersaksi bahwa tiada Tuhan selain Allah dan bahwa Muhammad SAW adalah utusan Allah."
+          },
+          {
+            "no": 86,
+            "arab": "فَيَقُوْلُ الْحَقُّ: وَعِزَّتِيْ وَجَلَالِيْ، لَا جَعَلْتُ مَنْ أَخْلَصَ لِيْ بِالشَّهَادَةِ كَمَنْ كَذَّبَ بِيْ، أَدْخِلُوْهُمُ الْجَنَّةَ بِرَحْمَتِيْ.",
+            "latin": "Fayaqûlul-Ḫaqqu: wa ‘izzatî wa jalâlî, lâ ja‘altu man akhlasha lî bisy-syahâdati kaman kadzdzaba bî; adkhilûhumul-jannata biraḫmatî.",
+            "terjemahan": "Allah berfirman: demi kemuliaan dan keagungan-Ku, tidak Aku samakan orang yang tulus bersaksi kepada-Ku dengan orang yang mendustakan-Ku. Masukkanlah mereka ke dalam surga dengan rahmat-Ku."
+          },
+          {
+            "no": 87,
+            "arab": "يَا أَعَزَّ جَوَاهِرِ الْعُقُوْدِ، وَخُلَاصَةَ إِكْسِيْرِ سِرِّ الْوُجُوْدِ، مَادِحُكَ قَاصِرٌ وَلَوْ جَاءَ بِبَذْلِ الْمَجْهُوْدِ، وَوَاصِفُكَ عَاجِزٌ عَنْ حَصْرِ مَا حَوَيْتَ مِنْ خِصَالِ الْكَرَمِ وَالْجُوْدِ، اَلْكَوْنُ إِشَارَةٌ وَأَنْتَ الْمَقْصُوْدُ.",
+            "latin": "Yâ a‘azza jawâhiril-‘uqûd, wa khulâshata iksîri sirril-wujûd, mâdiḫuka qâshirun walau jâ'a bibadzlil-majhûd, wa wâshifuka ‘âjizun ‘an ḫashri mâ ḫawaita min khishâlil-karami wal-jûd, al-kaunu isyâratun wa antal-maqshûd.",
+            "terjemahan": "Wahai mutiara paling berharga dalam untaian kemuliaan, intisari rahasia keberadaan. Orang yang memujimu tetap tidak mampu menunaikan pujian, meski mengerahkan segenap kemampuan; orang yang menggambarkanmu tak sanggup menghitung seluruh kemurahan dan kemuliaanmu."
+          },
+          {
+            "no": 88,
+            "arab": "يَا أَشْرَفَ مَنْ نَالَ الْمَقَامَ الْمَحْمُوْدَ، وَجَاءَتْ رُسُلٌ مِنْ قَبْلِكَ لٰكِنَّهُمْ بِالرِّفْعَةِ وَالْعُلَا لَكَ شُهُوْدٌ.",
+            "latin": "Yâ asyrafa man nâlal-maqâmal-maḫmûd, wa jâ'at rusulun min qablika lâkinna hum bir-rif‘ati wal-‘ulâ laka syuhûd.",
+            "terjemahan": "Wahai manusia termulia yang memperoleh maqam terpuji. Para rasul telah datang sebelum engkau, namun mereka menjadi saksi atas keluhuran dan tingginya derajatmu."
+          },
+          {
+            "no": 89,
+            "arab": "أَحْضِرُوْا قُلُوْبَكُمْ يَا مَعْشَرَ ذَوِي الْأَلْبَابِ، حَتَّى أَجْلُوَ لَكُمْ عَرَائِسَ مَعَانِي أَجَلِّ الْأَحْبَابِ، اَلْمَخْصُوْصِ بِأَشْرَفِ الْأَلْقَابِ، اَلرَّاقِيْ إِلَى حَضْرَةِ الْمَلِكِ الْوَهَّابِ، حَتَّى نَظَرَ إِلَى جَمَالِهٖ بِلَا سِتْرٍ وَلَا حِجَابٍ.",
+            "latin": "Aḫdlirû qulûbakum yâ ma‘syara dzawil-albâb, ḫattâ ajluwa lakum ‘arâ'isa ma‘ânî ajallil-aḫbâb, al-makhshûshi bi-asyrafil-alqâb, ar-râqî ilâ ḫadlratil-malikil-Wahhâb, ḫattâ nazhara ilâ jamâlihî bilâ sitrin wa lâ ḫijâb.",
+            "terjemahan": "Hadirkan hati kalian, wahai orang-orang berakal, agar tersingkap makna-makna indah tentang kekasih yang paling mulia, yang dianugerahi gelar-gelar terhormat dan diangkat ke hadirat Sang Raja Maha Pemberi."
+          },
+          {
+            "no": 90,
+            "arab": "فَلَمَّا آنَ أَوَانُ ظُهُوْرِ شَمْسِ الرِّسَالَةِ فِيْ سَمَاءِ الْجَلَالَةِ، خَرَجَ بِهِ مَرْسُوْمُ الْجَلِيْلِ لِنَقِيْبِ الْمَمْلَكَةِ جِبْرِيْلَ: يَا جِبْرِيْلُ نَادِ فِيْ سَائِرِ الْمَخْلُوْقَاتِ مِنْ أَهْلِ الْأَرْضِ وَالسَّمٰوَاتِ بِالتَّهَانِيْ وَالْبِشَارَاتِ.",
+            "latin": "Falammâ âna awânu dhuhûri syamsir-risâlati fî samâ'il-jalâlah, kharaja bihî marsûmul-Jalîli linaqîbil-mamlakati Jibrîl: yâ Jibrîlu nâdi fî sâ'iril-makhlûqâti min ahlil-ardli was-samâwâti bit-tahânî wal-bisyârât.",
+            "terjemahan": "Ketika tiba saat terbitnya matahari kerasulan di langit keagungan, keluarlah perintah Allah kepada Jibril: umumkanlah kepada seluruh makhluk di bumi dan langit ucapan selamat dan kabar gembira."
+          },
+          {
+            "no": 91,
+            "arab": "فَإِنَّ النُّوْرَ الْمَصُوْنَ وَالسِّرَّ الْمَكْنُوْنَ الَّذِيْ أَوْجَدْتُهٗ قَبْلَ وُجُوْدِ الْأَشْيَاءِ وَإِبْدَاعِ الْأَرْضِ وَالسَّمَاءِ، أَنْقُلُهٗ فِيْ هٰذِهِ اللَّيْلَةِ إِلَى بَطْنِ أُمِّهٖ مَسْرُوْرًا، أَمْلَأُ بِهِ الْكَوْنَ نُوْرًا، وَأَكْفُلُهٗ يَتِيْمًا، وَأُطَهِّرُهٗ وَأَهْلَ بَيْتِهٖ تَطْهِيْرًا.",
+            "latin": "Fa innan-nûral-mashûna was-sirral-maknûna alladzî aujadtuhu qabla wujûdil-asyyâ'i wa ibdâ‘il-ardli was-samâ'i, anquluhu fî hâdzihil-lailati ilâ bathni ummihî masrûran, amla'u bihil-kauna nûran, wa akfuluhu yatîman, wa uthahhiruhu wa ahla baitihî tathhîrâ.",
+            "terjemahan": "Sesungguhnya cahaya yang terpelihara dan rahasia yang tersimpan itu, yang diciptakan sebelum adanya berbagai makhluk, pada malam ini dipindahkan ke rahim ibunya. Dengan cahayanya alam dipenuhi, ia dipelihara meski yatim, dan ia bersama keluarganya disucikan."
+          },
+          {
+            "no": 92,
+            "arab": "فَاهْتَزَّ الْعَرْشُ طَرَبًا وَاسْتِبْشَارًا، وَازْدَادَ الْكُرْسِيُّ هَيْبَةً وَوَقَارًا، وَامْتَلَأَتِ السَّمٰوَاتُ أَنْوَارًا، وَضَجَّتِ الْمَلَائِكَةُ تَهْلِيْلًا وَتَمْجِيْدًا وَاسْتِغْفَارًا.",
+            "latin": "Fahtazzal-‘arsyu tharaban wastibsyâran, wazdâdal-kursiyyu haibatan wa waqâran, wamtala'atis-samâwâtu anwâran, wa dlajjatil-malâ'ikatu tahlîlan wa tamjîdan wastighfârâ.",
+            "terjemahan": "Maka ‘Arsy berguncang dalam kegembiraan, Kursi bertambah wibawa, langit dipenuhi cahaya, dan para malaikat bergemuruh dengan tahlil, pengagungan, dan istighfar."
+          },
+          {
+            "no": 93,
+            "arab": "سُبْحَانَ اللهِ وَالْحَمْدُ لِلّٰهِ وَلَا إِلٰهَ إِلَّا اللهُ وَاللهُ أَكْبَرُ ×٣",
+            "latin": "Subḫânallâh wal-ḫamdu lillâh wa lâ ilâha illallâhu wallâhu akbar (3x).",
+            "terjemahan": "Mahasuci Allah, segala puji bagi Allah, tiada Tuhan selain Allah, dan Allah Mahabesar (dibaca tiga kali)."
+          },
+          {
+            "no": 94,
+            "arab": "وَلَمْ تَزَلْ أُمُّهٗ تَرَى أَنْوَاعًا مِنْ فَخْرِهٖ وَفَضْلِهٖ إِلَى نِهَايَةِ تَمَامِ حَمْلِهٖ، فَلَمَّا اشْتَدَّ بِهَا الطَّلْقُ بِإِذْنِ رَبِّ الْخَلْقِ، وَضَعَتِ الْحَبِيْبَ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ سَاجِدًا شَاكِرًا حَامِدًا كَأَنَّهُ الْبَدْرُ فِيْ تَمَامِهٖ.",
+            "latin": "Wa lam tazal ummuhu tarâ anwâ‘an min fakhrihî wa fadllihî ilâ nihâyati tamâmi ḫamlih; falammasy-tadda bihath-thalqu bi-idzni rabbil-khalqi, wadla‘atil-ḫabîba shallallâhu ‘alaihi wa sallama sâjidan syâkiran ḫâmidan ka-annahu al-badru fî tamâmih.",
+            "terjemahan": "Ibunya terus menyaksikan berbagai tanda kemuliaan dan keutamaannya hingga sempurna masa kehamilan. Ketika rasa sakit melahirkan memuncak dengan izin Tuhan seluruh makhluk, beliau dilahirkan dalam keadaan sujud, bersyukur dan memuji, laksana bulan purnama yang sempurna."
+          },
+          {
+            "no": 95,
+            "arab": "وَوُلِدَ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ مَخْتُوْنًا بِيَدِ الْعِنَايَةِ، مَكْحُوْلًا بِكُحْلِ الْهِدَايَةِ، فَأَشْرَقَ بِبَهَائِهِ الْفَضَا، وَتَلَأْلَأَ الْكَوْنُ مِنْ نُوْرِهٖ وَأَضَا.",
+            "latin": "Wa wulida shallallâhu ‘alaihi wa sallama makhtûnan biyadil-‘inâyah, makḫûlan bikuḫlil-hidâyah, fa-asyraqa bibahâ'ihil-fadlâ, wa tala'la'al-kaunu min nûrihî wa adlâ.",
+            "terjemahan": "Nabi SAW dilahirkan dalam penjagaan ilahi, dalam keadaan terkhitan dan seolah bercelak dengan celak hidayah. Dengan keelokannya ruang semesta bersinar dan alam menjadi terang oleh cahayanya."
+          },
+          {
+            "no": 96,
+            "arab": "وَدَخَلَ فِيْ عَقْدِ بَيْعَتِهٖ مَنْ بَقِيَ مِنَ الْخَلَائِقِ كَمَا دَخَلَ فِيْهَا مَنْ مَضَى. أَوَّلُ فَضِيْلَةِ الْمُعْجِزَاتِ: بِخُمُوْدِ نَارِ فَارِسَ وَسُقُوْطِ الشُّرُفَاتِ، وَرُمِيَتِ الشَّيَاطِيْنُ مِنَ السَّمَاءِ بِالشُّهُبِ الْمُحْرِقَاتِ.",
+            "latin": "Wa dakhala fî ‘aqdi bai‘atihî man baqiya minal-khalâ'iqi kamâ dakhala fîhâ man madlâ. Awwalu fadlîlatil-mu‘jizâti: bikhumûdi nâri Fârisa wa suqûthisy-syurufâti, wa rumiyatisy-syayâthînu minas-samâ'i bisy-syuhubil-muḫriqât.",
+            "terjemahan": "Makhluk-makhluk sesudahnya masuk dalam ikatan penghormatan sebagaimana yang terdahulu. Di antara tanda besar kelahirannya ialah padamnya api Persia, runtuhnya bagian-bagian bangunan kerajaan, dan terusirnya setan-setan dari langit dengan meteor yang membakar."
+          },
+          {
+            "no": 97,
+            "arab": "وَرَجَعَ كُلُّ جَبَّارٍ مِنَ الْجِنِّ وَهُوَ بِصَوْلَةِ سُلْطَنَتِهٖ ذَلِيْلٌ خَاضِعٌ، لَمَّا تَأَلَّقَ مِنْ سَنَاهُ النُّوْرُ السَّاطِعُ، وَأَشْرَقَ مِنْ بَهَائِهِ الضِّيَاءُ اللَّامِعُ، حَتَّى عُرِضَ عَلَى الْمَرَاضِعِ.",
+            "latin": "Wa raja‘a kullu jabbârin minal-jinni wa huwa bishaulati sulthanatihî dzalîlun khâdli‘; lammâ ta'allaqa min sanâhun-nûrus-sâthi‘u wa asyraqa min bahâ'ihidl-dliyâ'ul-lâmi‘u, ḫattâ ‘uridla ‘alal-marâdli‘.",
+            "terjemahan": "Setiap penguasa jin menjadi hina dan tunduk ketika cahaya beliau yang terang memancar dan sinarnya menyebar, hingga tibalah saat beliau ditawarkan kepada para perempuan penyusu."
+          },
+          {
+            "no": 98,
+            "arab": "قِيْلَ: مَنْ يَكْفُلُ هٰذِهِ الدُّرَّةَ الْيَتِيْمَةَ الَّتِيْ لَا تُوْجَدُ لَهَا قِيْمَةٌ؟ قَالَتِ الطُّيُوْرُ: نَحْنُ نَكْفُلُهٗ وَنَغْتَنِمُ هِمَّتَهُ الْعَظِيْمَةَ. قَالَتِ الْوُحُوْشُ: نَحْنُ أَوْلَى بِذٰلِكَ لِكَيْ نَنَالَ شَرَفَهٗ وَتَعْظِيْمَهُ.",
+            "latin": "Qîla: man yakfulu hâdzihid-durratal-yatîmata allatî lâ tûjadu lahâ qîmah? Qâlatith-thuyûru: naḫnu nakfuluhu wa naghtanimu himmatahul-‘adhîmah. Qâlatil-wuḫûsyu: naḫnu aulâ bidzâlika likai nanâla syarafahu wa ta‘dhîmah.",
+            "terjemahan": "Diserukan: siapa yang akan mengasuh permata yatim yang tak ternilai ini? Burung-burung menawarkan diri, demikian pula hewan-hewan liar, karena ingin memperoleh bagian dari kemuliaannya."
+          },
+          {
+            "no": 99,
+            "arab": "قِيْلَ: يَا مَعْشَرَ الْأُمَمِ اسْكُنُوْا، فَإِنَّ اللهَ قَدْ حَكَمَ فِيْ سَابِقِ حِكْمَتِهِ الْقَدِيْمَةِ بِأَنَّ نَبِيَّهٗ مُحَمَّدًا صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ يَكُوْنُ رَضِيْعًا لِحَلِيْمَةَ الْحَلِيْمَةِ.",
+            "latin": "Qîla: yâ ma‘syaral-umami uskunû, fa innallâha qad ḫakama fî sâbiqi ḫikmatihil-qadîmati bi-anna nabiyyahu Muḫammadan shallallâhu ‘alaihi wa sallama yakûnu radlî‘an li-Ḫalîmatal-ḫalîmah.",
+            "terjemahan": "Diserukan: wahai seluruh makhluk, tenanglah. Allah telah menetapkan dalam hikmah-Nya sejak dahulu bahwa Nabi Muhammad SAW akan disusui oleh Halimah yang penuh kelembutan."
+          },
+          {
+            "no": 100,
+            "arab": "ثُمَّ أَعْرَضَ عَنْهُ مَرَاضِعُ الْإِنْسِ لِمَا سَبَقَ فِيْ طَيِّ الْغَيْبِ مِنَ السَّعَادَةِ لِحَلِيْمَةَ بِنْتِ أَبِيْ ذُؤَيْبٍ. فَلَمَّا وَقَعَ نَظَرُهَا عَلَيْهِ بَادَرَتْ مُسْرِعَةً إِلَيْهِ، وَوَضَعَتْهُ فِيْ حِجْرِهَا، وَضَمَّتْهُ إِلَى صَدْرِهَا، فَهَشَّ لَهَا مُتَبَسِّمًا.",
+            "latin": "Tsumma a‘radla ‘anhu marâdli‘ul-insi limâ sabaqa fî thayyil-ghaibi minas-sa‘âdati li-Ḫalîmata binti Abî Dzu'aib. Falammâ waqa‘a nazharuhâ ‘alaihi bâdarat musri‘atan ilaihi, wa wadla‘athu fî ḫijrihâ, wa dlammathu ilâ shadrihâ, fahasysya lahâ mutabassimâ.",
+            "terjemahan": "Para perempuan penyusu lain berpaling sesuai ketetapan takdir, sedangkan kebahagiaan telah disediakan bagi Halimah binti Abi Dzuaib. Ketika melihat Nabi, ia segera mendekapnya ke pangkuan dan dada; beliau menyambutnya dengan senyum."
+          },
+          {
+            "no": 101,
+            "arab": "فَخَرَجَ مِنْ ثَغْرِهٖ نُوْرٌ لَحِقَ بِالسَّمَاءِ، فَحَمَلَتْهُ إِلَى رَحْلِهَا وَارْتَحَلَتْ بِهٖ إِلَى أَهْلِهَا، فَلَمَّا وَصَلَتْ بِهِ إِلَى مُقَامِهَا عَايَنَتْ بَرَكَتَهٗ عَلَى أَغْنَامِهَا.",
+            "latin": "Fakharaja min tsaghrihî nûrun laḫiqa bis-samâ', faḫamalathu ilâ raḫlihâ wartahalat bihî ilâ ahlihâ; falammâ washalat bihî ilâ muqâmihâ ‘âyanat barakatahu ‘alâ aghnâmihâ.",
+            "terjemahan": "Dari mulut beliau terpancar cahaya seolah menuju langit. Halimah membawa beliau pulang, dan ketika tiba di tempat tinggalnya ia menyaksikan keberkahan beliau pada ternaknya."
+          },
+          {
+            "no": 102,
+            "arab": "وَكَانَتْ كُلَّ يَوْمٍ تَرَى مِنْهُ بُرْهَانًا، وَتَرْفَعُ لَهٗ قَدْرًا وَشَانًا، حَتَّى انْدَرَجَ فِيْ حُلَّةِ اللُّطْفِ وَالْأَمَانِ، وَدَخَلَ بَيْنَ إِخْوَتِهٖ مَعَ الصِّبْيَانِ.",
+            "latin": "Wa kânat kulla yaumin tarâ minhu burhânan, wa tartafa‘u lahu qadran wa syânan, ḫattâ indaraja fî ḫullatil-luthfi wal-amân, wa dakhala baina ikhwatihî ma‘ash-shibyân.",
+            "terjemahan": "Setiap hari Halimah menyaksikan tanda-tanda luar biasa dan bertambah tinggi penghormatannya kepada beliau, sampai beliau tumbuh dalam kasih sayang dan keamanan serta bermain bersama saudara-saudara sepersusuannya."
+          },
+          {
+            "no": 103,
+            "arab": "فَبَيْنَمَا الْحَبِيْبُ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ ذَاتَ يَوْمٍ نَاءٍ عَنِ الْأَوْطَانِ إِذْ أَقْبَلَ عَلَيْهِ ثَلَاثَةُ نَفَرٍ كَأَنَّ وُجُوْهَهُمُ الشَّمْسُ وَالْقَمَرُ، فَانْطَلَقَ الصِّبْيَانُ هَرَبًا وَوَقَفَ النَّبِيُّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ مُتَعَجِّبًا.",
+            "latin": "Fabainamal-ḫabîbu shallallâhu ‘alaihi wa sallama dzâta yaumin nâ'in ‘anil-authâni idz aqbala ‘alaihi tsalâtsatu nafarin ka-anna wujûhahumusy-syamsu wal-qamar; fanthalaqash-shibyânu haraban wa waqafan-nabiyyu shallallâhu ‘alaihi wa sallama muta‘ajjibâ.",
+            "terjemahan": "Pada suatu hari ketika beliau berada jauh dari rumah, datang tiga sosok yang wajahnya bagaikan matahari dan bulan. Anak-anak lain berlari ketakutan, sementara Nabi SAW tetap berdiri dengan heran."
+          },
+          {
+            "no": 104,
+            "arab": "فَأَضْجَعُوْهُ عَلَى الْأَرْضِ إِضْجَاعًا خَفِيْفًا، وَشَقُّوْا بَطْنَهُ شَقًّا لَطِيْفًا، ثُمَّ أَخْرَجُوْا قَلْبَ سَيِّدِ وَلَدِ عَدْنَانَ وَشَرَّحُوْهُ بِسِكِّيْنِ الْإِحْسَانِ، وَنَزَعُوْا مِنْهُ حَظَّ الشَّيْطَانِ، وَمَلَؤُوْهُ بِالْحِلْمِ وَالْعِلْمِ وَالْيَقِيْنِ وَالرِّضْوَانِ.",
+            "latin": "Fa-adlja‘ûhu ‘alal-ardli idljâ‘an khafîfan, wa syaqqû bathnahu syaqqan lathîfan; tsumma akhrajû qalba sayyidi waladi ‘Adnâna wa syarraḫûhu bisikkînil-iḫsân, wa naza‘û minhu ḫadhdhasy-syaithân, wa mala'ûhu bil-ḫilmi wal-‘ilmi wal-yaqîni war-ridlwân.",
+            "terjemahan": "Mereka membaringkan beliau dengan lembut, membelah dadanya, mengeluarkan hati beliau, membersihkannya dari bagian yang dinisbatkan kepada setan, lalu mengisinya dengan kelembutan, ilmu, keyakinan, dan keridaan."
+          },
+          {
+            "no": 105,
+            "arab": "وَأَعَادُوْهُ إِلَى مَكَانِهِ فَقَامَ الْحَبِيْبُ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ سَوِيًّا كَمَا كَانَ.",
+            "latin": "Wa a‘âdûhu ilâ makânihî faqâmal-ḫabîbu shallallâhu ‘alaihi wa sallama sawiyyan kamâ kân.",
+            "terjemahan": "Mereka mengembalikan hati itu ke tempatnya, lalu Sang Kekasih SAW berdiri kembali dengan sempurna seperti semula."
+          },
+          {
+            "no": 106,
+            "arab": "فَقَالَتِ الْمَلَائِكَةُ: يَا حَبِيْبَ الرَّحْمٰنِ، لَوْ عَلِمْتَ مَا يُرَادُ بِكَ مِنَ الْخَيْرِ لَعَرَفْتَ قَدْرَ مَنْزِلَتِكَ عَلَى الْغَيْرِ، وَازْدَدْتَ فَرَحًا وَسُرُوْرًا وَبَهْجَةً وَنُوْرًا.",
+            "latin": "Faqâlatil-malâ'ikatu: yâ ḫabîbar-Raḫmân, lau ‘alimta mâ yurâdu bika minal-khairi la‘arafta qadra manzilatika ‘alal-ghairi, wazdadta faraḫan wa surûran wa bahjatan wa nûrâ.",
+            "terjemahan": "Para malaikat berkata: wahai kekasih ar-Rahman, seandainya engkau mengetahui kebaikan yang dikehendaki untukmu, engkau akan mengetahui tingginya kedudukanmu dan semakin bertambah bahagia, gembira, elok, dan bercahaya."
+          },
+          {
+            "no": 107,
+            "arab": "يَا مُحَمَّدُ، أَبْشِرْ فَقَدْ نُشِرَتْ فِي الْكَائِنَاتِ أَعْلَامُ عُلُوْمِكَ، وَتَبَاشَرَتِ الْمَخْلُوْقَاتُ بِقُدُوْمِكَ، وَلَمْ يَبْقَ شَيْءٌ مِمَّا خَلَقَ اللهُ تَعَالَى إِلَّا جَاءَ لِأَمْرِكَ طَائِعًا وَلِمَقَالَتِكَ سَامِعًا.",
+            "latin": "Yâ Muḫammad, absyir faqad nusyirat fil-kâ'inâti a‘lâmu ‘ulûmika, wa tabâsyaratil-makhlûqâtu biqudûmika, wa lam yabqa syai'un mimmâ khalaqallâhu ta‘âlâ illâ jâ'a li-amrika thâ'i‘an wa limaqâlatika sâmi‘â.",
+            "terjemahan": "Wahai Muhammad, bergembiralah. Tanda-tanda ilmumu telah tersebar di alam dan seluruh makhluk menyambut kedatanganmu. Tiada sesuatu pun dari ciptaan Allah kecuali akan tunduk kepada perintahmu dan mendengar ucapanmu."
+          },
+          {
+            "no": 108,
+            "arab": "فَسَيَأْتِيْكَ الْبَعِيْرُ بِذِمَامِكَ يَسْتَجِيْرُ، وَالضَّبُّ وَالْغَزَالَةُ يَشْهَدَانِ لَكَ بِالرِّسَالَةِ، وَالشَّجَرُ وَالْقَمَرُ وَالذِّئْبُ يَنْطِقُوْنَ بِنُبُوَّتِكَ عَنْ قَرِيْبٍ.",
+            "latin": "Fasaya'tîkal-ba‘îru bidzimâmika yastajîr, wadh-dlabbu wal-ghazâlatu yasyhadâni laka bir-risâlah, wasy-syajaru wal-qamaru wadz-dzi'bu yanthiqûna binubuwwatika ‘an qarîb.",
+            "terjemahan": "Kelak unta datang memohon perlindungan kepadamu; biawak dan kijang bersaksi atas kerasulanmu; pepohonan, bulan, dan serigala pun menjadi tanda kenabianmu."
+          },
+          {
+            "no": 109,
+            "arab": "وَمَرْكَبُكَ الْبُرَاقُ إِلَى جَمَالِكَ مُشْتَاقٌ، وَجِبْرِيْلُ شَاوُوْشُ مَمْلَكَتِكَ قَدْ أَعْلَنَ بِذِكْرِكَ فِي الْآفَاقِ، وَالْقَمَرُ مَأْمُوْرٌ لَكَ بِالْاِنْشِقَاقِ، وَكُلُّ مَنْ فِي الْكَوْنِ مُتَشَوِّقٌ لِظُهُوْرِكَ مُنْتَظِرٌ لِإِشْرَاقِ نُوْرِكَ.",
+            "latin": "Wa markabukal-Burâqu ilâ jamâlika musytâq, wa Jibrîlu syâwûsyu mamlakatika qad a‘lana bidzikrika fil-âfâq, wal-qamaru ma'mûrun laka bil-insyiqâq, wa kullu man fil-kauni mutasyawwiqun lizhuhûrika muntazhirun li-isyrâqi nûrik.",
+            "terjemahan": "Buraq merindukan keindahanmu; Jibril mengumumkan namamu di berbagai penjuru; bulan menjadi salah satu tanda mukjizatmu; dan seluruh alam menanti kemunculan serta terbitnya cahayamu."
+          },
+          {
+            "no": 110,
+            "arab": "فَبَيْنَمَا الْحَبِيْبُ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ مُنْصِتٌ لِسَمَاعِ تِلْكَ الْأَشْبَاحِ، وَوَجْهُهٗ مُتَهَلِّلٌ كَنُوْرِ الصَّبَاحِ، إِذْ أَقْبَلَتْ حَلِيْمَةُ مُعْلِنَةً بِالصِّيَاحِ.",
+            "latin": "Fabainamal-ḫabîbu shallallâhu ‘alaihi wa sallama munshitun lisamâ‘i tilkal-asybâḫi, wa wajhuhu mutahallilun kanûrish-shabâḫ, idz aqbalat Ḫalîmatu mu‘linatan bish-shiyâḫ.",
+            "terjemahan": "Ketika Sang Kekasih SAW sedang mendengarkan suara-suara itu dengan wajah bersinar bagaikan pagi, Halimah datang sambil berteriak."
+          },
+          {
+            "no": 111,
+            "arab": "تَقُوْلُ: وَا غَرِيْبَاهُ. فَقَالَتِ الْمَلَائِكَةُ: يَا مُحَمَّدُ، مَا أَنْتَ بِغَرِيْبٍ، بَلْ أَنْتَ مِنَ اللهِ قَرِيْبٌ، وَأَنْتَ لَهُ صَفِيٌّ وَحَبِيْبٌ.",
+            "latin": "Taqûlu: wâ gharîbâh. Faqâlatil-malâ'ikatu: yâ Muḫammad, mâ anta bigharîb, bal anta minallâhi qarîb, wa anta lahu shafiyyun wa ḫabîb.",
+            "terjemahan": "Halimah berseru karena keheranan. Para malaikat berkata: wahai Muhammad, engkau bukan orang asing; engkau dekat dengan Allah, seorang pilihan dan kekasih-Nya."
+          },
+          {
+            "no": 112,
+            "arab": "قَالَتْ حَلِيْمَةُ: وَا وَاحِدَاهُ. فَقَالَتِ الْمَلَائِكَةُ: يَا مُحَمَّدُ، مَا أَنْتَ بِوَحِيْدٍ، بَلْ أَنْتَ صَاحِبُ التَّأْيِيْدِ، وَأَنِيْسُكَ الْحَمِيْدُ الْمَجِيْدُ، وَإِخْوَانُكَ مِنَ الْمَلَائِكَةِ وَأَهْلِ التَّوْحِيْدِ.",
+            "latin": "Qâlat Ḫalîmatu: wâ wâḫidâh. Faqâlatil-malâ'ikatu: yâ Muḫammad, mâ anta biwaḫîd, bal anta shâḫibut-ta'yîd, wa anîsukal-Ḫamîdul-Majîd, wa ikhwânuka minal-malâ'ikati wa ahlit-tauḫîd.",
+            "terjemahan": "Ketika Halimah merasa beliau sendirian, para malaikat berkata: engkau tidak sendirian; engkau mendapat pertolongan, ditemani Allah Yang Maha Terpuji lagi Mahaagung, dan saudara-saudaramu adalah para malaikat serta ahli tauhid."
+          },
+          {
+            "no": 113,
+            "arab": "قَالَتْ حَلِيْمَةُ: وَا يَتِيْمَاهُ. فَقَالَتِ الْمَلَائِكَةُ: لِلّٰهِ دَرُّكَ مِنْ يَتِيْمٍ، فَإِنَّ قَدْرَكَ عِنْدَ اللهِ عَظِيْمٌ.",
+            "latin": "Qâlat Ḫalîmatu: wâ yatîmâh. Faqâlatil-malâ'ikatu: lillâhi darruka min yatîmin, fa-inna qadraka ‘indallâhi ‘adhîm.",
+            "terjemahan": "Ketika Halimah menyebut beliau sebagai anak yatim, para malaikat berkata: sungguh mulia yatim ini, karena kedudukannya di sisi Allah sangat agung."
+          },
+          {
+            "no": 114,
+            "arab": "فَلَمَّا رَأَتْهُ حَلِيْمَةُ سَالِمًا مِنَ الْأَهْوَالِ رَجَعَتْ بِهٖ مَسْرُوْرَةً إِلَى الْأَطْلَالِ، ثُمَّ قَصَّتْ خَبَرَهُ عَلَى بَعْضِ الْكُهَّانِ وَأَعَادَتْ عَلَيْهِ مَا تَمَّ مِنْ أَمْرِهٖ وَمَا كَانَ.",
+            "latin": "Falammâ ra'athu Ḫalîmatu sâliman minal-ahwâli raja‘at bihî masrûratan ilal-athlâl, tsumma qashshat khabarahu ‘alâ ba‘dlil-kuhhâni wa a‘âdat ‘alaihi mâ tamma min amrihî wa mâ kân.",
+            "terjemahan": "Ketika Halimah melihat beliau selamat dari segala bahaya, ia pulang dengan gembira lalu menceritakan peristiwa itu kepada seorang peramal."
+          },
+          {
+            "no": 115,
+            "arab": "فَقَالَ لَهُ الْكَاهِنُ: يَا ابْنَ زَمْزَمَ وَالْمَقَامِ وَالرُّكْنِ وَالْبَيْتِ الْحَرَامِ، أَفِي الْيَقَظَةِ رَأَيْتَ هٰذَا أَمْ فِي الْمَنَامِ؟ فَقَالَ: وَحُرْمَةِ الْمَلِكِ الْعَلَّامِ، شَاهَدْتُهُمْ كِفَاحًا لَا أَشُكُّ فِيْ ذٰلِكَ وَلَا أُضَامُ.",
+            "latin": "Faqâla lahul-kâhinu: yabna Zamzama wal-maqâmi war-rukni wal-baitil-ḫarâm, afil-yaqadhati ra'aita hâdzâ am fil-manâm? Faqâla: wa ḫurmatil-malikil-‘allâm, syâhadtuhum kifâḫan lâ asyukku fî dzâlika wa lâ udlâm.",
+            "terjemahan": "Peramal itu bertanya apakah peristiwa tersebut dilihat dalam keadaan sadar atau mimpi. Beliau menegaskan bahwa beliau menyaksikannya dengan nyata dan tidak meragukannya."
+          },
+          {
+            "no": 116,
+            "arab": "فَقَالَ لَهُ الْكَاهِنُ: أَبْشِرْ أَيُّهَا الْغُلَامُ، فَأَنْتَ صَاحِبُ الْأَعْلَامِ، وَنُبُوَّتُكَ لِلْأَنْبِيَاءِ قُفْلٌ وَخِتَامٌ، عَلَيْكَ يَنْزِلُ جِبْرِيْلُ، وَعَلَى بِسَاطِ الْقُدْسِ يُخَاطِبُكَ الْجَلِيْلُ، وَمَنْ ذَا الَّذِيْ يَحْصُرُ مَا حَوَيْتَ مِنَ التَّفْضِيْلِ.",
+            "latin": "Faqâla lahul-kâhinu: absyir ayyuhal-ghulâm, fa-anta shâḫibul-a‘lâm, wa nubuwwatuka lil-anbiyâ'i quflun wa khitâm, ‘alaika yanzilu Jibrîl, wa ‘alâ bisâthil-qudsi yukhâthibukal-Jalîl, wa man dzalladzî yaḫshuru mâ ḫawaita minat-tafdlîl.",
+            "terjemahan": "Peramal itu berkata: bergembiralah, wahai anak muda. Engkau pemilik tanda-tanda besar, kenabianmu menjadi penutup para nabi, Jibril akan turun kepadamu, dan tak seorang pun mampu menghitung seluruh keutamaan yang dianugerahkan kepadamu."
+          },
+          {
+            "no": 117,
+            "arab": "وَعَنْ بَعْضِ وَصْفِ مَعْنَاكَ يَقْصُرُ لِسَانُ الْمَادِحِ الْمُطِيْلِ.",
+            "latin": "Wa ‘an ba‘dli washfi ma‘nâka yaqshuru lisânul-mâdiḫil-muthîl.",
+            "terjemahan": "Bahkan untuk menggambarkan sebagian maknamu, lisan seorang pemuji yang panjang ucapannya pun tetap tidak mampu."
+          },
+          {
+            "no": 118,
+            "arab": "وَكَانَ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ أَحْسَنَ النَّاسِ خَلْقًا وَخُلُقًا، وَأَهْدَاهُمْ إِلَى الْحَقِّ طُرُقًا، كَانَ خُلُقُهُ الْقُرْآنُ، وَشِيْمَتُهُ الْغُفْرَانُ، يَنْصَحُ لِلْإِنْسَانِ، وَيَفْسَحُ فِي الْإِحْسَانِ.",
+            "latin": "Wa kâna shallallâhu ‘alaihi wa sallama aḫsanan-nâsi khalqan wa khuluqan, wa ahdâhum ilal-ḫaqqi thuruqan, kâna khuluquhul-Qur'ânu, wa syîmatuhul-ghufrân, yanshaḫu lil-insâni, wa yafsaḫu fil-iḫsân.",
+            "terjemahan": "Nabi SAW adalah manusia yang paling indah rupa dan akhlaknya serta paling sempurna menunjukkan jalan kebenaran. Akhlaknya mencerminkan Al-Qur'an, sifatnya pemaaf, senang menasihati manusia dan melapangkan kebaikan."
+          },
+          {
+            "no": 119,
+            "arab": "وَيَعْفُوْ عَنِ الذَّنْبِ إِذَا كَانَ فِيْ حَقِّهٖ وَسَبَبِهٖ، وَإِذَا ضُيِّعَ حَقُّ اللهِ لَمْ يَقُمْ أَحَدٌ لِغَضَبِهٖ. مَنْ رَآهُ بَدِيْهَةً هَابَهُ، وَإِذَا دَعَاهُ الْمِسْكِيْنُ أَجَابَهُ.",
+            "latin": "Wa ya‘fû ‘anidz-dzanbi idzâ kâna fî ḫaqqihî wa sababih, wa idzâ dluyyi‘a ḫaqqullâhi lam yaqum aḫadun lighadlabih. Man ra'âhu badîhatan hâbah, wa idzâ da‘âhul-miskînu ajâbah.",
+            "terjemahan": "Beliau memaafkan kesalahan yang berkaitan dengan hak pribadinya. Namun jika hak Allah disia-siakan, ketegasannya sangat kuat. Siapa yang melihatnya untuk pertama kali akan segan karena wibawanya, dan bila seorang miskin memanggil beliau, beliau menjawabnya."
+          },
+          {
+            "no": 120,
+            "arab": "يَقُوْلُ الْحَقَّ وَلَوْ كَانَ مُرًّا، وَلَا يُضْمِرُ لِمُسْلِمٍ غِشًّا وَلَا ضُرًّا. مَنْ نَظَرَ فِيْ وَجْهِهٖ عَلِمَ أَنَّهٗ لَيْسَ بِوَجْهِ كَذَّابٍ، وَكَانَ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ لَيْسَ بِغَمَّازٍ وَلَا عَيَّابٍ.",
+            "latin": "Yaqûlul-ḫaqqa walau kâna murran, wa lâ yudlmiru limuslimin ghisysyan wa lâ dlurrâ. Man nazara fî wajhihî ‘alima annahu laisa biwajhi kadzdzâb; wa kâna shallallâhu ‘alaihi wa sallama laisa bighammâzin wa lâ ‘ayyâb.",
+            "terjemahan": "Beliau mengatakan kebenaran sekalipun pahit, tidak menyimpan tipu daya atau niat buruk kepada seorang muslim. Orang yang memandang wajahnya mengetahui bahwa itu bukan wajah seorang pendusta. Beliau tidak suka mencela dan tidak suka membuka aib."
+          },
+          {
+            "no": 121,
+            "arab": "إِذَا سُرَّ فَكَأَنَّ وَجْهَهُ قِطْعَةُ قَمَرٍ، وَإِذَا كَلَّمَ النَّاسَ فَكَأَنَّمَا يَجْنُوْنَ مِنْ كَلَامِهٖ أَحْلَى ثَمَرٍ، وَإِذَا تَبَسَّمَ تَبَسَّمَ عَنْ مِثْلِ حَبِّ الْغَمَامِ، وَإِذَا تَكَلَّمَ فَكَأَنَّمَا الدُّرُّ يَسْقُطُ مِنْ ذٰلِكَ الْكَلَامِ.",
+            "latin": "Idzâ surra faka-anna wajhahu qith‘atu qamarin, wa idzâ kallaman-nâsa faka-annamâ yajnûna min kalâmihî aḫlâ tsamari, wa idzâ tabassama tabassama ‘an mitsli ḫabbil-ghamâm, wa idzâ takallama faka-annamad-durru yasquthu min dzâlikal-kalâm.",
+            "terjemahan": "Ketika bergembira, wajah beliau bagaikan potongan bulan. Ketika berbicara, manusia seolah memetik buah termanis dari ucapannya. Senyumnya menyejukkan, dan kata-katanya laksana mutiara yang berjatuhan."
+          },
+          {
+            "no": 122,
+            "arab": "وَإِذَا تَحَدَّثَ فَكَأَنَّ الْمِسْكَ يَخْرُجُ مِنْ فِيْهِ، وَإِذَا مَرَّ بِطَرِيْقٍ عُرِفَ مِنْ طِيْبِهٖ أَنَّهٗ قَدْ مَرَّ فِيْهِ، وَإِذَا جَلَسَ فِيْ مَجْلِسٍ بَقِيَ طِيْبُهُ فِيْهِ أَيَّامًا وَإِنْ تَغَيَّبَ.",
+            "latin": "Wa idzâ taḫaddatsa faka-annal-miska yakhruju min fîh, wa idzâ marra bitharîqin ‘urifa min thîbihî annahu qad marra fîh; wa idzâ jalasa fî majlisin baqiya thîbuhu fîhi ayyâman wa in taghayyab.",
+            "terjemahan": "Ketika berbicara, seakan harum misik keluar dari mulutnya. Jika beliau melewati suatu jalan, keharumannya menjadi tanda bahwa beliau telah melintas; dan jika beliau duduk di suatu majelis, keharumannya masih terasa meski beliau telah pergi."
+          },
+          {
+            "no": 123,
+            "arab": "وَيُوْجَدُ مِنْهُ أَحْسَنُ طِيْبٍ وَإِنْ لَمْ يَكُنْ قَدْ تَطَيَّبَ، وَإِذَا مَشَى بَيْنَ أَصْحَابِهٖ فَكَأَنَّهُ الْقَمَرُ بَيْنَ النُّجُوْمِ الزُّهْرِ، وَإِذَا أَقْبَلَ لَيْلًا فَكَأَنَّ النَّاسَ مِنْ نُوْرِهٖ فِيْ أَوَانِ الظُّهْرِ.",
+            "latin": "Wa yûjadu minhu aḫsanu thîbin wa in lam yakun qad tathayyab; wa idzâ masyâ baina ashḫâbihî faka-annahul-qamaru bainan-nujûmiz-zuhri; wa idzâ aqbala lailan faka-annan-nâsa min nûrihî fî awânizh-zhuhr.",
+            "terjemahan": "Dari beliau tercium wangi yang sangat harum sekalipun tidak memakai wewangian. Di antara para sahabat, beliau bagaikan bulan di tengah bintang-bintang; pada malam hari, cahaya wajahnya digambarkan seolah menghadirkan terang siang."
+          },
+          {
+            "no": 124,
+            "arab": "وَكَانَ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ أَجْوَدَ بِالْخَيْرِ مِنَ الرِّيْحِ الْمُرْسَلَةِ، وَكَانَ يَرْفُقُ بِالْيَتِيْمِ وَالْأَرْمَلَةِ. قَالَ بَعْضُ وَاصِفِيْهِ: مَا رَأَيْتُ مِنْ ذِيْ لِمَّةٍ سَوْدَاءَ فِيْ حُلَّةٍ حَمْرَاءَ أَحْسَنَ مِنْ رَسُوْلِ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ.",
+            "latin": "Wa kâna shallallâhu ‘alaihi wa sallama ajwada bil-khairi minar-rîḫil-mursalah, wa kâna yarfuqu bil-yatîmi wal-armalah. Qâla ba‘dlu wâshifîh: mâ ra'aitu min dzî limmatin saudâ'a fî ḫullatin ḫamrâ'a aḫsana min Rasûlillâhi shallallâhu ‘alaihi wa sallam.",
+            "terjemahan": "Beliau lebih dermawan dalam kebaikan daripada angin yang berembus dan sangat lembut kepada anak yatim serta janda. Seorang yang menggambarkan beliau berkata bahwa ia tidak pernah melihat seorang berambut hitam dengan pakaian merah yang lebih tampan daripada Rasulullah SAW."
+          },
+          {
+            "no": 125,
+            "arab": "وَقِيْلَ لِبَعْضِهِمْ: كَأَنَّ وَجْهَهُ الْقَمَرُ؟ فَقَالَ: بَلْ أَضْوَأُ مِنَ الْقَمَرِ إِذَا لَمْ يَحُلْ دُوْنَهُ الْغَمَامُ. قَدْ غَشِيَهُ الْجَلَالُ، وَانْتَهَى إِلَيْهِ الْكَمَالُ.",
+            "latin": "Wa qîla liba‘dlihim: ka-anna wajhahul-qamar? Faqâla: bal adlwa'u minal-qamari idzâ lam yaḫul dûnahul-ghamâm. Qad ghasyiyahul-jalâlu wantahâ ilaihil-kamâl.",
+            "terjemahan": "Ketika ditanya apakah wajah beliau seperti bulan, dijawab: bahkan lebih bercahaya daripada bulan saat tidak tertutup awan. Keagungan menyelimutinya dan kesempurnaan berhimpun padanya."
+          },
+          {
+            "no": 126,
+            "arab": "قَالَ بَعْضُ وَاصِفِيْهِ: مَا رَأَيْتُ قَبْلَهٗ وَلَا بَعْدَهٗ مِثْلَهُ، فَيَعْجِزُ لِسَانُ الْبَلِيْغِ إِذَا أَرَادَ أَنْ يُحْصِيَ فَضْلَهُ.",
+            "latin": "Qâla ba‘dlu wâshifîh: mâ ra'aitu qablahu wa lâ ba‘dahu mitslah; faya‘jizu lisânul-balîghi idzâ arâda an yuḫshiya fadllah.",
+            "terjemahan": "Sebagian orang yang menggambarkan beliau berkata: aku tidak pernah melihat orang seperti beliau, baik sebelum maupun sesudahnya. Lisan orang yang paling fasih sekalipun tidak mampu menghitung seluruh keutamaannya."
+          },
+          {
+            "no": 127,
+            "arab": "فَسُبْحَانَ مَنْ خَصَّهُ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ بِالْمَحَلِّ الْأَسْنَى، وَأَسْرَى بِهٖ إِلَى قَابِ قَوْسَيْنِ أَوْ أَدْنَى، وَأَيَّدَهٗ بِالْمُعْجِزَاتِ الَّتِيْ لَا تُحْصَى.",
+            "latin": "Fasubḫâna man khashshahu shallallâhu ‘alaihi wa sallama bil-maḫallil-asnâ, wa asrâ bihî ilâ qâbi qausaini au adnâ, wa ayyadahu bil-mu‘jizâtil-latî lâ tuḫshâ.",
+            "terjemahan": "Mahasuci Allah yang mengkhususkan beliau dengan kedudukan tertinggi, memperjalankan beliau hingga kedekatan yang sangat agung, dan menguatkannya dengan mukjizat-mukjizat yang tak terhitung."
+          },
+          {
+            "no": 128,
+            "arab": "وَأَوْفَاهُ مِنْ خِصَالِ الْكَمَالِ بِمَا يَجِلُّ أَنْ يُسْتَقْصَى، وَأَعْطَاهُ خَمْسًا لَمْ يُعْطِهِنَّ أَحَدًا قَبْلَهُ، وَآتَاهُ جَوَامِعَ الْكَلِمِ فَلَمْ يُدْرِكْ أَحَدٌ فَضْلَهُ.",
+            "latin": "Wa aufâhu min khishâlil-kamâli bimâ yajillu an yustaqshâ, wa a‘thâhu khamsan lam yu‘thihinna aḫadan qablah, wa âtâhu jawâmi‘al-kalimi falam yudrik aḫadun fadllah.",
+            "terjemahan": "Allah menyempurnakan pada beliau berbagai sifat kesempurnaan yang sulit dihitung, memberinya lima keistimewaan yang tidak diberikan kepada siapa pun sebelumnya, dan menganugerahinya kemampuan menyampaikan makna luas dengan kata-kata yang singkat."
+          },
+          {
+            "no": 129,
+            "arab": "وَكَانَ لَهٗ فِيْ كُلِّ مَقَامٍ عِنْدَهٗ مَقَالٌ، وَلِكُلِّ كَمَالٍ مِنْهُ كَمَالٌ، لَا يَحُوْلُ فِيْ سُؤَالٍ وَلَا جَوَابٍ، وَلَا يَجُوْلُ لِسَانُهٗ إِلَّا فِيْ صَوَابٍ.",
+            "latin": "Wa kâna lahu fî kulli maqâmin ‘indahu maqâl, wa likulli kamâlin minhu kamâl, lâ yaḫûlu fî su'âlin wa lâ jawâb, wa lâ yajûlu lisânuhu illâ fî shawâb.",
+            "terjemahan": "Pada setiap keadaan beliau memiliki ucapan yang tepat; setiap sisi kesempurnaannya memiliki kesempurnaan lain. Beliau tidak bingung dalam pertanyaan maupun jawaban, dan lisannya tidak bergerak kecuali dalam kebenaran."
+          },
+          {
+            "no": 130,
+            "arab": "وَمَا عَسَى أَنْ يُقَالَ فِيْمَنْ وَصَفَهُ الْقُرْآنُ، وَأَعْرَبَ عَنْ فَضَائِلِهِ التَّوْرَاةُ وَالْإِنْجِيْلُ وَالزَّبُوْرُ وَالْفُرْقَانُ، وَجَمَعَ اللهُ لَهٗ بَيْنَ رُؤْيَتِهٖ وَكَلَامِهٖ، وَقَرَنَ اسْمَهٗ مَعَ اسْمِهٖ تَنْبِيْهًا عَلَى عُلُوِّ مَقَامِهٖ، وَجَعَلَهٗ رَحْمَةً لِلْعَالَمِيْنَ وَنُوْرًا، وَمَلَأَ بِمَوْلِدِهِ الْقُلُوْبَ سُرُوْرًا.",
+            "latin": "Wa mâ ‘asâ an yuqâla fîman washafahul-Qur'ân, wa a‘raba ‘an fadlâ'ilihit-Taurâtu wal-Injîlu waz-Zabûru wal-Furqân, wa jama‘allâhu lahu baina ru'yatihî wa kalâmih, wa qarana ismahu ma‘asmihî tanbîhan ‘alâ ‘uluwwi maqâmih, wa ja‘alahû raḫmatan lil-‘âlamîna wa nûran, wa mala'a bimaulidihil-qulûba surûrâ.",
+            "terjemahan": "Apa lagi yang dapat dikatakan tentang orang yang sifatnya dipuji Al-Qur'an, yang keutamaannya disebut dalam kitab-kitab terdahulu, dan yang Allah muliakan dengan kedudukan tinggi? Allah menjadikannya rahmat bagi seluruh alam dan cahaya, serta memenuhi hati dengan kegembiraan karena kelahirannya."
+          },
+          {
+            "no": 131,
+            "arab": "يَا بَدْرَ تَمٍّ حَازَ كُلَّ كَمَالِ ۞ مَاذَا يُعَبِّرُ عَنْ عُلَاكَ مَقَالِيْ",
+            "latin": "Yâ badra tammin ḫâza kulla kamâli · mâdzâ yu‘abbiru ‘an ‘ulâka maqâlî",
+            "terjemahan": "Wahai purnama sempurna yang menghimpun segala kesempurnaan, bagaimana mungkin ucapanku mampu menjelaskan keluhuranmu?"
+          },
+          {
+            "no": 132,
+            "arab": "أَنْتَ الَّذِيْ أَشْرَقْتَ فِيْ أُفُقِ الْعُلَا ۞ فَمَحَوْتَ بِالْأَنْوَارِ كُلَّ ضَلَالِ",
+            "latin": "Antalladzî asyraqta fî ufuqil-‘ulâ · famaḫauta bil-anwâri kulla dlalâli",
+            "terjemahan": "Engkaulah yang terbit di ufuk keluhuran, lalu dengan cahaya-cahayamu engkau menghapus segala kesesatan."
+          },
+          {
+            "no": 133,
+            "arab": "وَبِكَ اسْتَنَارَ الْكَوْنُ يَا عَلَمَ الْهُدَى ۞ بِالنُّوْرِ وَالْإِنْعَامِ وَالْإِفْضَالِ",
+            "latin": "Wa bikastanâral-kaunu yâ ‘alamal-hudâ · bin-nûri wal-in‘âmi wal-ifdlâli",
+            "terjemahan": "Denganmu alam menjadi terang, wahai panji petunjuk, dengan cahaya, nikmat, dan karunia."
+          },
+          {
+            "no": 134,
+            "arab": "صَلَّى عَلَيْكَ اللهُ رَبِّيْ دَائِمًا ۞ أَبَدًا مَعَ الْإِبْكَارِ وَالْآصَالِ",
+            "latin": "Shallâ ‘alaikallâhu Rabbî dâ'iman · abadan ma‘al-ibkâri wal-âshâli",
+            "terjemahan": "Semoga Allah, Tuhanku, senantiasa melimpahkan shalawat kepadamu, selama-lamanya pada pagi dan petang."
+          },
+          {
+            "no": 135,
+            "arab": "وَعَلَى جَمِيْعِ الْآلِ وَالْأَصْحَابِ مَنْ ۞ قَدْ خَصَّهُمْ رَبُّ الْعُلَا بِكَمَالِ",
+            "latin": "Wa ‘alâ jamî‘il-âli wal-ashḫâbi man · qad khashshahum Rabbul-‘ulâ bikamâli",
+            "terjemahan": "Juga kepada seluruh keluarga dan para sahabat yang telah dikhususkan oleh Tuhan Yang Mahatinggi dengan kemuliaan."
+          },
+          {
+            "no": 136,
+            "arab": "اَلْحَمْدُ لِلّٰهِ رَبِّ الْعَالَمِيْنَ. اَللّٰهُمَّ صَلِّ وَسَلِّمْ عَلٰى سَيِّدِنَا مُحَمَّدٍ وَعَلَى اٰلِهٖ وَصَحْبِهٖ أَجْمَعِيْنَ.",
+            "latin": "Al-ḫamdu lillâhi rabbil-‘âlamîn. Allâhumma shalli wa sallim ‘alâ sayyidinâ Muḫammadin wa ‘alâ âlihî wa shaḫbihî ajma‘în.",
+            "terjemahan": "Segala puji bagi Allah, Tuhan seluruh alam. Ya Allah, limpahkanlah shalawat dan salam kepada junjungan kami Nabi Muhammad, keluarga, dan seluruh sahabat beliau."
+          },
+          {
+            "no": 137,
+            "arab": "جَعَلَنَا اللهُ وَإِيَّاكُمْ مِمَّنْ يَسْتَوْجِبُ شَفَاعَتَهُ، وَيَرْجُوْ بِذٰلِكَ رَحْمَتَهُ وَرَأْفَتَهُ. اَللّٰهُمَّ بِحُرْمَةِ هٰذَا النَّبِيِّ الْكَرِيْمِ، وَاٰلِهٖ وَأَصْحَابِهٖ السَّالِكِيْنَ عَلَى مَنْهَجِهٖ الْقَوِيْمِ، اِجْعَلْنَا مِنْ خِيَارِ أُمَّتِهٖ، وَاسْتُرْنَا بِذَيْلِ حُرْمَتِهٖ، وَاحْشُرْنَا غَدًا فِيْ زُمْرَتِهٖ.",
+            "latin": "Ja‘alanallâhu wa iyyâkum mimman yastaujibu syafâ‘atahu, wa yarjû bidzâlika raḫmatahu wa ra'fatahu. Allâhumma biḫurmati hâdzan-nabiyyil-karîmi wa âlihî wa ashḫâbihis-sâlikîna ‘alâ manhajihil-qawîmi, ij‘alnâ min khiyâri ummatihî, wasturnâ bidzaili ḫurmatihî, waḫsyurnâ ghadan fî zumratihî.",
+            "terjemahan": "Semoga Allah menjadikan kami dan kalian termasuk orang-orang yang memperoleh syafaat beliau serta mengharapkan rahmat dan kasih sayang-Nya. Ya Allah, dengan kehormatan Nabi yang mulia ini, keluarga, dan sahabatnya yang menempuh jalan yang lurus, jadikanlah kami termasuk umatnya yang terpilih, tutupilah kekurangan kami dengan kehormatannya, dan kumpulkan kami kelak dalam golongannya."
+          },
+          {
+            "no": 138,
+            "arab": "وَاسْتَعْمِلْ أَلْسِنَتَنَا فِيْ مَدْحِهٖ وَنُصْرَتِهٖ، وَأَحْيِنَا مُتَمَسِّكِيْنَ بِسُنَّتِهٖ وَطَاعَتِهٖ، وَأَمِتْنَا عَلَى حُبِّهٖ وَجَمَاعَتِهٖ.",
+            "latin": "Wasta‘mil alsinatanâ fî madḫihî wa nushratihî, wa aḫyinâ mutamassikîna bisunnatihî wa thâ‘atihî, wa amitnâ ‘alâ ḫubbihî wa jamâ‘atihî.",
+            "terjemahan": "Gunakanlah lisan kami untuk memuji dan membela ajarannya, hidupkan kami dengan berpegang pada sunnah dan ketaatannya, serta wafatkan kami dalam cinta kepadanya dan dalam jamaah umatnya."
+          },
+          {
+            "no": 139,
+            "arab": "اَللّٰهُمَّ أَدْخِلْنَا مَعَهُ الْجَنَّةَ فَإِنَّهٗ أَوَّلُ مَنْ يَدْخُلُهَا، وَأَنْزِلْنَا مَعَهٗ فِيْ قُصُوْرِهَا فَإِنَّهٗ أَوَّلُ مَنْ يَنْزِلُهَا، وَارْحَمْنَا يَوْمَ يَشْفَعُ لِلْخَلَائِقِ فَتَرْحَمُهَا. اَللّٰهُمَّ ارْزُقْنَا زِيَارَتَهٗ فِيْ كُلِّ سَنَةٍ، وَلَا تَجْعَلْنَا مِنَ الْغَافِلِيْنَ عَنْكَ وَلَا عَنْهُ قَدْرَ سِنَةٍ.",
+            "latin": "Allâhumma adkhilnâ ma‘ahul-jannata fa-innahû awwalu man yadkhuluhâ, wa anzilnâ ma‘ahû fî qushûrihâ fa-innahû awwalu man yanziluhâ, warḫamnâ yauma yasyfa‘u lil-khalâ'iqi fatarḫamuhâ. Allâhummarzuqnâ ziyâratahû fî kulli sanatin, wa lâ taj‘alnâ minal-ghâfilîna ‘anka wa lâ ‘anhu qadra sinatin.",
+            "terjemahan": "Ya Allah, masukkan kami ke dalam surga bersama beliau, tempatkan kami di istana-istana surga bersamanya, dan rahmatilah kami pada hari ketika beliau memberi syafaat kepada makhluk. Karuniakan pula kepada kami kesempatan menziarahinya dan jangan jadikan kami lalai dari mengingat-Mu maupun mengingat beliau."
+          },
+          {
+            "no": 140,
+            "arab": "اَللّٰهُمَّ لَا تَجْعَلْ فِيْ مَجْلِسِنَا هٰذَا أَحَدًا إِلَّا غَسَلْتَ بِمَاءِ التَّوْبَةِ ذُنُوْبَهُ، وَسَتَرْتَ بِرِدَاءِ الْمَغْفِرَةِ عُيُوْبَهُ. اَللّٰهُمَّ إِنَّهٗ كَانَ مَعَنَا فِي السَّنَةِ الْمَاضِيَةِ إِخْوَانٌ مَنَعَهُمُ الْقَضَاءُ عَنِ الْوُصُوْلِ إِلَى مِثْلِهَا، فَلَا تَحْرِمْهُمْ مِنْ ثَوَابِ هٰذِهِ اللَّيْلَةِ وَفَضْلِهَا.",
+            "latin": "Allâhumma lâ taj‘al fî majlisinâ hâdzâ aḫadan illâ ghasalta bimâ'it-taubati dzunûbahu, wa satarta biridâ'il-maghfirati ‘uyûbahu. Allâhumma innahû kâna ma‘anâ fis-sanatil-mâdliyati ikhwânun mana‘ahumul-qadlâ'u ‘anil-wushûli ilâ mitslihâ, falâ taḫrimhum min tsawâbi hâdzihil-lailati wa fadllihâ.",
+            "terjemahan": "Ya Allah, jangan sisakan seorang pun dalam majelis ini kecuali Engkau basuh dosa-dosanya dengan air tobat dan Engkau tutupi kekurangannya dengan selimut ampunan. Ada saudara-saudara yang dahulu bersama kami namun takdir menghalangi mereka hadir pada kesempatan seperti ini; janganlah Engkau haramkan mereka dari pahala dan keutamaan malam ini."
+          },
+          {
+            "no": 141,
+            "arab": "اَللّٰهُمَّ ارْحَمْنَا إِذَا صِرْنَا مِنْ أَصْحَابِ الْقُبُوْرِ، وَوَفِّقْنَا لِعَمَلٍ صَالِحٍ يَبْقَى سَنَاهُ عَلَى مَمَرِّ الدُّهُوْرِ. اَللّٰهُمَّ اجْعَلْنَا لِآلَائِكَ ذَاكِرِيْنَ، وَلِنَعْمَائِكَ شَاكِرِيْنَ، وَلِيَوْمِ لِقَائِكَ مِنَ الذَّاكِرِيْنَ، وَأَحْيِنَا بِطَاعَتِكَ مَشْغُوْلِيْنَ.",
+            "latin": "Allâhummarḫamnâ idzâ shirnâ min ashḫâbil-qubûri, wa waffiqnâ li‘amalin shâliḫin yabqâ sanâhu ‘alâ mamarrid-duhûri. Allâhummaj‘alnâ li-âlâ'ika dzâkirîn, wa lina‘mâ'ika syâkirîn, wa liyaumi liqâ'ika minadz-dzâkirîn, wa aḫyinâ bithâ‘atika masyghûlîn.",
+            "terjemahan": "Ya Allah, rahmatilah kami ketika telah menjadi penghuni kubur dan bimbinglah kami kepada amal saleh yang cahayanya tetap bertahan sepanjang masa. Jadikan kami orang yang mengingat karunia-Mu, mensyukuri nikmat-Mu, mengingat hari perjumpaan dengan-Mu, dan hidup sibuk dalam ketaatan kepada-Mu."
+          },
+          {
+            "no": 142,
+            "arab": "وَإِذَا تَوَفَّيْتَنَا فَتَوَفَّنَا غَيْرَ مَفْتُوْنِيْنَ وَلَا مَخْذُوْلِيْنَ، وَاخْتِمْ لَنَا مِنْكَ بِخَيْرٍ أَجْمَعِيْنَ. اَللّٰهُمَّ اكْفِنَا شَرَّ الظَّالِمِيْنَ، وَاجْعَلْنَا مِنْ فِتْنَةِ هٰذِهِ الدُّنْيَا سَالِمِيْنَ. اَللّٰهُمَّ اجْعَلْ هٰذَا الرَّسُوْلَ الْكَرِيْمَ لَنَا شَفِيْعًا، وَارْزُقْنَا بِهٖ يَوْمَ الْقِيَامَةِ مَقَامًا رَفِيْعًا.",
+            "latin": "Wa idzâ tawaffaitanâ fatawaffanâ ghaira maftûnîna wa lâ makhdzûlîn, wakhtim lanâ minka bikhairin ajma‘în. Allâhummakfinâ syarradh-dhâlimîn, waj‘alnâ min fitnati hâdzihid-dunyâ sâlimîn. Allâhummaj‘al hâdzar-rasûlal-karîma lanâ syafî‘an, warzuqnâ bihî yaumal-qiyâmati maqâman rafî‘â.",
+            "terjemahan": "Ketika Engkau mewafatkan kami, wafatkan kami tanpa terjerumus dalam fitnah dan tanpa kehinaan; akhirilah hidup kami dengan kebaikan. Lindungilah kami dari kejahatan orang zalim dan fitnah dunia. Jadikan Rasul yang mulia ini pemberi syafaat bagi kami dan karuniakan kepada kami kedudukan yang tinggi pada hari kiamat."
+          },
+          {
+            "no": 143,
+            "arab": "اَللّٰهُمَّ اسْقِنَا مِنْ حَوْضِ نَبِيِّكَ مُحَمَّدٍ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ شَرْبَةً هَنِيْئَةً لَا نَظْمَأُ بَعْدَهَا أَبَدًا، وَاحْشُرْنَا تَحْتَ لِوَائِهٖ غَدًا.",
+            "latin": "Allâhummasqinâ min ḫaudli nabiyyika Muḫammadin shallallâhu ‘alaihi wa sallama syarbatan hanî'atan lâ nadhma'u ba‘dahâ abadan, waḫsyurnâ taḫta liwâ'ihî ghadâ.",
+            "terjemahan": "Ya Allah, berilah kami minum dari telaga Nabi-Mu Muhammad SAW dengan minuman yang nikmat sehingga kami tidak haus lagi selamanya, dan kumpulkan kami di bawah panjinya kelak."
+          },
+          {
+            "no": 144,
+            "arab": "اَللّٰهُمَّ اغْفِرْ لَنَا بِهٖ وَلِآبَائِنَا وَلِأُمَّهَاتِنَا وَلِمَشَايِخِنَا وَلِمُعَلِّمِيْنَا، وَذَوِي الْحُقُوْقِ عَلَيْنَا، وَلِجَمِيْعِ الْمُؤْمِنِيْنَ وَالْمُؤْمِنَاتِ، وَالْمُسْلِمِيْنَ وَالْمُسْلِمَاتِ، الْأَحْيَاءِ مِنْهُمْ وَالْأَمْوَاتِ. إِنَّكَ كَرِيْمٌ مُجِيْبُ الدَّعَوَاتِ، وَقَاضِي الْحَاجَاتِ، وَغَافِرُ الذُّنُوْبِ وَالْخَطِيْئَاتِ، يَا أَرْحَمَ الرَّاحِمِيْنَ.",
+            "latin": "Allâhummaghfir lanâ bihî wa li-âbâ'inâ wa li-ummahâtinâ wa limasyâyikhinâ wa limu‘allimînâ, wa dzawil-ḫuqûqi ‘alainâ, wa lijamî‘il-mu'minîna wal-mu'minâti wal-muslimîna wal-muslimâti, al-aḫyâ'i minhum wal-amwât. Innaka karîmun mujîbud-da‘awâti, wa qâdlil-ḫâjâti, wa ghâfirudz-dzunûbi wal-khathî'âti, yâ arḫamar-râḫimîn.",
+            "terjemahan": "Ya Allah, ampunilah kami, ayah-ibu kami, guru-guru kami, orang-orang yang berjasa kepada kami, serta seluruh mukmin dan muslim, laki-laki maupun perempuan, yang hidup maupun yang telah wafat. Sesungguhnya Engkau Mahamulia, Pengabul doa, Pemenuh segala hajat, dan Pengampun dosa serta kesalahan."
+          },
+          {
+            "no": 145,
+            "arab": "وَصَلَّى اللهُ عَلَى سَيِّدِنَا مُحَمَّدٍ وَعَلَى اٰلِهٖ وَصَحْبِهٖ وَسَلَّمَ. سُبْحَانَ رَبِّكَ رَبِّ الْعِزَّةِ عَمَّا يَصِفُوْنَ، وَسَلَامٌ عَلَى الْمُرْسَلِيْنَ، وَالْحَمْدُ لِلّٰهِ رَبِّ الْعَالَمِيْنَ. اَلْفَاتِحَةُ.",
+            "latin": "Wa shallallâhu ‘alâ sayyidinâ Muḫammadin wa ‘alâ âlihî wa shaḫbihî wa sallam. Subḫâna Rabbika Rabbil-‘izzati ‘ammâ yashifûn, wa salâmun ‘alal-mursalîn, wal-ḫamdu lillâhi Rabbil-‘âlamîn. Al-Fâtiḫah.",
+            "terjemahan": "Semoga Allah melimpahkan shalawat dan salam kepada junjungan kami Muhammad, keluarga, dan sahabatnya. Mahasuci Tuhanmu, Tuhan Yang memiliki keperkasaan, dari apa yang mereka sifatkan. Salam sejahtera atas para rasul, dan segala puji bagi Allah, Tuhan seluruh alam. Al-Fatihah."
+          }
+        ]
+      }
+    ]
+  }
+}

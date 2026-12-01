@@ -1,0 +1,2222 @@
+{
+  "metadata": {
+    "judul": "Maulid Syaroful Anam — Teks Lengkap",
+    "tanggal_scrape": "2026-12-01",
+    "bahasa": [
+      "Arab",
+      "Latin (Ad-Diba'i)",
+      "Indonesia (terjemahan)"
+    ],
+    "sumber_utama": [
+      {
+        "maulid": "Syaroful Anam",
+        "sumber": "Terjemahan Kitab Kuning — terjemahan.ahmadalfajri.com",
+        "url": "https://terjemahan.ahmadalfajri.com/maulid-syaroful-anam-dan-terjemahannya/",
+        "catatan": "12 halaman, teks Arab + terjemahan Indonesia per baris pada bagian pembuka, Mahalul Qiyam dan Doa; sebagian bagian tengah (natsar/qasidah) di sumber hanya memuat teks Arab tanpa terjemahan — dipertahankan apa adanya, terjemahan=null, tidak dibuat-buat."
+      }
+    ],
+    "sumber_pembanding": [
+      "Barisan.co — Bacaan Maulid Syaroful Anam Lengkap & Bacaan Maulid Diba Lengkap (https://barisan.co/bacaan-maulid-syaroful-anam-lengkap-teks-arab-dan-terjemah/ dan https://barisan.co/bacaan-maulid-diba-lengkap-teks-arab-dan-keutamaannya/)",
+      "RCTI+ / SINDOnews mengutip NU Online — Bacaan Maulid Syaroful Anam Lengkap Arab, Latin dan Artinya",
+      "iNews.id — Bacaan Maulid Ad Diba, Lengkap Teks Arab, Latin, Artinya serta Pdf",
+      "Kemenag Lektur — katalog kitab Maulid Syaroful Anam (72 hlm, terjemahan Hj. Mursyidah), https://lektur.kemenag.go.id/karyaulamanusantara/asset/uploads/files/Maulid%20Syaroful%20Anam.pdf",
+      "Archive.org — Maulid Ad-Diba'i edisi alKisah (PDF), https://dn790000.ca.archive.org/0/items/ebook_aswaja/maulid_ad_dibai_alkisah.pdf"
+    ],
+    "catatan_penting": [
+      "Syaroful Anam sering dicetak menyatu dengan Ad-Diba'i; keduanya disajikan terpisah di sini sesuai sumber masing-masing.",
+      "Penyebutan pengarang Syaroful Anam berbeda-beda di literatur (al-Hariri / Ibnu Jauzi / dinisbatkan kepada Ad-Diba'i); file ini memakai atribusi yang tercantum di sumber pembanding tanpa memutuskan perbedaan itu.",
+      "Teks Arab dipertahankan dengan harakat seperti di sumber; kemungkinan ada perbedaan kecil ejaan/harakat antar cetakan.",
+      "Isi kitab adalah domain publik (karya klasik abad ke-9/15 H); terjemahan Indonesia mengikuti sumber yang dikutip."
+    ],
+    "jumlah": {
+      "bagian": 21,
+      "baris": 293
+    }
+  },
+  "maulid": {
+    "id": "syaroful-anam",
+    "judul": "Maulid Syaroful Anam",
+    "judul_arab": "مَوْلِدُ شَرَفِ الْأَنَامِ",
+    "pengarang": "Dinisbatkan kepada al-Imam Syihabuddin Ahmad bin Ali bin Qasim al-Maliki al-Bukhari al-Andalusi al-Mursi al-Lakhmi (al-Hariri); sebagian literatur menisbatkan kepada Ibnu Jauzi / Ad-Diba'i — lihat catatan.",
+    "deskripsi": "Kitab maulid berisi puji-pujian dan kisah kelahiran Nabi Muhammad SAW; banyak dibaca dalam seni hadrah/ISHARI di Jawa Timur. Qasidah Assalamu'alaika Zainal Anbiya, Shalawat Badar, Mahallul Qiyam dan Wulidal Habib berasal dari kitab ini.",
+    "bagian": [
+      {
+        "judul_arab": "السَّلَامُ عَلَيْكَ",
+        "judul": "Assalamu'alaika (Salam untukmu)",
+        "items": [
+          {
+            "no": 1,
+            "arab": "السَّلَامُ عَلَيْكَ ۞ زَيْنَ الأَنْبِيَاءِ",
+            "latin": null,
+            "terjemahan": "salam untukmu wahai sebaik para nabi",
+            "no_global": 1
+          },
+          {
+            "no": 2,
+            "arab": "السَّلَامُ عَلَيْكَ ۞ أتقى الأتقياء",
+            "latin": null,
+            "terjemahan": "salam untukmu wahai orang yang paling bertakwa",
+            "no_global": 2
+          },
+          {
+            "no": 3,
+            "arab": "السَّلَامُ عَلَيْكَ ۞ أصفى الأصفياء",
+            "latin": null,
+            "terjemahan": "salam untukmu wahai sebaik orang yang di kasihi",
+            "no_global": 3
+          },
+          {
+            "no": 4,
+            "arab": "السَّلَامُ عَلَيْكَ ۞ أزكى الأزكياء",
+            "latin": null,
+            "terjemahan": "salam untukmu wahai sebaik orang yang suci",
+            "no_global": 4
+          },
+          {
+            "no": 5,
+            "arab": "السَّلَامُ عَلَيْكَ ۞ من رب السماء",
+            "latin": null,
+            "terjemahan": "salam untukmu dari tuhan langit",
+            "no_global": 5
+          },
+          {
+            "no": 6,
+            "arab": "السَّلَامُ عَلَيْكَ ۞ دام بلا انقضاء",
+            "latin": null,
+            "terjemahan": "salam untukmu selalu tanpa henti",
+            "no_global": 6
+          },
+          {
+            "no": 7,
+            "arab": "السَّلَامُ عَلَيْكَ ۞ احمد يا حبيبي",
+            "latin": null,
+            "terjemahan": "salam untukmu wahai ahmad wahai kekasihku",
+            "no_global": 7
+          },
+          {
+            "no": 8,
+            "arab": "السَّلَامُ عَلَيْكَ ۞ طه يا حبيبي",
+            "latin": null,
+            "terjemahan": "salam untukmu wahai thoha wahai kekasihku",
+            "no_global": 8
+          },
+          {
+            "no": 9,
+            "arab": "السَّلَامُ عَلَيْكَ ۞ يا مسكي وطيبي",
+            "latin": null,
+            "terjemahan": "salam untukmu wahai misikku dan harumku",
+            "no_global": 9
+          },
+          {
+            "no": 10,
+            "arab": "السَّلَامُ عَلَيْكَ ۞ يا ماحي الذنوب",
+            "latin": null,
+            "terjemahan": "salam untukmu wahai pelebur dosa",
+            "no_global": 10
+          },
+          {
+            "no": 11,
+            "arab": "السَّلَامُ عَلَيْكَ ۞ يا عون الغريب",
+            "latin": null,
+            "terjemahan": "salam untukmu wahai penolong orang yang asing",
+            "no_global": 11
+          },
+          {
+            "no": 12,
+            "arab": "السَّلَامُ عَلَيْكَ ۞ يا أحمد يا محمد",
+            "latin": null,
+            "terjemahan": "salam untukmu wahai ahmad wahai muhammad",
+            "no_global": 12
+          },
+          {
+            "no": 13,
+            "arab": "السَّلَامُ عَلَيْكَ ۞ طه يا ممجد",
+            "latin": null,
+            "terjemahan": "salam untukmu wahai thoha wahai yang di agungkan",
+            "no_global": 13
+          },
+          {
+            "no": 14,
+            "arab": "السَّلَامُ عَلَيْكَ ۞ يا كهفا ومقصد",
+            "latin": null,
+            "terjemahan": "salam untukmu wahai gua (tempat berlindung) dan tujuan",
+            "no_global": 14
+          },
+          {
+            "no": 15,
+            "arab": "السَّلَامُ عَلَيْكَ ۞ يا حسنا تفرد",
+            "latin": null,
+            "terjemahan": "salam untukmu wahai orang yang baik yang tunggal",
+            "no_global": 15
+          },
+          {
+            "no": 16,
+            "arab": "السَّلَامُ عَلَيْكَ ۞ يا جالي الكروب",
+            "latin": null,
+            "terjemahan": "salam untukmu wahai penghilang kesusahan",
+            "no_global": 16
+          },
+          {
+            "no": 17,
+            "arab": "السَّلَامُ عَلَيْكَ ۞ يا خير الأنام",
+            "latin": null,
+            "terjemahan": "salam untukmu wahai sebaik manusia",
+            "no_global": 17
+          },
+          {
+            "no": 18,
+            "arab": "السَّلَامُ عَلَيْكَ ۞ يا بدر التمام",
+            "latin": null,
+            "terjemahan": "salam untukmu wahai purnama kesempurnaan",
+            "no_global": 18
+          },
+          {
+            "no": 19,
+            "arab": "السَّلَامُ عَلَيْكَ ۞ يا نور الظلام",
+            "latin": null,
+            "terjemahan": "salam untukmu wahai cahaya kegelapan",
+            "no_global": 19
+          },
+          {
+            "no": 20,
+            "arab": "السَّلَامُ عَلَيْكَ ۞ يا كل المرام",
+            "latin": null,
+            "terjemahan": "salam untukmu wahai segala harapan",
+            "no_global": 20
+          },
+          {
+            "no": 21,
+            "arab": "السَّلَامُ عَلَيْكَ ۞ ياذا المعجزات",
+            "latin": null,
+            "terjemahan": "salam untukmu wahai pemilik beberapa mukjizat",
+            "no_global": 21
+          },
+          {
+            "no": 22,
+            "arab": "السَّلَامُ عَلَيْكَ ۞ يا ذا البينات",
+            "latin": null,
+            "terjemahan": "salam untukmu wahai pemilik bebrapa penjelasan",
+            "no_global": 22
+          },
+          {
+            "no": 23,
+            "arab": "السَّلَامُ عَلَيْكَ ۞ يا هادي الهداة",
+            "latin": null,
+            "terjemahan": "salam untukmu wahai petunjuk para petunjuk",
+            "no_global": 23
+          },
+          {
+            "no": 24,
+            "arab": "السَّلَامُ عَلَيْكَ ۞ يا ذخر العصاة",
+            "latin": null,
+            "terjemahan": "salam untukmu wahai simpanan orang-orang yang maksiat",
+            "no_global": 24
+          },
+          {
+            "no": 25,
+            "arab": "السَّلَامُ عَلَيْكَ ۞ يا حسن الصفات",
+            "latin": null,
+            "terjemahan": "salam untukmu wahai bagus sifatnya",
+            "no_global": 25
+          },
+          {
+            "no": 26,
+            "arab": "السَّلَامُ عَلَيْكَ ۞ يا ذا الموهبات",
+            "latin": null,
+            "terjemahan": "salam untukmu wahai pemilik beberapa pemberian",
+            "no_global": 26
+          },
+          {
+            "no": 27,
+            "arab": "السَّلَامُ عَلَيْكَ ۞ يا ركن الصلاح",
+            "latin": null,
+            "terjemahan": "salam untukmu wahai tian kebaikan",
+            "no_global": 27
+          },
+          {
+            "no": 28,
+            "arab": "السَّلَامُ عَلَيْكَ ۞ يا رب السماح",
+            "latin": null,
+            "terjemahan": "salam untukmu wahai pemilik kemurahan",
+            "no_global": 28
+          },
+          {
+            "no": 29,
+            "arab": "السَّلَامُ عَلَيْكَ ۞ يا زين الملاح",
+            "latin": null,
+            "terjemahan": "salam untukmu wahai sebaik orang yang baik",
+            "no_global": 29
+          },
+          {
+            "no": 30,
+            "arab": "السَّلَامُ عَلَيْكَ ۞ داع الفلاح",
+            "latin": null,
+            "terjemahan": "salam untukmu wahai pengajak kebahagiaan",
+            "no_global": 30
+          },
+          {
+            "no": 31,
+            "arab": "السَّلَامُ عَلَيْكَ ۞ يا نور الصباح",
+            "latin": null,
+            "terjemahan": "salam untukmu wahai cahaya subuh",
+            "no_global": 31
+          },
+          {
+            "no": 32,
+            "arab": "السَّلَامُ عَلَيْكَ ۞ يا حي الفلاح",
+            "latin": null,
+            "terjemahan": "salam untukmu wahai pengajak kebahagiaan",
+            "no_global": 32
+          },
+          {
+            "no": 33,
+            "arab": "السَّلَامُ عَلَيْكَ ۞ خير الأجائر",
+            "latin": null,
+            "terjemahan": "salam untukmu wahai sebaik orang yang mengampuni",
+            "no_global": 33
+          },
+          {
+            "no": 34,
+            "arab": "السَّلَامُ عَلَيْكَ ۞ يا ضوء البصائر",
+            "latin": null,
+            "terjemahan": "salam untukmu wahai cahaya mata",
+            "no_global": 34
+          },
+          {
+            "no": 35,
+            "arab": "السَّلَامُ عَلَيْكَ ۞ يا عالى المفاخر",
+            "latin": null,
+            "terjemahan": "salam untukmu wahai yang tinggi keunggulannya",
+            "no_global": 35
+          },
+          {
+            "no": 36,
+            "arab": "السَّلَامُ عَلَيْكَ ۞ يا بحر الذخائر",
+            "latin": null,
+            "terjemahan": "salam untukmu wahai lautan persiapan",
+            "no_global": 36
+          },
+          {
+            "no": 37,
+            "arab": "السَّلَامُ عَلَى الـ ۞ مقدم للإمامة",
+            "latin": null,
+            "terjemahan": "salam untuk yang dimajukan untuk imam",
+            "no_global": 37
+          },
+          {
+            "no": 38,
+            "arab": "السَّلَامُ عَلَى الـ ۞ مشفع في القيامة",
+            "latin": null,
+            "terjemahan": "salam untuk yang diterma syafaatnya di hari kiamat",
+            "no_global": 38
+          },
+          {
+            "no": 39,
+            "arab": "السَّلَامُ عَلَى الـ ۞ مظلل بالغمامة",
+            "latin": null,
+            "terjemahan": "salam untuk yang di payungi dengan awan",
+            "no_global": 39
+          },
+          {
+            "no": 40,
+            "arab": "السَّلَامُ عَلَى الـ ۞ متوج بالكرامة",
+            "latin": null,
+            "terjemahan": "salam untuk yang di beri mahkota dengan kemuliaan",
+            "no_global": 40
+          },
+          {
+            "no": 41,
+            "arab": "السَّلَامُ عَلَى الـ ۞ خلاصة من تهامة",
+            "latin": null,
+            "terjemahan": "salam untuk inti dari tanah tihama",
+            "no_global": 41
+          },
+          {
+            "no": 42,
+            "arab": "السَّلَامُ عَلَى الـ ۞ مبشر بالسلامة",
+            "latin": null,
+            "terjemahan": "salam untuk diberi kabar bahagia dengan keselamatan",
+            "no_global": 42
+          },
+          {
+            "no": 43,
+            "arab": "السَّلَامُ عَلَى ۞ محمد الرسول",
+            "latin": null,
+            "terjemahan": "salam untuk muhamad sang utusan",
+            "no_global": 43
+          },
+          {
+            "no": 44,
+            "arab": "السَّلَامُ عَلَى الـ ۞ نبي أبي البتول",
+            "latin": null,
+            "terjemahan": "salam untuk nabi ayah fatimah al batul",
+            "no_global": 44
+          },
+          {
+            "no": 45,
+            "arab": "السَّلَامُ عَلَيك ۞ يا وجه الجميل",
+            "latin": null,
+            "terjemahan": "salam untuk wajah kebaikan",
+            "no_global": 45
+          },
+          {
+            "no": 46,
+            "arab": "السَّلَامُ عَلَى الـ ۞ خليفة منك فينا",
+            "latin": null,
+            "terjemahan": "salam untuk kholifah darimi di kami",
+            "no_global": 46
+          },
+          {
+            "no": 47,
+            "arab": "أبي بكر ۞ مبيد الجاحدينا",
+            "latin": null,
+            "terjemahan": "Abu bakar penghancur orang-orang yang ingkar",
+            "no_global": 47
+          },
+          {
+            "no": 48,
+            "arab": "كذا عمر ۞ أمير المؤمنينا",
+            "latin": null,
+            "terjemahan": "juga umar pimpinan orang-orang yang beriman",
+            "no_global": 48
+          },
+          {
+            "no": 49,
+            "arab": "وذي النورين ۞ رأس الناسكينا",
+            "latin": null,
+            "terjemahan": "dan pemilik dua cahaya, kepala orang-orang yang beribadah",
+            "no_global": 49
+          },
+          {
+            "no": 50,
+            "arab": "كذا علي ۞ السامي يقينا",
+            "latin": null,
+            "terjemahan": "juga Ali yang luhur secara yakin",
+            "no_global": 50
+          },
+          {
+            "no": 51,
+            "arab": "كذا الحسنان ۞ خير العاملين",
+            "latin": null,
+            "terjemahan": "juga hasan dan husain sebaik orang yang beramal",
+            "no_global": 51
+          },
+          {
+            "no": 52,
+            "arab": "السَّلَامُ عَلَى ۞ صحابك أجمعينا",
+            "latin": null,
+            "terjemahan": "salam untuk seluruh sahabatmu semuanya",
+            "no_global": 52
+          },
+          {
+            "no": 53,
+            "arab": "وآلك كل ۞ هم والتابعين",
+            "latin": null,
+            "terjemahan": "dan keluargamu semuanya, dan orang-orang yang mengikuti",
+            "no_global": 53
+          },
+          {
+            "no": 54,
+            "arab": "وتابعهم ۞ وتابع تابعينا",
+            "latin": null,
+            "terjemahan": "dan yang mengikuti mereka dan yang mengikuti mereka",
+            "no_global": 54
+          }
+        ]
+      },
+      {
+        "judul_arab": "الصلاة على الشفيع الأبطح",
+        "judul": "Shalawat atas Sang Pemberi Syafaat",
+        "items": [
+          {
+            "no": 1,
+            "arab": "الصلاة على نبي والسلام على الرسول",
+            "latin": null,
+            "terjemahan": null,
+            "no_global": 55
+          },
+          {
+            "no": 2,
+            "arab": "الشفيع الأبطحي ومحمد عربي",
+            "latin": null,
+            "terjemahan": null,
+            "no_global": 56
+          },
+          {
+            "no": 3,
+            "arab": "خير من وطي الثرى المشقع في الورى",
+            "latin": null,
+            "terjemahan": null,
+            "no_global": 57
+          },
+          {
+            "no": 4,
+            "arab": "من به حلت عرى كل عبد مذنب",
+            "latin": null,
+            "terjemahan": null,
+            "no_global": 58
+          },
+          {
+            "no": 5,
+            "arab": "ما اله من مشبه أمته فازت به",
+            "latin": null,
+            "terjemahan": null,
+            "no_global": 59
+          },
+          {
+            "no": 6,
+            "arab": "من يمت في حبه نال كل المطلب",
+            "latin": null,
+            "terjemahan": null,
+            "no_global": 60
+          },
+          {
+            "no": 7,
+            "arab": "أنا مفتون به طامع في قربه",
+            "latin": null,
+            "terjemahan": null,
+            "no_global": 61
+          },
+          {
+            "no": 8,
+            "arab": "رب عجل لي به عل بصفو مشربي",
+            "latin": null,
+            "terjemahan": null,
+            "no_global": 62
+          },
+          {
+            "no": 9,
+            "arab": "كم شفى من مسقم كم جلا من ظلم",
+            "latin": null,
+            "terjemahan": null,
+            "no_global": 63
+          },
+          {
+            "no": 10,
+            "arab": "كم له من أنعم لفطين والغبي",
+            "latin": null,
+            "terjemahan": null,
+            "no_global": 64
+          },
+          {
+            "no": 11,
+            "arab": "كم له من مرمات كم عطايا وافرات",
+            "latin": null,
+            "terjemahan": null,
+            "no_global": 65
+          },
+          {
+            "no": 12,
+            "arab": "كم روت عنه الثقات كل علم واجب",
+            "latin": null,
+            "terjemahan": null,
+            "no_global": 66
+          },
+          {
+            "no": 13,
+            "arab": "نعم ذاك المصطفى ذوا المروءة والوفا",
+            "latin": null,
+            "terjemahan": null,
+            "no_global": 67
+          },
+          {
+            "no": 14,
+            "arab": "فضل أحمد ما اختفى شرقها والمغرب",
+            "latin": null,
+            "terjemahan": null,
+            "no_global": 68
+          },
+          {
+            "no": 15,
+            "arab": "كم به من مولع غارق في الأدمع",
+            "latin": null,
+            "terjemahan": null,
+            "no_global": 69
+          },
+          {
+            "no": 16,
+            "arab": "عقله لما دعي في محبته سبي",
+            "latin": null,
+            "terjemahan": null,
+            "no_global": 70
+          },
+          {
+            "no": 17,
+            "arab": "يا رسول الله يا خير كل الأنبيا",
+            "latin": null,
+            "terjemahan": null,
+            "no_global": 71
+          },
+          {
+            "no": 18,
+            "arab": "نجنا من هاوية يازكي المنصب",
+            "latin": null,
+            "terjemahan": null,
+            "no_global": 72
+          },
+          {
+            "no": 19,
+            "arab": "وعلى شمس الهدى أحمد مفني العدى",
+            "latin": null,
+            "terjemahan": null,
+            "no_global": 73
+          },
+          {
+            "no": 20,
+            "arab": "جد بتسليم بدا للنبي اليثربي",
+            "latin": null,
+            "terjemahan": null,
+            "no_global": 74
+          },
+          {
+            "no": 21,
+            "arab": "وصلاة كلما ماس غصن في الحمى",
+            "latin": null,
+            "terjemahan": null,
+            "no_global": 75
+          },
+          {
+            "no": 22,
+            "arab": "أو بدا بدر السما في بهيم الغيهب",
+            "latin": null,
+            "terjemahan": null,
+            "no_global": 76
+          }
+        ]
+      },
+      {
+        "judul_arab": "اِنَّا فَتَحْنَا لَكَ فَتْحًا مُّبِيْنًا",
+        "judul": "Inna Fatahna Laka Fathan Mubina (QS. Al-Fath)",
+        "items": [
+          {
+            "no": 1,
+            "arab": "اِنَّا فَتَحْنَا لَكَ فَتْحًا مُّبِيْنًا لِّيَغْفِرَ لَكَ اللّٰهُ مَا تَقَدَّمَ مِنْ ذَنْبِكَ وَ مَا تَاَخَّرَ وَيُتِمَّ نِعْمَتَهٗ عَلَيْكَ وَيَهْدِيَكَ صِرَاطًا مُّسْتَقِيْمًا",
+            "latin": null,
+            "terjemahan": null,
+            "no_global": 77
+          },
+          {
+            "no": 2,
+            "arab": "لَقَدْ جَاءَكُمْ رَسُولٌ مِّنْ أَنفُسِكُمْ عَزِيزٌ عَلَيْهِ مَا عَنِتُّمْ حَرِيصٌ عَلَيْكُم بِالْمُؤْمِنِينَ رَءُوفٌ رَّحِيمٌ",
+            "latin": null,
+            "terjemahan": null,
+            "no_global": 78
+          },
+          {
+            "no": 3,
+            "arab": "فَإِن تَوَلَّوْا فَقُلْ حَسْبِيَ اللَّهُ لَا إِلَٰهَ إِلَّا هُوَ ۖ عَلَيْهِ تَوَكَّلْتُ ۖ وَهُوَ رَبُّ الْعَرْشِ الْعَظِيمِ",
+            "latin": null,
+            "terjemahan": null,
+            "no_global": 79
+          },
+          {
+            "no": 4,
+            "arab": "صدق الله العظيم وبلغ رسوله النبي الكريم ونحن على ذلك من الشاهيدية والحمد لله رب العالمين",
+            "latin": null,
+            "terjemahan": null,
+            "no_global": 80
+          },
+          {
+            "no": 5,
+            "arab": "إِنَّ اللَّهَ وَمَلَائِكَتَهُ يُصَلُّونَ عَلَى النَّبِيِّ ۚ يَا أَيُّهَا الَّذِينَ آمَنُوا صَلُّوا عَلَيْهِ وَسَلِّمُوا تَسْلِيمًا",
+            "latin": null,
+            "terjemahan": null,
+            "no_global": 81
+          }
+        ]
+      },
+      {
+        "judul_arab": "اَلْحَمْدُ لِلَّهِ الَّذِي شَرَّفَ الْأَنَامَ بِصَاحِبِ الْمَقَامِ الْأَعْلَى",
+        "judul": "Alhamdulillahilladzi Syarrafal Anam",
+        "items": [
+          {
+            "no": 1,
+            "arab": "اَلْحَمْدُ لِلَّهِ الَّذِي شَرَّفَ الْأَنَامَ بِصَاحِبِ الْمَقَامِ الْأَعْلَى",
+            "latin": null,
+            "terjemahan": null,
+            "no_global": 82
+          },
+          {
+            "no": 2,
+            "arab": "وَكَمَّلَ السُّعُودَ بِأَكْرَمِ مَوْلُودٍ حَوَى شَرَفًا وَفَضْلاً",
+            "latin": null,
+            "terjemahan": null,
+            "no_global": 83
+          },
+          {
+            "no": 3,
+            "arab": "وَشَرَّفَ بِهِ الْآبَاءَ وَالْجُدُودَ وَمَلَأَ الْوُجُودَ بِجُودِهِ عَدْلاً",
+            "latin": null,
+            "terjemahan": null,
+            "no_global": 84
+          },
+          {
+            "no": 4,
+            "arab": "حَمَلَتْهُ أُمُّهُ آمِنَةُ فَلَمْ تَجِدْ لِحَمْلِهِ أَلَمًا وَلاَ ثِقَلاً",
+            "latin": null,
+            "terjemahan": null,
+            "no_global": 85
+          },
+          {
+            "no": 5,
+            "arab": "وَوَضَعَتْهُ مَخْتُونًا مَكْحُولاً فِي خِلَعِ الْوَقَارِ وَالْمَهَابَةِ يُجْلَى",
+            "latin": null,
+            "terjemahan": null,
+            "no_global": 86
+          },
+          {
+            "no": 6,
+            "arab": "وَوُلِدَ نَبِيُّنَا مُحَمَّدٌ بِوَجْهٍ مَا يُرَى أَحْسَنُ مِنْهُ وَلاَ أَحْلَى",
+            "latin": null,
+            "terjemahan": null,
+            "no_global": 87
+          },
+          {
+            "no": 7,
+            "arab": "بِنُورٍ كَالشَّمْسِ بَلْ هُوَ أَضْوَأُ وَأَجْلَى",
+            "latin": null,
+            "terjemahan": null,
+            "no_global": 88
+          },
+          {
+            "no": 8,
+            "arab": "وَثَغْرٍ فَاقَ دُرًّا وَلُؤْلُؤًا بَلْ هُوَ أَعْلَى وَأَغْلَى",
+            "latin": null,
+            "terjemahan": null,
+            "no_global": 89
+          },
+          {
+            "no": 9,
+            "arab": "وَأُسْرِي بِهِ لَيْلَةَ الْإِسْرَاءِ وَتَمَلَّى",
+            "latin": null,
+            "terjemahan": null,
+            "no_global": 90
+          },
+          {
+            "no": 10,
+            "arab": "وَجَعَلَ دِينَهُ عَلَى الدَّوَامِ مُسْتَعْلِيًا لاَ مُسْتَعْلَى",
+            "latin": null,
+            "terjemahan": null,
+            "no_global": 91
+          },
+          {
+            "no": 11,
+            "arab": "وَذِكْرَهُ عَلَى مَمَرِّ الْأَيَّامِ يُكَرَّرُ وَيُتْلَى",
+            "latin": null,
+            "terjemahan": null,
+            "no_global": 92
+          },
+          {
+            "no": 12,
+            "arab": "أَشْرَقَتْ لِمَوْلِدِهِ الْحَنَادِسُ شَرْقًا وَغَرْبًا وَوَعْرًا وَسَهْلاً",
+            "latin": null,
+            "terjemahan": null,
+            "no_global": 93
+          },
+          {
+            "no": 13,
+            "arab": "وَخَرَّتْ لِمَوْلِدِهِ الْأَصْنَامُ مِنْ أَعْلَى الْمَجَالِسِ خُضُوعًا وَذُلاًّ",
+            "latin": null,
+            "terjemahan": null,
+            "no_global": 94
+          },
+          {
+            "no": 14,
+            "arab": "وَارْتَجَّ إِيوَانُ كِسْـرَى وَهُوَ جَالِسٌ فَعَدِمَ الْقَوْمُ نُطْقًا وَعَقْلاً",
+            "latin": null,
+            "terjemahan": null,
+            "no_global": 95
+          },
+          {
+            "no": 15,
+            "arab": "وَخَمَدَتْ نَارُ فَارِسَ وَتَبَدَّدَ مُلْكُهُمْ جَمْعًا وَشَمْلاً وَزُخْرِفَتِ الْجِنَانُ لَيْلَةَ مَوْلِدِهِ وَاطَّلَعَ الْحَقُّ وَتَجَلَّى",
+            "latin": null,
+            "terjemahan": null,
+            "no_global": 96
+          },
+          {
+            "no": 16,
+            "arab": "وَنَادَتِ الْكَآئِنَاتُ مِنْ جَمِيعِ الْجِهَاتِ أَهْلاً وَسَهْلاً ثُمَّ أَهْلاً وَسَهْلاً",
+            "latin": null,
+            "terjemahan": null,
+            "no_global": 97
+          }
+        ]
+      },
+      {
+        "judul_arab": "صَلاَةٌ وَتَسْلِيمٌ وَأَزْكَى تَحِيَّةٍ",
+        "judul": "Shalatun wa Taslimun",
+        "items": [
+          {
+            "no": 1,
+            "arab": "صَلاَةٌ وَتَسْلِيمٌ وَأَزْكَى تَحِيَّةٍ عَلَى الْمُصْطَفَى الْمُخْتارِ خَيْرِ الْبَرِيَّةِ",
+            "latin": null,
+            "terjemahan": null,
+            "no_global": 98
+          },
+          {
+            "no": 2,
+            "arab": "بِشَهْرِ رَبِيعٍ قَدْ بَدَى نُورُهُ الْأَعْلَى فَيَا حَبَّذَا بَدْرٌ بِذَاكَ الْحِمَى يُجْلَى أَنَارَتْ بِهِ الْأَكْوَانُ شَرْقًا وَمَغْرِبًا وَأَهْلُ السَّمَا قَالُوا لَهُ مَرْحَبًا أَهْلاً وَأُلْبِسَ ثَـوْبَ النُّورِ عِـزًّا وَرِفْعَةً فَمَامِثْلُهُ فِي خِلْعَةِ الْحُسْنِ يُسْتَجْلَى",
+            "latin": null,
+            "terjemahan": null,
+            "no_global": 99
+          },
+          {
+            "no": 3,
+            "arab": "وَلَمَّا رَآهُ الْبَــدْرُ حَـارَ لِحُـسْنِهِ وَشَاهَدَ مِنْهُ بَهْجَةً تَسْلُبُ الْعَقْلاَ",
+            "latin": null,
+            "terjemahan": null,
+            "no_global": 100
+          },
+          {
+            "no": 4,
+            "arab": "وَأُطْفِئَ نُورُالشَّمْسِ مِنْ نُورِ وَجْهِهِ فَلِلَّهِ مَـا أَبْهَى وَلِلَّهِ مَـا أَحْلَى أَيَامَوْلِدَ الْمُخْتَارِ جَدَّدتَّ شَوْقَنَا إِلَى خَيْرِ مَبْعُوثٍ جَلِيلٍ حَوَى الْفَضْلاَ وَسَعْدًا مُقِيمًا بِافْتِخَـارٍ بِمَـوْلِدٍ لَهُ خَبَرٌ عَنْ حُسْنِهِ أَبَدًا يُتْلَى سَـأَلْنَا إِلَهَ الْعَـرْشِ يَرْحَمُنَا بِهِ وَيَغْفِرُ لَنَا ذَنْبًا وَيَجْمَعُ بِهِ الشَّمْلاَ عَلَيْهِ صَلاَةُ اللَّهِ مَا هَبَّتِ الصَّبَا وَمَا سَارَ حَادٍ بِالنِّيَاقِ إِلىَ الْمَعْلاَ",
+            "latin": null,
+            "terjemahan": null,
+            "no_global": 101
+          }
+        ]
+      },
+      {
+        "judul_arab": "وَرُوِيَ عَنِ النَّبِيِّ",
+        "judul": "Diriwayatkan dari Nabi",
+        "items": [
+          {
+            "no": 1,
+            "arab": "وَرُوِيَ عَنِ النَّبِيِّ أَنَّهُ قَالَ:كُنْتُ نُورًا بَيْنَ يَدَيِ اللَّهِ تَعَالَى قَبْلَ أَنْ يَخْلُقَ آدَمَ بِأَلْفَيْ عَامٍ يُسَبِّحُ اللَّهَ ذَلِكَ النُّورُ وَتُسَبِّحُ الْمَلاَئِكَةُ بِتَسْبِيحِهِ. فَلَمَّا خَلَقَ اللَّهُ تَعَالَى آدَمَ أَلْقَى ذَلِكَ النُّورَ فِي طِينَتِهِ فَأَهْبَطَنِيَ اللَّهُ تَعَالَى فِي صُلْبِ آدَمَ إِلَى الْأَرْضِ وَجَعَلَنِي فِي السَّفِينَةِ فِي صُلْبِ نُوحٍ وَجَعَلَنِي فِي صُلْبِ الْخَلِيلِ إِبْرَاهِيمَ حِينَ قُذِفَ بِهِ فِي النَّارِ وَلَمْ يَزَلْ يَنْقُلُنِي رَبِّي مِنَ الْأَصْلاَبِ الطَّاهِرَةِ إِلَى الْأَرْحَامِ الزَّكِيَّةِ الْفَاخِرِةِ حَتَّى أَخْرَجَنِيَ اللَّهُ مِنْ بَيْنِ أَبَوَيَّ وَلَمْ يَلْتَقِيَا عَلَى سِفَاحٍ قَطُّ.",
+            "latin": null,
+            "terjemahan": null,
+            "no_global": 102
+          }
+        ]
+      },
+      {
+        "judul_arab": "تَنَقَّلْتَ فِي أَصْلاَبِ أَرْبَابِ سُودَدٍ",
+        "judul": "Tanaqqalta fi Ashlabi Arbabi Sudadin",
+        "items": [
+          {
+            "no": 1,
+            "arab": "صلى الله على المدني محمد رفيع الشان",
+            "latin": null,
+            "terjemahan": null,
+            "no_global": 103
+          },
+          {
+            "no": 2,
+            "arab": "ما غرد على الفنن قمري على الأعصان",
+            "latin": null,
+            "terjemahan": null,
+            "no_global": 104
+          },
+          {
+            "no": 3,
+            "arab": "تَنَقَّلْتَ فِي أَصْلاَبِ أَرْبَابِ سُودَدٍ ۞ كَذَاالشَّمْسُ فِي أَبْرَاجِهَا تَتَنَقَّلُ",
+            "latin": null,
+            "terjemahan": "engkau berpindah-pindah dalam punggung pemilik kepemimpinan, begitu juga matahari dalam burujnya berpindah pindah",
+            "no_global": 105
+          },
+          {
+            "no": 4,
+            "arab": "وَسِرْتَ سَرِيًّا فِي بُطُونٍ تَشَـرَّفَتْ ۞ بِحَمْلٍ عَلَيْهِ فِي الْأُمُورِ الْمُعَوَّلُ",
+            "latin": null,
+            "terjemahan": "dan engkau berjalan dalam rahim yang mendapat kemuliaan yang di pegangi dalam beberapa urusan",
+            "no_global": 106
+          },
+          {
+            "no": 5,
+            "arab": "هَنِيئًا لِقَوْمٍ أَنْتَ فِيهِمْ وَمِنْهُمُ ۞ بَدَا مِنْكَ بَدْرٌ بِالْجَمَالِ مُسَـرْبَلُ",
+            "latin": null,
+            "terjemahan": "sungguh bahagian kaum yang engkau di dalamnya, dan dari mereka , dan darimu nampak purnama yang di hiasi dengan keindahan",
+            "no_global": 107
+          },
+          {
+            "no": 6,
+            "arab": "وَلِلَّهِ وَقْتٌ جِـئْتَ فِيهِ وَطالِعٌ ۞ سَعِيدٌ عَلَى أَهْلِ الْوُجُـودِ وَمُقْبِلُ",
+            "latin": null,
+            "terjemahan": "dan Allah memiliki waktu yang saat engkau datang, dan kemunculan yang bahagia untuk penghuni semesta alam yang menghadap",
+            "no_global": 108
+          },
+          {
+            "no": 7,
+            "arab": "عَلَيْهِ صَلاَةُ اللَّهِ ثُمَّ سَـلاَمُهُ ۞ بِتَعْدَادِ مَاقَطْرٌ مِنَ السُّحْبِ يَنْزِلُ",
+            "latin": null,
+            "terjemahan": "untuk beliau selawat Allah lalu salamnya, dengan hitungan yang menetes dari awan yang turun",
+            "no_global": 109
+          },
+          {
+            "no": 8,
+            "arab": "ُخِـتَامُ جَمِيـعِ الْأَنْبِيَـاءِ مُحَمَّدُ ۞ وَيَوْمَ قِيَامِ النَّاسِ يُبْعَثُ أَوَّل",
+            "latin": null,
+            "terjemahan": "akhir seluruh nabi adalah muhammad, dan di hari kiamat di bangkitkan pertama kali",
+            "no_global": 110
+          },
+          {
+            "no": 9,
+            "arab": "فَجُدْ يَارَسُولَ اللَّهِ مِنْكَ بِرَحْمَةٍ ۞ لِعَبْدٍ أَسِيرٍ بِالذُّنُوبِ مُسَـرْبَلُ",
+            "latin": null,
+            "terjemahan": "maka belirah wahai rasullah darimu rahmat bagi hamba tawanan yang ternodahi dengan dosa",
+            "no_global": 111
+          },
+          {
+            "no": 10,
+            "arab": "وَصَلِّ اِلَهِي كُلَّ يَــوْمٍ وَلَيْلَةٍ ۞ عَلَى أَحْمَدَ الْمُخْتَارِ مَوْلَى الْفَضَائِلُ",
+            "latin": null,
+            "terjemahan": "dan selawatlah wahi tuhanku setiap hari dan malam untuk ahma yang terpilih pemilik keutamaan",
+            "no_global": 112
+          }
+        ]
+      },
+      {
+        "judul_arab": "عَنْ يَزِيدَ بْنِ عَبْدِ اللَّهِ بْنِ وَهْبٍ عَنْ عَمَّتِهِ",
+        "judul": "Dari Yazid bin Abdullah bin Wahb",
+        "items": [
+          {
+            "no": 1,
+            "arab": "عَنْ يَزِيدَ بْنِ عَبْدِ اللَّهِ بْنِ وَهْبٍ عَنْ عَمَّتِهِ قَالَتْ:كُنَّا نَسْمَعُ أَنَّ آمِنَةَ لَمَّا حَمَلَتْ بِرَسُولِ اللَّهِ كَانَتْ تَقُولُ مَا شَعَرْتُ أَنِّي حَمَلْتُ وَلاَ وَجَدتُّ لَهُ ثِقَلاً وَلاَ أَلَمًا كَمَا تَجِدُ النِّسَاءُ إِلاَّ أَنِّي أَنْكَرْتُ رَفْعَ حَيضَتِي وَأَتَانِي آتٍ وَأَنَا بَيْنَ النَّوْمِ وَالْيَقَظَةِ فَقَالَ لِي: هَلْ شَعَرْتِ أَنَّكِ حَمَلْتِ فَكَأَنِّي أَقُولُ لاَ أَدْرِي فَقَالَ: إِنَّكِ قَدْ حَمَلْتِ بِسَيِّدِ هَذِهِ الْأُمَّةِ وَنَبِيِّهَا نَبِيِّ الرَّحْمَةِ وَذَلِكَ يَوْمَ الْإِثْنَيْنِ قَالَتْ فَكَانَ ذَلِكَ مِمَّا تَيَقَّنَ عِنْدِيَ الْحَمْلُ فَلَمَّا دَنَتْ وِلاَدَتِي أَتَانِي ذَلِكَ الْآتِي فَقَالَ: قُولِي أُعِيذُهُ بِالْوَاحِدِ الصَّمَدِ مِنْ شَرِّ كُلِّ ذِي حَسَدٍ قَالَتْ فَكُنْتُ أَقُولُ ذَلِكَ وَأُكَرِّرُهُ مِرَارًا. قِيلَ لَمَّا أَرَادَ اللَّهُ عَزَّ وَجَلَّ ظُهُورَ خَيْرِ خَلْقِهِ مُحَمَّدٍ أَمَرَ جِبْرِيلَ أَنْ يَقْبِضَ طِينَتَهُ مِنْ مَكَانِ قَبْرِهِ الْكَرِيمِ فَقَبَضَهَا ثُمَّ طَافَ بِهَا جَنَّاتِ النَّعِيمِ وَغَمَسَهَا فِي أَنْهَارِ التَّسْنِيمِ وَأَقْبَلَ بِهَا إِلَى مَا بَيْنَ يَدَيِ اللَّهِ الْعَلِيِّ الْعَظِيمِ وَلَهَا عَرَقٌ يَسِيلُ فَخَلَقَ اللَّهُ مِنْ ذَلِكَ الْعَرَقِ نُورَ كُلِّ نَبِيٍّ جَلِيلٍ فَجَمِيعُ الْأَنْبِيَاءِ خُلِقُوا مِنْ نُورِ مُحَمَّدٍ ثُمَّ أُودِعَت تِّلْكَ الطِّينَةُ فِي ظَهْرِ آدَمَ وَاُلْقِيَ فِيهَا النُّورُ الَّذِي سَبَقَ فَخْرُهُ وَتَقَدَّمَ فَوَقَعَتْ هُنَالِكَ طَوَائِفُ الْمَلاَئِكَةِ الْمُقَرَّبِينَ سُجَّدًا لِآدَمَ . ثُمَّ أَخَذَ اللَّهُ تَعَالَى عَلَى آدَمَ الْمَوَاثِيقَ وَالْعُهُودَ حِينَ أَمَرَ الْمَلاَئِكَةَ لَهُ بِالسُّجُودِ أَنْ لاَ يُودِعَ ذَلِكَ النُّورَ إِلاَّ فِي أَهْلِ الْكَرَمِ وَالْجُودِ الْمُطَهَّرِينَ مِنَ الدَّنَسِ وَالْجُحُودِ فَمَازَالَ ذَلِكَ النُّورُ يَتَنَقَّلُ مِنْ ظُهُورِ الْأَخْيَارِ إِلَى بُطُونِ الْأَحْرَارِ حَتَّى أَوْصَلَتْهُ يَدُ الشَّـرَفِ وَالْمَكَارِمِ إِلَى عَبْدِ اللَّهِ بْنِ عَبْدِ الْمُطَّلِبِ بْنِ هَاشِمِ. فَلَمَّا آنَ أَوَانُ وَفَاءِ عَهْدِهِ طَلَعَ فِي الْأَكْوَانِ طَالِعُ سَعْدِهِ نُشِـرَ عَلَمُ الْفُتُوَّةِ لِظُهُورِ خَاتَمِ النُّبُوَّةِ شَخَصَتْ لِعَبْدِ اللَّهِ الْأَبْصَارُ وَأَشْرَقَتْ عَلَيْهِ الْأَنْوَارُ وَأُلْبِسَ ثَوْبَ الْمَلاَحَةِ نَطَقَ بِالْبَيَانِ وَالْفَصَاحَةِ نَادَاهُ لِسَانُ الْمَشِيئَةِ يَاعَبْدَ اللَّهِ مَا يَصْلَحُ كَنْزًا لِمَا حَمَلْتَ مِنَ الْوَدِيعَةِ إِلاَّ أَحْشَاءُ آمِنَةَ الْمَنِيعَةِ الْمُطَهَّرَةِ مِنَ الدَّنَسِ وَالْأَكْدَارِ سَيِّدَةِ نِسَاءِ بَنِي النَّجَّارِ إِجْتَمَعَ شَمْلُهُ بِشَمْلِهَا إِتَّصَلَ حَبْلُهُ بِحَبْلِهَا ظَهَرَ صَفَاءُ يَقِينِهَا إِنْطَوَتْ الْأَحْشَاءُ عَلَى جَنِينِهَا سَطَعَ نُورُ النَّبِيِّ مُحَمَّدٍ فِي جَبِينِهَا. أَوَّلَ شَهْرٍ مِنْ شُهُورِ حَمْلِهَا أَتَاهَا فِي الْمَنَامِ آدَمُ وَأَعْلَمَهَا أَنَّهَا حَمَلَتْ بِأَجَلِّ الْعَالَمِ. اَلشَّهْرَ الثَّانِيَ أَتَاهَا فِي الْمَنَامِ إِدْرِيسُ وَأَخْبَرَهَا بِفَخْرِ سَيِّدِنَا مُحَمَّدٍ وَقَدْرِهِ النَّفِيسِ. اَلشَّهْرَ الثَّالِثَ أَتَاهَا فِي الْمَنَامِ نُوحٌ وَقَالَ لَهَا إِنَّكِ قَدْ حَمَلْتِ بِصَاحِبِ النَّصْـرِ وَالْفُتُوحِ. اَلشَّهْرَ الرَّابِعَ أَتَاهَا فِي الْمَنَامِ إِبْرَاهِيمُ الْخَلِيلُ وَذَكَرَ لَهَا فَضْلَ سَيِّدِنَا مُحَمَّدٍ وَمَحَلَّهُ الْجَلِيلَ. اَلشَّهْرَ الْخَامِسَ أَتَاهَا فِي الْمَنَامِ إِسْمَاعِيلُ وَبَشَّـرَهَا أَنَّ ابْنَهَا صَاحِبُ الْمَهَابَةِ وَالتَّبْجِيلِ.اَلشَّهْرَ السَّادِسَ أَتَاهَا فِي الْمَنَامِ مُوسَى الْكَلِيمُ وَأَعْلَمَهَا بِرُتْبَةِ سَيِّدِنَا مُحَمَّدٍ وَجَاهِهِ الْعَظِيمِ. اَلشَّهْرَ السَّابِعَ أَتَاهَا فِي الْمَنَامِ دَاوُدُ وَأَعْلَمَهَا أَنَّهَا حَمَلَتْ بِصَاحِبِ الْمَقَامِ الْمَحْمُودِ وَالْحَوْضِ الْمَوْرُودِ وَاللِّوَاءِ الْمَعْقُودِ وَالْكَرَمِ وَالْجُودِ. اَلشَّهْرَ الثَّامِنَ أَتَاهَا فِي الْمَنَامِ سُلَيْمَانُ وَأَخْبَرَهَا أَنَّهَا حَمَلَتْ بِنَبِيِّ آخِرِ الزَّمَانِ. اَلشَّهْرَ التَّاسِعَ أَتَاهَا فِي الْمَنَامِ عِيسـَى الْمَسِيحُ وَقَالَ لَهَا إِنَّكِ قَدْ خُصِصْتِ بِمُظْهِرِ الدِّينِ الصَّحِيحِ وَاللِّسَانِ الْفَصِيحِ وَالنَّسَبِ الصَّـرِيحِ. وَكُلُّ وَاحِدٍ مِنْهُمْ يَقُولُ لَهَا فِي نَوْمِهَا يَا آمِنَة إِذَا وَضَعْتِ شَمْسَ الْفَلاَحِ وَالْهُدَى فَسَمِّيهِ مُحَمَّدًا. فَلَمَّا اشْتَدَّ بِهَا طَلْقُ النِّفَاسِ وَلَمْ يَعْلَمْ بِهَا أَحَدٌ مِنَ النَّاسِ بَسَطَتْ أَكُفَّ شَكْوَاهَا إِلَى مَنْ يَعْلَمُ سِرَّهَا وَنَجْوَاهَا فَإِذَا هِيَ بِآسِيَةَ امْرَأَةِ فِرْعَوْنَ وَمَرْيَمَ بِنْتِ عِمْرَانَ وَجَمَاعَةٍ مِنَ الْحُورِ الْحِسَانِ أَضَاءَ مِنْ جَمَالِهِنَّ الْمَكَانُ فَذَهَبَ عَنْهَا مَا تَجِدُ مِنَ الْأَحْزَانِ.",
+            "latin": null,
+            "terjemahan": null,
+            "no_global": 113
+          }
+        ]
+      },
+      {
+        "judul_arab": "وُلِدَ الْحَبِيبُ وَخَـدُّهُ مُتَوَرِّدُ",
+        "judul": "Wulidal Habib",
+        "items": [
+          {
+            "no": 1,
+            "arab": "صلى ربنا على محمد شفيع الأنام",
+            "latin": null,
+            "terjemahan": null,
+            "no_global": 114
+          },
+          {
+            "no": 2,
+            "arab": "البدر التمام نور تجلى عليه السلام",
+            "latin": null,
+            "terjemahan": null,
+            "no_global": 115
+          },
+          {
+            "no": 3,
+            "arab": "وُلِدَ الْحَبِيبُ وَخَـدُّهُ مُتَوَرِّدُ ۞ وَالنُّورُ مِنْ وَجَنَاتِهِ يَتَوَقَّدُ",
+            "latin": null,
+            "terjemahan": null,
+            "no_global": 116
+          },
+          {
+            "no": 4,
+            "arab": "وُلِدَ الْحَـبِيبُ وَمِثْلُهُ لاَيُـولَدُ ۞ وُلِدَ الْحَبِيبُ وَخَدُّهُ مُتَوَرِّدُ",
+            "latin": null,
+            "terjemahan": null,
+            "no_global": 117
+          },
+          {
+            "no": 5,
+            "arab": "وُلِدَ الَّذِي لَوْلاَهُ مَاعُشِقَ النَّقَا ۞ كَلاَّ وَلاَ ذُكِرَ الْحِمَى وَالْمَعْهَدُ",
+            "latin": null,
+            "terjemahan": null,
+            "no_global": 118
+          },
+          {
+            "no": 6,
+            "arab": "وُلِدَ الَّذِي لَوْلاَهُ مُاذُكِرَتْ قُبَا ۞ أَصْلاً وَلاَ كَانَ الْمُحَصَّبُ يُقْصَدُ",
+            "latin": null,
+            "terjemahan": null,
+            "no_global": 119
+          },
+          {
+            "no": 7,
+            "arab": "هَذَا الْوَفِيُّ بِعَهْـدِهِ هَـذَا الَّذِي ۞ مَنْ قَدُّهُ يَاصَاحِ غُصْنٌ أَمْلَدُ",
+            "latin": null,
+            "terjemahan": null,
+            "no_global": 120
+          },
+          {
+            "no": 8,
+            "arab": "هَذَاالَّذِي خُلِعَتْ عَلَيْهِ مَلاَبِسٌ ۞ وَنَفَائِسٌ فَنَظِيرُهُ لاَ يُوجَدُ",
+            "latin": null,
+            "terjemahan": null,
+            "no_global": 121
+          },
+          {
+            "no": 9,
+            "arab": "هَذَاالَّذِي قَالَتْ مَلاَئِكَةُ السَّمَا ۞ هَذَا مَلِيحُ الْكَوْنِ هَذَا أَحْمَدُ",
+            "latin": null,
+            "terjemahan": null,
+            "no_global": 122
+          },
+          {
+            "no": 10,
+            "arab": "إِنْ كَانَ مُعْجِزُ يُوسُفٍ بِقَمِيصِهِ ۞ تَا اللَّهِ ذَا الْمَوْلُودُ مِنْهُ أَزْيَدُ",
+            "latin": null,
+            "terjemahan": null,
+            "no_global": 123
+          },
+          {
+            "no": 11,
+            "arab": "أَوْ كَانَ إِبْرَاهِيمُ أُعْطِيَ رُشْدَهُ ۞ تَاللَّهِ ذَا الْمَوْلُودُ مِنْهُ أَرْشَدُ",
+            "latin": null,
+            "terjemahan": null,
+            "no_global": 124
+          },
+          {
+            "no": 12,
+            "arab": "يَامَوْلِدَ الْمُخْتَارِ كَمْ لَكَ مِنْ ثَنَا ۞ وَمَدَائِحٍ تَعْلُو وَذِكْرٍ يُوجَـدُ",
+            "latin": null,
+            "terjemahan": null,
+            "no_global": 125
+          },
+          {
+            "no": 13,
+            "arab": "يَا عَاشِقِينَ تَوَلَّهُوا فِي حُبِّهِ ۞ هَذَا هُوَالْحَسَنُ الْجَمِيلُ الْمُفْرَدُ",
+            "latin": null,
+            "terjemahan": null,
+            "no_global": 126
+          },
+          {
+            "no": 14,
+            "arab": "ثُمَّ الصَّلاَةُ عَلَى النَّبِيِّ وَآلِهِ ۞ فِي كُلِّ يَوْمٍ مَاضِئٍ وَيُجَدِّدُ",
+            "latin": null,
+            "terjemahan": null,
+            "no_global": 127
+          }
+        ]
+      },
+      {
+        "judul_arab": "وَرَوَى مُحَمَّدُ بْنُ سَعْدٍ",
+        "judul": "Diriwayatkan Muhammad bin Sa'd",
+        "items": [
+          {
+            "no": 1,
+            "arab": "وَرَوَى مُحَمَّدُ بْنُ سَعْدٍ عَنْ جَمَاعَةٍ مِنْ أَهْلِ الْعِلْمِ أَنَّ آمِنَةَ لَمَّا حَمَلَتْ بِرَسُولِ اللَّهِ قَالَتْ: لَقَدْ عَلِقْتُ بِهِ فَمَا وَجَدْتُّ لَهُ مَشَقَّةً وَلاَ تَعَبًا. وَأَنَّهُ لَمَّا فَصَلَ عَنْهَا خَرَجَ مَعَهُ نُورٌ أَضَاءَتْ لَهُ قُصُورُ الشَّامِ وَمَا بَيْنَ الْمَشْـرِقِ وَالْمَغْرِبِ وَوَقَعَ عَلَى الْأَرْضِ مُعْتَمِدًا عَلَى يَدَيْهِ رَافِعًا بَصَـرَهُ إِلَى السَّمَاءِ صَلَّى اللَّهُ عَلَيْهِ وسَلَّمَ وَزَادَهُ فَضْلاً وَشَرَفًا لَدَيْهِ. وَرَوَى يَزِيدُ بْنُ عَبدِاللّهَِ بْنِ وَهْبٍ عَنْ عَمَّتِهِ أَنَّ آمِنَة لَمَّا وَضَعَتْ رَسُولَ اللَّهِ أَرْسَلَتْ إِلَى جَدِّهِ عَبْدِالْمُطَّلِبِ فَجَاءَهُ الْبَشِيرُ وَهُوَ جَالِسٌ فِي الْحِجْرِ فَأَخْبَرَهُ أَنَّ آمِنَة وَلَدَتْ غُلاَمًا فَسُـرَّ بِذَلِكَ سُرُورًا كَثِيرًا وَقَامَ هُوَ وَمَنْ مَعَهُ فَدَخَلَ عَلَيْهَا فَأَخْبَرَتْهُ بِكُلِّ مَا رَأَتْهُ وَمَا قِيلَ لَهَا وَمَا أُمِرَتْ بِهِ فَأَخَذَهُ جَدُّهُ عَبدُ الْمُطَّلِبِ وَأَدْخَلَهُ الْكَعْبَةَ وَقَامَ عِنْدَهَا يَدْعُو اللَّهَ وَيَشْكُرُهُ عَزَّ وَجَلَّ عَلَى مَا أَعْطَاهُ. وَرُوِيَ أَنَّهُ قَالَ يَوْمَئِذٍ شِعْرًا.",
+            "latin": null,
+            "terjemahan": null,
+            "no_global": 128
+          },
+          {
+            "no": 2,
+            "arab": "اَلْحَمْدُ لِلَّهِ الَّذِي أَعْـطَـانِي ۞ هَذَا الْغُلاَمَ الطَّيِّبَ الْأَرْدَانِ قَدْ سَّادَ فِي الْمَهْدِ عَلَى الْغِلْمَانِ ۞ أُعِيذُهُ بِالْبَيْتِ ذِي الْأَرْكَانِ حَتَّى أَرَاهُ بَـالِـغَ الْبَـيَـانِ ۞ أُعِيذُهُ مِنْ شَرِّ ذِي شَنْآنٍ مِنْ حَاسِدٍ مُضْطَرِبِ الْعَيْنَانِ ۞ أَنْتَ الَّذِي سُمِّيتَ فِي الْقُرْآنِ أَحْمَدَ مَكْتُـوبًا عَلَى الْجِـنَانِ ۞ صَلَّى عَلَيْكَ اللَّهُ فِي الْأَحْيَانِ أَحْمَدُهُ فِي السِّـرِّ وَالْإِعْـلاَنِ ۞ حَقًّا عَلَى الْإِسْلاَمِ وَالْإِيمَانِ",
+            "latin": null,
+            "terjemahan": null,
+            "no_global": 129
+          },
+          {
+            "no": 3,
+            "arab": "يا ربنا بالمصطفى العدنان إغفر ذنوبي ثم أصلح شاني",
+            "latin": null,
+            "terjemahan": null,
+            "no_global": 130
+          }
+        ]
+      },
+      {
+        "judul_arab": "فَسُبْحَانَ مَنْ أَبْرَزَ فِي شَهْرِ رَبِيعِ الْأَوَّلِ",
+        "judul": "Subhana Man Abraza fi Syahri Rabi'il Awwal",
+        "items": [
+          {
+            "no": 1,
+            "arab": "فَسُبْحَانَ مَنْ أَبْرَزَ فِي شَهْرِ رَبِيعِ الْأَوَّلِ طَلْعَةَ قَمَرِ الْوُجُودِ فَمَا أَجْمَلَهَا مِنْ طَلْعَةٍ وَأَبْهَاهَا وَمَا أَحْسَنَهَا مِنْ مَحَاسِنَ وَأَحْلاَهَا حَمَلَتْ بِهِ آمِنَةُ فَجَاءَهَا آدَمُ وَهَنَّاهَا وَوَقَفَ نُوحٌ عَلَى بَابِهَا وَنَادَاهَا وَأَتَاهَا الْخَلِيلُ يُبَشِّرُهَا بِمَا أَتَاهَا وَقَصَدَ حِلَّتَهَا مُوسَى الْكَلِيمُ وَسَلَّمَ عَلَيْهَا وَحَيَّاهَا. كُلُّ ذَلِكَ لِأَجْلِ هَذَا الْمَوْلُودِ الَّذِي تَشَـرَّفَتْ بِهِ الْأَرْضُ وَثَرَاهَا وَجَاءَتِ الطُّيُورُ مِنْ أَوْكَارِهَا وَفِنَاهَا وَخَرَجَتِ الْحُورُ وَعَلَيْهِنَّ خِلَعُ السُّـرُورِ وَهُنَّ يُنَادِينَ مَا هَذَا النُّورُ الَّذِي مَلَأَ الْبِقَاعَ وَكَسَاهَا فَقَالَ جِبْرِيلُ قَدْ وُلِدَ مَنْ فَاقَ الْبَرِيَّةَ وَمَا عَدَاهَا وَخَرَّتْ لِمَوْلِدِهِ الْأَصْنَامُ وَتَهَدَّمَتْ صَوَامِعُ الْكُهَّانِ وَزَالَ بِنَاهَا وَحَمَلَهُ جِبْرِيلُ عَلَى يَدَيْهِ وَهُوَ يُقَبِّلُ بَيْنَ عَيْنَيْهِ وَيَقُولُ لَهُ: أَنْتَ حـم.أَنْتَ يـس.أَنْتَ طـه.أَنْتَ وَلِيُّ النُّفُوسِ الْمُؤْمِنَةِ أَنْتَ مَوْلاَهَا.",
+            "latin": null,
+            "terjemahan": null,
+            "no_global": 131
+          }
+        ]
+      },
+      {
+        "judul_arab": "بَدَتْ لَنَا فِي رَبِيعٍ طَلْعَةُ الْقَمَرِ",
+        "judul": "Badat Lana fi Rabi'in Thal'atul Qamar",
+        "items": [
+          {
+            "no": 1,
+            "arab": "يا مصطفى شيء لله يا نور من نور اله",
+            "latin": null,
+            "terjemahan": null,
+            "no_global": 132
+          },
+          {
+            "no": 2,
+            "arab": "يا خاتم الأنبياء يا سيد المرسلين",
+            "latin": null,
+            "terjemahan": null,
+            "no_global": 133
+          },
+          {
+            "no": 3,
+            "arab": "بَدَتْ لَنَا فِي رَبِيعٍ طَلْعَةُ الْقَمَرِ ۞ مِنْ وَجْهِ مَنْ فَاقَ كُلَّ الْبَدْوِ وَالْحَضَرِ",
+            "latin": null,
+            "terjemahan": null,
+            "no_global": 134
+          },
+          {
+            "no": 4,
+            "arab": "جَلَوْهُ فِي الْكَوْنِ وَالْأَمْلاَكُ تَحْجُبُهُ ۞ فِي طَلْعَةِ الْحُسْنِ بَيْنَ التِّيهِ وَالْحُفَرِ",
+            "latin": null,
+            "terjemahan": null,
+            "no_global": 135
+          },
+          {
+            "no": 5,
+            "arab": "وَكَانَ فِي مِثْلِ هَذَا الشَّهْرِ مَوْلِدُهُ ۞ أَكْرِمْ بِمَوْلِدِ خَيْرِالْخَلْقِ وَالْبَشَـرِ",
+            "latin": null,
+            "terjemahan": null,
+            "no_global": 136
+          },
+          {
+            "no": 6,
+            "arab": "تَجَمَّعَ الْحُسْنُ فِيهِ فَهُوَ وَاحِدُهُ ۞ جَلَوْهُ فِي صُورَةٍ فَاقَتْ عَلَى الصُّوَرِ",
+            "latin": null,
+            "terjemahan": null,
+            "no_global": 137
+          },
+          {
+            "no": 7,
+            "arab": "مَتَى أَرَى رَبْعَهُ يَاسَعْدُ أَسْعَ لَهُ ۞ سَعْيًا عَلَى الرَّأْسِ بَلْ سَعْيًاعَلَى الْبَصَـرِ",
+            "latin": null,
+            "terjemahan": null,
+            "no_global": 138
+          },
+          {
+            "no": 8,
+            "arab": "إِنْ لَمْ أَزُرْ قَبْرَهُ يَاسَعْدُ فِي عُمُرِي ۞ مِنْ بَعْدِ هَذَاالْجَفَا وَاضَيْعَةَ الْعُمُرِ",
+            "latin": null,
+            "terjemahan": null,
+            "no_global": 139
+          },
+          {
+            "no": 9,
+            "arab": "تَقَسَّمَ الْحُبُّ فِيهِ كُلَّ جَارِحَةٍ ۞ فَالْوَجْدُ لِلْقَلْبِ وَالْأَجْفَانُ لِلسَّهَرِ",
+            "latin": null,
+            "terjemahan": null,
+            "no_global": 140
+          },
+          {
+            "no": 10,
+            "arab": "صَلَّى عَليْهِ إِلَهُ الْعَرْشِ مَاصَدَحَتْ ۞ حَمَائِمُ الْوَرْقِ فِي الْآصَالِ وَالْبُكَرِ",
+            "latin": null,
+            "terjemahan": null,
+            "no_global": 141
+          }
+        ]
+      },
+      {
+        "judul_arab": "فَلَمّاَ آنَ أَوَانُ مَوْلِدِهِ الْكَرِيمْ",
+        "judul": "Falamma Ana Awanu Maulidihil Karim",
+        "items": [
+          {
+            "no": 1,
+            "arab": "فَلَمّاَ آنَ أَوَانُ مَوْلِدِهِ الْكَرِيمْ",
+            "latin": null,
+            "terjemahan": "dan ketika datang waktu kelahiran beliau yang mulia",
+            "no_global": 142
+          },
+          {
+            "no": 2,
+            "arab": "وَحَانَ مَقْدَمُهُ الشَّـرِيفُ الْعَظِيمُ",
+            "latin": null,
+            "terjemahan": "dan datang kedatangan beliau yang mulia dan agung",
+            "no_global": 143
+          },
+          {
+            "no": 3,
+            "arab": "صَاحَ سَاؤُسُ الْإِشَارَةِ بِالْبِشَارَةِ لِأَهْلِ الْأَرْضِ أَجْمَعِينْ",
+            "latin": null,
+            "terjemahan": "menjerit pemberi isyarat dengan kabar bahagia kepada seluruh penduduk bumi",
+            "no_global": 144
+          },
+          {
+            "no": 4,
+            "arab": "وَمَا أَرْسَلْنَاكَ إِلاَّ رَحْمَةً لِلْعَالَمِينْ",
+            "latin": null,
+            "terjemahan": "dan aku tidak mengutusmu keculai rahmat untuk seluruh alam",
+            "no_global": 145
+          },
+          {
+            "no": 5,
+            "arab": "فَعِنْدَ ذَلِكَ حَفَّتْ بِأُمِّهِ آمِنَةَ الْمَلاَئِكَةُ الْأَبْرَارُ",
+            "latin": null,
+            "terjemahan": "dan ketika itu para malaikat yang baik mengelilingi ibu beliau aminah",
+            "no_global": 146
+          },
+          {
+            "no": 6,
+            "arab": "تَحْجُبُهَا بِأَجْنِحَتِهَا عَنْ أَعْيُنِ الْأَغْيَارِ",
+            "latin": null,
+            "terjemahan": "para malaikat mengahalangi aminah dengan sayap-sayap mereka dari mata makhluk",
+            "no_global": 147
+          },
+          {
+            "no": 7,
+            "arab": "فَوَقَفَ عَنْ يَمِينِهَا مِيكَائِيلُ وَبَيْنَ يَدَيْهَا جَبْرَائِيلُ",
+            "latin": null,
+            "terjemahan": "maka berdiri dari samping kanan aminah mikail, dan didepat aminah jibril",
+            "no_global": 148
+          },
+          {
+            "no": 8,
+            "arab": "وَلَهُمْ زَجَلٌ بِالتَّسْبِيحِ وَالتَّقْدِيسِ وَالتَّهْلِيلِ لِلْمَلِكِ الْجَلِيلِ",
+            "latin": null,
+            "terjemahan": "dan mereka memiliki gemuruh dengan tasbih, menyujikan, tahlil pada raya yang agung",
+            "no_global": 149
+          },
+          {
+            "no": 9,
+            "arab": "وَأَقْبَلَتِ الْحُورُ الْعِينُ إِلَى أُمِّهِ آمِنَة",
+            "latin": null,
+            "terjemahan": "dan bidadari yang yang baik matanya menghadap kepada ibu beliau aminah",
+            "no_global": 150
+          },
+          {
+            "no": 10,
+            "arab": "تُبَشِّـرُهَا بِأَنَّهَا مِنْ جَمِيعِ الْمَخَاوِفِ آمِنَةٌ",
+            "latin": null,
+            "terjemahan": "memberi kabar bahwa ia adalah oerang yang aman dari segala yeng menakutkan",
+            "no_global": 151
+          },
+          {
+            "no": 11,
+            "arab": "وَتَنُوبُ عَنِ الْقَوَابلِ الْبَشَـرِيَّة",
+            "latin": null,
+            "terjemahan": "dan menghidar dari (kejelekan) yang menghadap manusia",
+            "no_global": 152
+          },
+          {
+            "no": 12,
+            "arab": "وَتُبَشِّـرُهَا بِالسَّعَادَةِ الْأَبَدِيَّةِ",
+            "latin": null,
+            "terjemahan": "dan memberi kabar aminah dengan kebagiaan yang kekal",
+            "no_global": 153
+          },
+          {
+            "no": 13,
+            "arab": "وَالْغُرَّةِ الْقَمَرِيَّةِ وَالطَّلْعَةِ الْمُحَمَّدِيَّةِ",
+            "latin": null,
+            "terjemahan": "dan cahaya seperti rembulan, dan kemunculan muhammad",
+            "no_global": 154
+          },
+          {
+            "no": 14,
+            "arab": "أَخَذَهَا الْمَخَاضُ وَاشْتَدَّ بِهَا آلاَمُهُ",
+            "latin": null,
+            "terjemahan": "ia mengalami kontraksi, dan sangat sakitnya",
+            "no_global": 155
+          },
+          {
+            "no": 15,
+            "arab": "فَوَلَدَتِ النَّبِيَّ كَأَنَّهُ الْبَدْرُ فِي تَمَامِهِ",
+            "latin": null,
+            "terjemahan": "lalu ia melahirkan nabi seakan belia adalah purnama dalam kesempurnaannya",
+            "no_global": 156
+          }
+        ]
+      },
+      {
+        "judul_arab": "مَحَلُّ القِيَام",
+        "judul": "Mahallul Qiyam (saat berdiri)",
+        "items": [
+          {
+            "no": 1,
+            "arab": "يَانَبِــــى سَلَامٌ عَلَيْكَ ۞ يَارَسُوْلَ سَـــــلَامٌ عَلَيْـــكَ",
+            "latin": null,
+            "terjemahan": "wahai nabi, salam untukmu, wahai rasul salam untukmu",
+            "no_global": 157
+          },
+          {
+            "no": 2,
+            "arab": "يَاحَبِيْبْ سٰـــــلَامٌ عَلَيْــــكَ ۞ صَــلَوٰاتُ اللهِ عَلَيْـــكَ",
+            "latin": null,
+            "terjemahan": "wahai kekasih salam untukmu, selawat Allah untukmu",
+            "no_global": 158
+          },
+          {
+            "no": 3,
+            "arab": "اَشْرَقَ الْبَــــدْرُ عَـلَيْــــــنَا ۞ فَاخْتَـــفَـــتْ مِنْـــــهُ الْبُــــدُوْرُ",
+            "latin": null,
+            "terjemahan": "purnama terbit di antara kami, dan karenanya purnama-purnama lain tenggelam",
+            "no_global": 159
+          },
+          {
+            "no": 4,
+            "arab": "مِثْلَ حُسْنِـــكْ مَا رَاَيْــــنَا ۞ قَــــطُّ يَاوَجْــــهَ السُّـــــرُوْرِ",
+            "latin": null,
+            "terjemahan": "kami tidak pernah melihat perumpamaan kabaikanmu, wahai wajah kebahagiaan",
+            "no_global": 160
+          },
+          {
+            "no": 5,
+            "arab": "اَنْتَ شَمْـــــسٌ اَنْتَ بَـــدْرٌ ۞ اَنْتَ نُــــوْرٌ فَــوْقَ نُــوْرٍ",
+            "latin": null,
+            "terjemahan": "engkau matahari, engkau purnama, enkau cahaya di atas segala cahaya",
+            "no_global": 161
+          },
+          {
+            "no": 6,
+            "arab": "اَنْتَ اِكْسِــــيْرٌ وَغَــالِــي ۞ اَنْتَ مِصْبَــاحُ الصُّـــدُوْرِ",
+            "latin": null,
+            "terjemahan": "enkau iksir, dan mahal, engkau lentera hati",
+            "no_global": 162
+          },
+          {
+            "no": 7,
+            "arab": "يَاحَبِيْبِــــيْ يَامُــــحَمَّدُ ۞يَاعَرُوْسَ الْخَــافِقَـــــيْنِ",
+            "latin": null,
+            "terjemahan": "wahai kekasihku, wahai muhammad, wahai pengantin alam dua alam",
+            "no_global": 163
+          },
+          {
+            "no": 8,
+            "arab": "يَامُؤَيَّدْ يَامُمَجَّـــدُ ۞ يَاإِمَامَ الْقِبْلَتَـــــيْنِ",
+            "latin": null,
+            "terjemahan": "Wahai yang di angungkan, wahai imam dua qiblat",
+            "no_global": 164
+          },
+          {
+            "no": 9,
+            "arab": "مَنْ رَاٰى وَجْهَــكَ يَسْعَــــــدُ ۞ يَاكَــــرِيْمَ الْـــــوَالِدَيْنِ",
+            "latin": null,
+            "terjemahan": "siapa yang melihat wajahmu akan bahagia, wahai yang mulia kedua orang tuanya",
+            "no_global": 165
+          },
+          {
+            "no": 10,
+            "arab": "حَوْضُكَ الصَّــــــافِى الْمُبَــــرَّدُ ۞ وِرْدُنَا يَوْمَ النُّشُـــــوْرِ",
+            "latin": null,
+            "terjemahan": "telagamu jernih dan dingin, tujuan kita di hari kebangkitan",
+            "no_global": 166
+          },
+          {
+            "no": 11,
+            "arab": "مَارَأَيْـــــــــنَا الْعِيْسَ حَنَّـــــتْ ۞ بِالسُّـــــــــرٰى إِلاَّ اِلَيْـــــكَ",
+            "latin": null,
+            "terjemahan": "kami tidak melihat unta merintih kecuali kepadamu",
+            "no_global": 167
+          },
+          {
+            "no": 12,
+            "arab": "وَالْغَــــماَمَةْ قَـــــدْ أَظَلَّــــــتْ ۞ وَالْمَــــلاَ صَــلَّوْعَلَيْكَ",
+            "latin": null,
+            "terjemahan": "dan mendung telah memberi payung, dang kerumunan berselawat kepadamu",
+            "no_global": 168
+          },
+          {
+            "no": 13,
+            "arab": "وَاَتَاكَ الْعُــــوْدُ يَبْـــــــكِى ۞ وَتَــــــذَلَّلْ بَيْنَ يَـــــدَيْكَ",
+            "latin": null,
+            "terjemahan": "kayu datang kepadamu, dan merendah di hadapanmu",
+            "no_global": 169
+          },
+          {
+            "no": 14,
+            "arab": "وَاسْتَجَـــــارَتْ يَاحَبِيْــــــــبِي ۞ عِنْدَكَ الظَّــــبْيُ النُّــــفُوْرُ",
+            "latin": null,
+            "terjemahan": "dan kidang yang gesit meminta pertolonganmu",
+            "no_global": 170
+          },
+          {
+            "no": 15,
+            "arab": "عِنْدَ مَاشَـــــدُّوْا الْمَحَامِــــــلْ ۞ وَتَنَادَوْا لِلـــــرَّحِيْـــلِ",
+            "latin": null,
+            "terjemahan": "ketika mereka mengencangkan sekedup onta, dan mengumandankan untuk berangkat",
+            "no_global": 171
+          },
+          {
+            "no": 16,
+            "arab": "جِئْتُهُمْ وَالدَّمْــــعُ سَائِــــلْ ۞ قُلْـــــتُ قِفْ لِى يَادَلِيْـــــلُ",
+            "latin": null,
+            "terjemahan": "aku datang kepada mereka, dan air mata bercucuran, aku berkata : berhentilah wahai dalil",
+            "no_global": 172
+          },
+          {
+            "no": 17,
+            "arab": "وَتَحَمَّلْ لِيْ رَسَـــــــائِـــــلْ ۞ اَيُّهَا الشَّــــــوْقُ الْجَـــزِيْلُ",
+            "latin": null,
+            "terjemahan": "dan bawakan surat suratku, wahai kerinduan yang agung",
+            "no_global": 173
+          },
+          {
+            "no": 18,
+            "arab": "نَحْوَهَا تِيْـــكَ الْمَنَـــازِلْ ۞ بِالْعَشِــــــــيِّ وَالْبُكُـــوْرُ",
+            "latin": null,
+            "terjemahan": "ke arah tempat tempat tersebut, di waktu sore dan pagi",
+            "no_global": 174
+          },
+          {
+            "no": 19,
+            "arab": "كُلُّ مَـــنْ فِى الْكَــوْنِ هَامُـــوْا ۞ فِيْـــــكَ يَابَاهِى الْجَبِـــــيْنِ",
+            "latin": null,
+            "terjemahan": "setiap orang yang di alam semesta bingung tentang mu, wahai yang baik dahinya",
+            "no_global": 175
+          },
+          {
+            "no": 20,
+            "arab": "وَلَهُمْ فِيْــــــكَ غَـــــــرَامُ ۞ وَاشْـــــــــتِيَاقٌ وَحَنِـــــيْنُ",
+            "latin": null,
+            "terjemahan": "dan mereka memiliki kangen kepadamu, dan kerinduan dan rintihan",
+            "no_global": 176
+          },
+          {
+            "no": 21,
+            "arab": "فِى مَعَـــــانِيْــــــكَ الْأَنَامُ ۞ قَدْتَبَدَّتْ حَـــآئِــــرِيْنَ",
+            "latin": null,
+            "terjemahan": "manusia akan makna-maknamu telah terpecah dalam keadaan bingun",
+            "no_global": 177
+          },
+          {
+            "no": 22,
+            "arab": "اَنْتَ لِلرُّسْــــلِ خِتَـــــامُ ۞ اَنْتَ لِلْمَــــوْلىٰ شَكُــــوْرُ",
+            "latin": null,
+            "terjemahan": "engkau akhit para utusan, engka milik tuhan yang maha bersyukur",
+            "no_global": 178
+          },
+          {
+            "no": 23,
+            "arab": "عَبْدُكَ الْمِسْـــكِيْنُ يَرْجُــــــوْ ۞ فَضْلَكَ الْجَــمَّ الْغَفِـــــيْرَ",
+            "latin": null,
+            "terjemahan": "hambamu yang miskin berharap anugramu yang agung yang banyak",
+            "no_global": 179
+          },
+          {
+            "no": 24,
+            "arab": "فِيْكَ قَدْ أَحْسَـــــــــنْتُ ظَنِّــــيْ ۞ يَابَشِــــــيْرُ يَانَـــــذِيْرُ",
+            "latin": null,
+            "terjemahan": "aku telah memperbaiki persangkaanmu, wahai yang maha memberi kabar bahagia, wahai yang maha memperingatkan",
+            "no_global": 180
+          },
+          {
+            "no": 25,
+            "arab": "فَأَغِثْنِيْ وَأَجِـــــرْنِـــــيْ ۞ يَامُجِيْرُ مِنَ السَّــــــعِــــــيْرِ",
+            "latin": null,
+            "terjemahan": "maka tolonglah aku, dan selamatkan aku, wahai yang menyelamatkan dari neraka sair",
+            "no_global": 181
+          },
+          {
+            "no": 26,
+            "arab": "يَاغِـــــــيَاثِي يَامَـــــــــلاَذِيْ ۞ فِيْ مُهِمَّاتِ الْأُمُــــــــوْرِ",
+            "latin": null,
+            "terjemahan": "wahai yang menolongku, wahai tempat kembaliku di perkara-perkara yang penting",
+            "no_global": 182
+          },
+          {
+            "no": 27,
+            "arab": "سَعْدَ عَبْــــــــدٌ قَدْ تَمَـــــلىّٰ ۞ وَانْجَـــلىٰ عَنْــــــهُ الْحَزِيْنُ",
+            "latin": null,
+            "terjemahan": "kebahagian seorang hamba telah lama, dan hilang kesusahan darinya",
+            "no_global": 183
+          },
+          {
+            "no": 28,
+            "arab": "فِيْكَ يَابَــــــدْرٌ تَجَــــــلىّٰ ۞ فَلَكَ الْوَصْــــفُ الْحَسِــــــيْنُ",
+            "latin": null,
+            "terjemahan": "di dirimu peurnama telah terlihat, dan engkau memiliki sifat yang baik",
+            "no_global": 184
+          },
+          {
+            "no": 29,
+            "arab": "لَيْــــــسَ أَزْكىٰ مِنْكَ أَصْــــــلاً ۞ قَـــــــطُّ يَاجَدَّ الْحُـــــسَيْنِ",
+            "latin": null,
+            "terjemahan": "tiada nasab yang lebih bersih darimu, wahai kakek husain",
+            "no_global": 185
+          },
+          {
+            "no": 30,
+            "arab": "فَعَلَيْـــــــــكَ اللهُ صَـــــلىّٰ ۞ دَآئِماً طُـــــــــوْلَ الدُّهُــــــوْرِ",
+            "latin": null,
+            "terjemahan": "selawat allah semoga untukmu, selama masa",
+            "no_global": 186
+          },
+          {
+            "no": 31,
+            "arab": "يَاوَلِيَّ الْحَـــــــسَنَـــــاتِ ۞ يَارَفِيْــــعَ الدَّرَجَــــــــاتِ",
+            "latin": null,
+            "terjemahan": "wahai pemilik kebaikan, wahai pengangkat derajat",
+            "no_global": 187
+          },
+          {
+            "no": 32,
+            "arab": "كَفِّرْ عَنِّـــي الذُّنُــــوْبَ ۞ وَاغْـــــــفِرْعَنِّي سَـــــــيِّئَـــــاتِ",
+            "latin": null,
+            "terjemahan": "leburlah dosa dariku, dan ampunilah kejelekanku",
+            "no_global": 188
+          },
+          {
+            "no": 33,
+            "arab": "أَنْتَ غَــــفَّارُ الْخَــطَايَا ۞ وَالذُّنُوْبِ الْمُــوْبِقَــــاتِ",
+            "latin": null,
+            "terjemahan": "engkau pengampun kesalahan, dan dosa yang merusakkan",
+            "no_global": 189
+          },
+          {
+            "no": 34,
+            "arab": "أَنْتَ سَـــــــتَّارُ الْمَسَــــاوِيْ ۞ وَمُقِيْـــلُ الْعَــــــثَرَاتِ",
+            "latin": null,
+            "terjemahan": "engkau penutup kejelekan, dan pemaaf kesalahan",
+            "no_global": 190
+          },
+          {
+            "no": 35,
+            "arab": "عَالِــمُ السِّـــرِّ وَأَخْفىٰ ۞ مُسْتَجِيْـــبُ الدَّعَــــوَاتِ",
+            "latin": null,
+            "terjemahan": "yang mengetahui rahasia dan yang lebih samar. yang mengabulkan doa",
+            "no_global": 191
+          },
+          {
+            "no": 36,
+            "arab": "رَبِّ فَارْحَمْــــــنَا جَمِيْـــعًا ۞ وَامْحُ عَنَّا السَّــــيِّـــــئَاتِ",
+            "latin": null,
+            "terjemahan": "tuhanku kasih sayangi kita semua, dan lebur kejelekan-kejelekan kamu",
+            "no_global": 192
+          },
+          {
+            "no": 37,
+            "arab": "صَــــــلىّٰ اللهُ عَلىٰ مُحَمَّـــدٍ ۞ عَـــدَّ تَحْرِيْرِ السُطُـــــوْرِ",
+            "latin": null,
+            "terjemahan": "selawat Allah semoga untuk muhammad, dengan hitungan barisan",
+            "no_global": 193
+          },
+          {
+            "no": 38,
+            "arab": "اَحْمَـــدَ الْهَادِيْ مُحَمَّــدْ ۞ صَـــاحِبَ الْوَجْهِ الْمُنِــــيْرِ",
+            "latin": null,
+            "terjemahan": "Ahamad, yang menunjukkan, muhammd, pemilik wajah yang bercahaya",
+            "no_global": 194
+          },
+          {
+            "no": 39,
+            "arab": "رَبِّ فَارْحَمْنَاجَمِيْـــــعًا ۞ بِجَمِيْعِ الصَّالِحَـــاتِ",
+            "latin": null,
+            "terjemahan": "wahai tuhanku, kasihani kami semua, dengan seluruh kebaikan",
+            "no_global": 195
+          }
+        ]
+      },
+      {
+        "judul_arab": "فَلَمَّا أَشْرَقَ نُورُهُ فِي الْوُجُودِ",
+        "judul": "Falamma Asyraqa Nuruhu fil Wujud",
+        "items": [
+          {
+            "no": 1,
+            "arab": "فَلَمَّا أَشْرَقَ نُورُهُ فِي الْوُجُودِ",
+            "latin": null,
+            "terjemahan": null,
+            "no_global": 196
+          },
+          {
+            "no": 2,
+            "arab": "أَذْعَنَ لِلَّهِ بِالسُّجُودِ وَلَمْ يُخْلَقْ مِثْلَهُ مَوْلُودٌ",
+            "latin": null,
+            "terjemahan": null,
+            "no_global": 197
+          },
+          {
+            "no": 3,
+            "arab": "ثُمَّ أَوْمَأَ بِإِصْبَعِهِ إِلَى العُلا",
+            "latin": null,
+            "terjemahan": null,
+            "no_global": 198
+          },
+          {
+            "no": 4,
+            "arab": "فَوُلِدَ مَخْتُونًا مَدْهُونًا مُعَطَّرًا مُكَرَّمًا مُكَحَّلاً",
+            "latin": null,
+            "terjemahan": null,
+            "no_global": 199
+          },
+          {
+            "no": 5,
+            "arab": "وَخَرَجَ مِنْ ثَغْرِهِ نُورا أَضَاءَتْ لَهُ قُصُورُ بُصْـرَى مِنْ أَرْضِ الشَّام",
+            "latin": null,
+            "terjemahan": null,
+            "no_global": 200
+          },
+          {
+            "no": 6,
+            "arab": "وَخَرَّتْ لِهَيْبَتِهِ جَمِيعُ الصُّلْبَانِ وَالْأَصْنَامِ",
+            "latin": null,
+            "terjemahan": null,
+            "no_global": 201
+          },
+          {
+            "no": 7,
+            "arab": "وَأَصْبَحَ كُلُّ جَبَّارٍ بَعْدَ عِزَّتِهِ ذَلِيلاً",
+            "latin": null,
+            "terjemahan": null,
+            "no_global": 202
+          },
+          {
+            "no": 8,
+            "arab": "وَمُنِعَتِ الشَّيَاطِينُ أَنْ تَسْتَرِقَ السَّمْعَ فَلَمْ تَجِدْ بَعْدَ ذَلِكَ إِلَى السَّمَاءِ وُصُولاً",
+            "latin": null,
+            "terjemahan": null,
+            "no_global": 203
+          },
+          {
+            "no": 9,
+            "arab": "فَلَمَّا بَدَتْ أَنْوَارُ غُرَّتِهِ الْبَهِيَّةِ",
+            "latin": null,
+            "terjemahan": null,
+            "no_global": 204
+          },
+          {
+            "no": 10,
+            "arab": "وَأَشْرَقَتْ شَمْسُ طَلْعَتِهِ الْعُلْوِيَّةِ",
+            "latin": null,
+            "terjemahan": null,
+            "no_global": 205
+          },
+          {
+            "no": 11,
+            "arab": "أَضَاءَتْ بِمَوْلِدِهِ ظُلَمُ الْحَنَادِسِ",
+            "latin": null,
+            "terjemahan": null,
+            "no_global": 206
+          },
+          {
+            "no": 12,
+            "arab": "وَانْشَقَّ إِيوَانُ كِسْـرَى وَخَمَدَتْ نَارُ فَارِسَ وَكُسِـرَتِ الصُّلْبَانُ تَعْظِيمًا لِقُدُومِهِ وَتَوْقِيرًا",
+            "latin": null,
+            "terjemahan": null,
+            "no_global": 207
+          },
+          {
+            "no": 13,
+            "arab": "وَنَادَى الْمُنَادِي فِي الْأَكْوَانِ تَنْبِيهًا لِأُمَّتِهِ عَلَى كَرَامَتِهِ وَتَذْكِيرًا",
+            "latin": null,
+            "terjemahan": null,
+            "no_global": 208
+          },
+          {
+            "no": 14,
+            "arab": "يَا أَيُّهَا النَّبِيُّ إِنَّا أَرْسَلْنَاكَ شَاهِدًا وَمُبَشِّـرًا وَنَذِيرًا",
+            "latin": null,
+            "terjemahan": null,
+            "no_global": 209
+          },
+          {
+            "no": 15,
+            "arab": "وَدَاعِيًا إِلَى اللَّهِ بِإِذْنِهِ وَسِرَاجًا مُّنِيرًا",
+            "latin": null,
+            "terjemahan": null,
+            "no_global": 210
+          },
+          {
+            "no": 16,
+            "arab": "وَبَشِّـرِ الْمُؤْمِنِينَ بِأَنَّ لَهُمْ مِّنَ اللَّهِ فَضْلاً كَبِيرًا",
+            "latin": null,
+            "terjemahan": null,
+            "no_global": 211
+          },
+          {
+            "no": 17,
+            "arab": "فَلَكَمْ لَهُ مِنْ آيَةٍ مَشْهُورَة نَصُّ الْكِتَابِ بِهَا غَدَا مَسْطُورًا خَمَدَتْ لَهُ نَارُالْمَجُوسِ وَنُكِّسَتْ أَصْنَامُهُمْ فَدَعَوْا هُنَاكَ ثُبُورًا وَأَتَى يُبَشِّـرُ بِالْهِدَايَةِ وَالتُّقَى فَلِذَاكَ يُدْعَى هَادِيًا وَبَشِيرًا",
+            "latin": null,
+            "terjemahan": null,
+            "no_global": 212
+          }
+        ]
+      },
+      {
+        "judul_arab": "وَلَمَّا وُلِدَ سَأَلَ الْوَحْشُ وَالطَّيْرُ رَضَاعَتَهُ",
+        "judul": "Walamma Wulida Sa'alal Wahsyu wath-Thairu Radha'atahu",
+        "items": [
+          {
+            "no": 1,
+            "arab": "وَلَمَّا وُلِدَ سَأَلَ الْوَحْشُ وَالطَّيْرُ رَضَاعَتَهُ وَسَأَلَتِ الْمَلاَئِكَةُ تَرْبِيَتَهُ فَقَالَ عَزَّ وَجَلَّ: أَنَا قَادِرٌ عَلَى أَنْ أُرَبِّيَهُ مِنْ غَيْرِ رَضَاعٍ وَلاَ سَبَبٍ. وَلَكِنْ سَبَقَتْ كَلِمَتِي وَتَمَّتْ حِكْمَتِي وَكَتَبْتُ عَلَى نَفْسِـي فِي الْأَزَلِ أَنْ لاَ يُرْضِعَ هَذِهِ الْجَوْهَرَةَ الْيَتِيمَةَ غَيْرُ أَمَتِي حَلِيمَةَ.",
+            "latin": null,
+            "terjemahan": null,
+            "no_global": 213
+          }
+        ]
+      },
+      {
+        "judul_arab": "فَطُرْقُ الْوَصْلِ أَضْحَتْ مُسْتَقِيمَة",
+        "judul": "Fathurqul Washli Adhhat Mustaqimah",
+        "items": [
+          {
+            "no": 1,
+            "arab": "صلاة الله على الهادي محمد ۞ شفيع الخلق في يوم القيامة",
+            "latin": null,
+            "terjemahan": null,
+            "no_global": 214
+          },
+          {
+            "no": 2,
+            "arab": "فَطُرْقُ الْوَصْلِ أَضْحَتْ مُسْتَقِيمَة ۞ وَأَسْرَارُ الْهَوَى عِنْدِي مُقِيمَة فَلاَ تَخْشَـى صُدُودًا مِنْ حَبِيبٍ ۞ لَهُ نِعَمٌ بِمَا أَوْلَى عَمِيمَة إِذَا زَلاَّتُ عَبْدٍ بَاعَدَتْهُ ۞ تُقَرِّبُهُ عَوَاطِفُهُ الرَّحِيمَة وَإِنْ عَثُرَ الْعَجُولُ بِسُوءِ فِعْلٍ ۞ يُلاَطِفُهُ بِأَوْصَافٍ كَرِيمَة وَإِنْ يَشْكُ الْغَرَامَ حَلِيفُ شَوْقٍ ۞ يُقَرِّبُهُ وَيَجْعَلُهُ نَدِيمَة",
+            "latin": null,
+            "terjemahan": null,
+            "no_global": 215
+          }
+        ]
+      },
+      {
+        "judul_arab": "قَالَ عَبْدُ الْوَاحِدِ بْنُ إسْمَاعِيلَ",
+        "judul": "Qala Abdul Wahid bin Ismail",
+        "items": [
+          {
+            "no": 1,
+            "arab": "قَالَ عَبْدُ الْوَاحِدِ بْنُ إسْمَاعِيلَ",
+            "latin": null,
+            "terjemahan": "berkata abdul wahid ibn ismail",
+            "no_global": 216
+          },
+          {
+            "no": 2,
+            "arab": "كَانَ بِمِصْـرَ رَجلٌ يَصْنَعُ مَوْلِدًا لِلنَّبي كُلَّ عَامٍ",
+            "latin": null,
+            "terjemahan": "di mesir pernah ada seorang yang membuat maulid nabi setiap tahun",
+            "no_global": 217
+          },
+          {
+            "no": 3,
+            "arab": "وَكَانَ إِلَى جَانِبِهِ رَجُلٌ يَهُودِيٌّ",
+            "latin": null,
+            "terjemahan": "dan di sampingnya ada seorang yahudi",
+            "no_global": 218
+          },
+          {
+            "no": 4,
+            "arab": "فَقَالَتْ زَوْجَةُ الْيَهُودِيِّ: مَا بَالُ جَارِنَا الْمُسْلِمِ يُنْفِقُ مَالاً كَثِيرًا فِي مِثْلِ هَذَا الشَّهْرِ",
+            "latin": null,
+            "terjemahan": "lalu berkata istri orang yahudi: kenapa tetangga kita yang muslim menafkahkan harta yang banyak di seperti bulan ini",
+            "no_global": 219
+          },
+          {
+            "no": 5,
+            "arab": "فَقَالَ لَهَا زَوْجُهَا:إِنَّهُ يَزْعَمُ أَنَّ نَبِيَّهُ وُلِدَ فِيهِ. فَهُوَ يَفْعَلُ ذَلِكَ فَرْحَةً بِهِ وَكَرَامَةً لَهُ وَلِمَوْلِدِهِ",
+            "latin": null,
+            "terjemahan": "suaminya berkata kepadanya: ia menduga bahwa nabinya dilahirkan di situ, dan ia melakukan hal tersebut karena bahagia dan memuliakan beliau dan kelahirannya",
+            "no_global": 220
+          },
+          {
+            "no": 6,
+            "arab": "قَالَ: فَسَكَتَا ثُمَّ نَامَا لَيْلَتَهُمَا فَرَأَتْ إِمْرَأَةُ الْيَهُودِيِّ فِي الْمَنَامِ رَجُلاً جَمِيلاً عَلَيْهِ مَهَابَةٌ وَتَبْجِيلٌ وَوَقَارٌ",
+            "latin": null,
+            "terjemahan": "Abdul wahid berkata: lalu keduanya tidur di malam itu, lalu istri orang yahudi melihat dlam tidur seorang yang ganteng ia memiliki kewibawaan dan kehormatan dan ketenangan.",
+            "no_global": 221
+          },
+          {
+            "no": 7,
+            "arab": "فَدَخَلَ بَيْتَ جَارِهِ الْمُسْلِمِ وَحَوْلَهُ جَمَاعَةٌ مِنْ أَصْحَابِهِ وَهُمْ يُبَجِّلُونَهُ وَيُعَظِّمُونَهُ",
+            "latin": null,
+            "terjemahan": "lalu ia masuk rumah tetangganya yang muslim dan sekelilling beliau dan sekelompak sahabat beliau , dan mereka mengagungkan beliau",
+            "no_global": 222
+          },
+          {
+            "no": 8,
+            "arab": "فَقَالَتْ لِرَجُلٍ مِنْهُمْ: مَنْ هَذَا الرَّجُلُ الْجَمِيلُ الْوَجْهِ",
+            "latin": null,
+            "terjemahan": "istri berkata pada salah seorang dari mereka: siapa orang yang ganten ini",
+            "no_global": 223
+          },
+          {
+            "no": 9,
+            "arab": "فَقَالَ لَهَا هَذَا رَسُولُ اللَّهِ دَخَلَ هَذَا الْمَنْزِلَ لِيُسَلِّمَ عَلَى أَهْلِهِ وَيَزُورَهُمْ لِفَرَحِهِمْ بِهِ",
+            "latin": null,
+            "terjemahan": "orang tersebut berkata: ini adalah rasulullah, masuk di rumah ini untuk bersalam pada pemiliknya, dan dan menziarahi merka, karena kebahagiaan merka pada rasulullha",
+            "no_global": 224
+          },
+          {
+            "no": 10,
+            "arab": "فَقَالَتْ لَهُ: هَلْ هُوَ يُكَلِّمُنِي إِذَا كَلَّمْتُهُ",
+            "latin": null,
+            "terjemahan": "istri berkata: apakah ia mengajak aku bicara jika aku mengajak beliau bicara",
+            "no_global": 225
+          },
+          {
+            "no": 11,
+            "arab": "قَالَ: نَعَمْ",
+            "latin": null,
+            "terjemahan": "seorang tersebut berkata: ya",
+            "no_global": 226
+          },
+          {
+            "no": 12,
+            "arab": "فَأَتَتْ إِلَيْهِ وَقَالَتْ يَا مُحَمَّدُ",
+            "latin": null,
+            "terjemahan": "lalu si istri mendatangi beliau dan berkata: wahai muhammad",
+            "no_global": 227
+          },
+          {
+            "no": 13,
+            "arab": "فَقَالَ لَهَا: لَبَّيْكِ",
+            "latin": null,
+            "terjemahan": "beliau menjawab: labbaik",
+            "no_global": 228
+          },
+          {
+            "no": 14,
+            "arab": "فَقَالَتْ لَهُ: أَتُجِيبُ لِمِثْلِي بِالتَّلْبِيَةِ وَأَنَا عَلَى غَيْرِ دِينِكَ وَمِنْ أَعْدَائِكَ",
+            "latin": null,
+            "terjemahan": "istri berkata kepada nabi: apakah engkau mejawabi kepada sepertiku dengan talbiyah, dan aku menetapi selain agamamu dan termasuk musuh musuhmu",
+            "no_global": 229
+          },
+          {
+            "no": 15,
+            "arab": "فَقَالَ لَهَا: وَالَّذِي بَعَثَنِي بِالْحَقِّ نَبِيًّا مَا أَجَبْتُ نِدَاءَكِ حَتَّى عَلِمْتُ أَنَّ اللَّهَ تَعَالَى قَدْ هَدَاكِ",
+            "latin": null,
+            "terjemahan": "nabi berkata: demi dzat yang mengutusku dengan kebenaran menjadi nabi, aku tidak memenuhi panggilanmu sampai aku mengerti bahwa Allah telah memberimu hidayah",
+            "no_global": 230
+          }
+        ]
+      },
+      {
+        "judul_arab": "فَقَالَتْ إِنَّكَ لَنَبِيٌّ كَرِيمٌ",
+        "judul": "Faqalat Innaka Lanabiyyun Karim",
+        "items": [
+          {
+            "no": 1,
+            "arab": "فَقَالَتْ إِنَّكَ لَنَبِيٌّ كَرِيمٌ. وَاِنَّكَ لَعَلَى خُلُقٍ عَظِيمٍ. تَعِسَ مَنْ خَالَفَ أَمْرَكَ. خَابَ مَنْ جَهِلَ قَدْرَكَ. أُمْدُدْ يَدَكَ فَأَنَا أَشْهَدُ أَنْ لاَ إِلَهَ اِلاَّ اللَّهُ وَأَنَّكَ مُحَمَّدٌ رَسُولُ اللَّهِ",
+            "latin": null,
+            "terjemahan": "istrinya berkata: sesungguhnay engkau adalah nabi yang mulian, dan berada di atas akkhlak yang agung, sengsara orang yang membangkang perindtahmu, dan rugi orang yang bodoh akan derajatmu, ulurkan tanganmu maka bersaksi bahwa tiada tuhan selain Allah, dan sesungguhnya engkau adalah utusan Allah",
+            "no_global": 231
+          },
+          {
+            "no": 2,
+            "arab": "ثُمَّ عَاهَدَتِ اللَّهَ فِي سِرِّهَا أَنَّهَا إِذَا أَصْبَحَتْ تَتَصَدَّقُ بِجَمِيعِ مَا تَمْلِكُهُ وَتَصْنَعُ مَوْلِدًا لِلنَّبِيَّ فَرْحَةً بِإِسْلاَمِهَا وَشُكْرًا لِلرُّؤْيَا الَّتِي رَأَتْ فِي مَنَامِهَا",
+            "latin": null,
+            "terjemahan": "lalu ia berjanji dalam hatinya, bahwa ia ketika pagi akan mesedahkan seluruh yang ia miliki, dan membuat maulid nabi karena bagian akan islamnya dan berterimah kasih atas mimpi yang ia lihat dalam tidurnya",
+            "no_global": 232
+          },
+          {
+            "no": 3,
+            "arab": "فَلَمَّا أَصْبَحَتْ رَأَتْ زَوْجَهَا قَدْ هَيَّأَ الْوَلِيمَةَ وَهُوَ فِي هِمَّةٍ عَظِيمَةٍ فَتَعَجَّبَتْ مِنْ أَمْرِهِ وَقَالَتْ لَهُ:مَا لِي أَرَاكَ فِي هِمَّةٍ صَالِحَةٍ",
+            "latin": null,
+            "terjemahan": "dan ketika pagi ia melihat suaminya telah menyiapkan pesta, dan ia dalam kesibukan yang besar, istri takjub dari sumai dan berkata: kenapa aku melihatmu dalam kesibukan yang baik",
+            "no_global": 233
+          },
+          {
+            "no": 4,
+            "arab": "فَقَالَ لَهَا: مِنْ أَجْلِ الَّذِي أَسْلَمْتِ عَلَى يَدَيْهِ الْبَارِحَةَ",
+            "latin": null,
+            "terjemahan": "suami berkata pada istri: karena orang yang engkau masuk islam di depanya tadi malam",
+            "no_global": 234
+          },
+          {
+            "no": 5,
+            "arab": "فَقَالَتْ لَهُ: مَنْ كَشَفَ لَكَ عَنْ هَذَاالسِّـرِّ الْمَصُونِ وَمَنْ أَطْلَعَكَ عَلَيْهِ",
+            "latin": null,
+            "terjemahan": "istri berkata pada suami: siapa yang memberi tahumu dari rahasia yang terjaga ini, dan siapa yang mengkabarimu",
+            "no_global": 235
+          },
+          {
+            "no": 6,
+            "arab": "فَقَالَ لَهَا: الَّذِي أَسْلَمْتُ بَعْدَكِ عَلَى يَدَيْهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ كَمَا عَرَّفَ بِاللَّهِ وَدَعَا إِلَيْهِ",
+            "latin": null,
+            "terjemahan": "suami berkata pada istri: orang yang aku masuk islam setelahmu di hadapaanyya saw. seperti ia mengenalkan Allah dan mengajak kepadanya",
+            "no_global": 236
+          },
+          {
+            "no": 7,
+            "arab": "فَهُوَ الْمُشَفَّعُ غَدًا فِيمَنْ يُصَلِّى وَيُسَلِّمُ عَلَيْهِ",
+            "latin": null,
+            "terjemahan": "Beliau yang diterima syafaatnya besok, pada orang yang berselawat dan salam kepadanya",
+            "no_global": 237
+          }
+        ]
+      },
+      {
+        "judul_arab": "فِي حُبِّ سَيِّدِنَا مُحَمَّد",
+        "judul": "Fi Hubbi Sayyidina Muhammad",
+        "items": [
+          {
+            "no": 1,
+            "arab": "فِي حُبِّ سَيِّدِنَا مُحَمَّد ۞ نُورٌ لِبَدْرِ الهُدَى مُتَمَّم",
+            "latin": null,
+            "terjemahan": "dalam cinta junjungan kita muhammad ada cahaya yang disempurnakan bagi purnama petunjuk",
+            "no_global": 238
+          },
+          {
+            "no": 2,
+            "arab": "قَلْبِي يَحِنُّ إلَى مُحَمَّد ۞ مَا زَالَ مِنْ وُجْدِهِ مُتَيَّم",
+            "latin": null,
+            "terjemahan": "hatiku rindu pada muhammad, tidak henti-henti bingung dalam kerinduannya",
+            "no_global": 239
+          },
+          {
+            "no": 3,
+            "arab": "مَا لِى حَبِيبٌ سِوَى مُحَمَّد ۞ خَيْرِ الرَّسُولِ النَّبِى المُكَرَّم",
+            "latin": null,
+            "terjemahan": "aku tidak memiliki kekasih selain muhammad, sebaik utusan, nabi yang dimuliakan",
+            "no_global": 240
+          },
+          {
+            "no": 4,
+            "arab": "شَوْقُ المُحِبِّ إِلَى مُحَمَّد ۞ أَفْنَاهُ ثُمَّ بِهِ تَهَيَّم",
+            "latin": null,
+            "terjemahan": "rindu orang yang cinta pada muhammad, menghilangkannya lalu ia terpaku pada beliau",
+            "no_global": 241
+          },
+          {
+            "no": 5,
+            "arab": "فِى الحَشْرِ شَافِعُنَا مُحَمَّد ۞ مُنْجِى الخَلَائِقِ مِنْ جَهَنَّم",
+            "latin": null,
+            "terjemahan": "di mahsyar yang mensyafaati kita adalah muhammad, penyelamat manusia dari jahannam",
+            "no_global": 242
+          },
+          {
+            "no": 6,
+            "arab": "مِيْلَادُ سَيِّدِنَا مُحَمَّد ۞ أُمُّ القُرَى بَلَدٌ مُعَظَّم",
+            "latin": null,
+            "terjemahan": "kelahiran junjungan kita muhmmad, ibu desa , kota yang di agungkan",
+            "no_global": 243
+          },
+          {
+            "no": 7,
+            "arab": "أَحْيَا الدُّجَى زَمَناً مُحَمَّد ۞ مَوْلَاهُ سَلَّمَهُ وَكَلَّم",
+            "latin": null,
+            "terjemahan": "muhammd sesaat menghidupkan kegelapan malam, tuannya memberi salam kepadanya, dan mengajak berbicara",
+            "no_global": 244
+          },
+          {
+            "no": 8,
+            "arab": "أَدْعُوكَ أَحْمَدُ يَا مُحَمَّد ۞ يَا سَيِّدَ الرُّسُلِ المُقَدَّم",
+            "latin": null,
+            "terjemahan": "aku memanggilmu wahai ahmad wahai muhammd, wahai junjungan para utusan yang majukan",
+            "no_global": 245
+          },
+          {
+            "no": 9,
+            "arab": "إشْفَعْ إلَى اللهِ يَا مُحَمَّد ۞ يَوْمَ القِيَامَةِ كَى أُنَعَّم",
+            "latin": null,
+            "terjemahan": "mintalah syafaat kepada Allah wahai muhammad di hati kiamat agar aku mendapat nikmat",
+            "no_global": 246
+          },
+          {
+            "no": 10,
+            "arab": "أَرْجُو الشَّفَاعَةَ مِنْ مُحَمَّد ۞ لَوْ كُنْتُ أَرْتَكِبُ المُحَرَّم",
+            "latin": null,
+            "terjemahan": "aku mengharap syafaat dari muhmmad, jika aku melakukan yang di haramkan",
+            "no_global": 247
+          },
+          {
+            "no": 11,
+            "arab": "مَنْجَا وَمَلْجَؤُنَا مُحَمَّد ۞ يَوْمَ الهَوَانِ بِهِ تَحَشَّم",
+            "latin": null,
+            "terjemahan": "tempat selamat dan tempat kembali kita adalah muhammd di kehinaan yang dipermalukan dengannya",
+            "no_global": 248
+          },
+          {
+            "no": 12,
+            "arab": "وَالنُّورُ جَاءَ بِهِ مُحَمَّد ۞ وَالْحَقُّ بَيَّنَ إنْ تَكَلَّم",
+            "latin": null,
+            "terjemahan": "cahaya itu mahamad datang dengan membawanya, dan kebenaran jelas jika beliau berbicara",
+            "no_global": 249
+          },
+          {
+            "no": 13,
+            "arab": "أَعْلَى السَّمَاءِ سَمَا مُحَمَّد ۞ جِبْرِيلُ قَالَ لَهُ تَقَدَّم",
+            "latin": null,
+            "terjemahan": "langit paling tinggi adalah langit muhammd, jibril berkata kepada beliau majulah",
+            "no_global": 250
+          },
+          {
+            "no": 14,
+            "arab": "وَالجُنْدُ حِينَ غَزَى مُحَمَّد ۞ مِنْهُم مَلَائِكَةٌ تُسَوَّم",
+            "latin": null,
+            "terjemahan": "tentara ketiak muhammad berperang, di antra merka adalah malaikat yang diberi tanda",
+            "no_global": 251
+          },
+          {
+            "no": 15,
+            "arab": "والدين أظهره محمد ۞ والكفر أبطله فهدم",
+            "latin": null,
+            "terjemahan": "agama dijelaskan muhammd, dan kekufuran beliau batalkan lalu roboh",
+            "no_global": 252
+          },
+          {
+            "no": 16,
+            "arab": "صَلَّى الإلَهُ عَلَى مُحَمَّد ۞ وَالآلِ كُلِّهِمِ وَسَلَّم",
+            "latin": null,
+            "terjemahan": "semoga rahmat ta’zim Allah untuk muhammad dan semua keluarga dan salam",
+            "no_global": 253
+          },
+          {
+            "no": 17,
+            "arab": "صَلَّى الإلَهُ عَلَى مُحَمَّد ۞ وَالصَّحْبِ كُلِّهِمِ وَسَلَّم",
+            "latin": null,
+            "terjemahan": "semoga rahmat ta’zim Allah untuk muhammad dan semua sahabat dan salam",
+            "no_global": 254
+          }
+        ]
+      },
+      {
+        "judul_arab": "دُعَاءُ المَوْلِد",
+        "judul": "Doa Maulid (penutup)",
+        "items": [
+          {
+            "no": 1,
+            "arab": "اَلْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ",
+            "latin": null,
+            "terjemahan": "segala puji bagi Allah tuhan semesta alam",
+            "no_global": 255
+          },
+          {
+            "no": 2,
+            "arab": "اَللَّهُمَّ صَلِّ وَسَلِّمْ عَلَى سَيِّدِنَا مُحَمَّدٍ فِي الْأَوَّلِينْ",
+            "latin": null,
+            "terjemahan": "Ya Allah selawat dan salam semoga untuk junjungan kita muhammd dalam orang-orang dahulu",
+            "no_global": 256
+          },
+          {
+            "no": 3,
+            "arab": "وَصَلِّ وَسَلِّمْ عَلَى سَيِّدِنَا مُحَمَّدٍ فِي الْآخِرِينْ",
+            "latin": null,
+            "terjemahan": "Ya Allah selawat dan salam semoga untuk junjungan kita muhammd dalam orang-orang akan datang",
+            "no_global": 257
+          },
+          {
+            "no": 4,
+            "arab": "وَصَلِّ وَسَلِّمْ عَلَى سَيِّدِنَا مُحَمَّدٍ فِي النَّبِيِّينْ",
+            "latin": null,
+            "terjemahan": "Ya Allah selawat dan salam semoga untuk junjungan kita muhammd dalam para nabi",
+            "no_global": 258
+          },
+          {
+            "no": 5,
+            "arab": "وَصَلِّ وَسَلِّمْ عَلَى سَيِّدِنَا مُحَمَّدٍ فِي الْمُرْسَلِينْ",
+            "latin": null,
+            "terjemahan": "Ya Allah selawat dan salam semoga untuk junjungan kita muhammd dalam orang-orang dahulu",
+            "no_global": 259
+          },
+          {
+            "no": 6,
+            "arab": "وَصَلِّ وَسَلِّمْ عَلَى سَيِّدِنَا مُحَمَّدٍ فِي كُلِّ وَقْتٍ وَحِينْ",
+            "latin": null,
+            "terjemahan": "Ya Allah selawat dan salam semoga untuk junjungan kita muhammd dalam setiap waktu dan zaman",
+            "no_global": 260
+          },
+          {
+            "no": 7,
+            "arab": "وَصَلِّ وَسَلِّمْ عَلَى سَيِّدِنَا مُحَمَّدٍ فِي الْمَلَأِ الْأَعْلَى إِلَى يَوْمِ الدِّينْ",
+            "latin": null,
+            "terjemahan": "Ya Allah selawat dan salam semoga untuk junjungan kita muhammd dalam persamuan yang tinggi sampai hari kiamat",
+            "no_global": 261
+          },
+          {
+            "no": 8,
+            "arab": "جَعَلَنَا اللَّهُ وَإِيَّاكُمْ مِمَّنْ يَسْتَوْجِبُ شَفَاعَتَهُ وَيَرْتَجِي بِهِ مِنَ اللَّهِ رَحْمَتَهُ وَرَأْفَتَهُ وَالْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ",
+            "latin": null,
+            "terjemahan": "semoga allah menjdikan kami dan kalian termasuk orang yang berhak syafaat beliau, dan berharap dengan nabi dari allah rahmatnya dan kasih sayangnya, dan segala puji bagi Allah tuhan semesta alam",
+            "no_global": 262
+          },
+          {
+            "no": 9,
+            "arab": "اَللَّهُمَّ بِحُرْمَةِ هَذَا النَّبِيِّ الْكَرِيمْ وَآلِهِ وَأَصْحَابِهِ السَّالِكِينَ لِنَهْجِهِ الْقَوِيمْ",
+            "latin": null,
+            "terjemahan": "Ya Allah dengan kemuliaan nabi yang mulia ini, dan keluarga beliau dan sahabat beliau yang menapaki jalannya yang lurus",
+            "no_global": 263
+          },
+          {
+            "no": 10,
+            "arab": "اِجْعَلْنَا مِنْ خِيَارِ أُمَّتِهِ وَاسْتُرْنَا بِذَيْلِ حُرْمَتِهِ وَاسْتَعْمِلْ أَلْسِنَتَنَا فِي مَدْحِهِ وَنُصْـرَتِهِ وَأَحْيِنَا مُسْتَمْسِكِينَ بِطَاعَتِهِ وَمَحَبَّتِهِ وَأَمِتْنَا عَلَى سُنَّتِهِ وَجَمَاعَتِهِ",
+            "latin": null,
+            "terjemahan": "janikan kita termasuk pilihat ummatnya, dan tutupi kita dengan akhir kehormatannya, dan gunakan lisan kita untuk memujinya dan menolongnya, dan hidupkan kita dalam keadaan berpegang teguk dengan taatnya dan cintanya, can matikan kita terhadap sunnahnya dan kelompoknya.",
+            "no_global": 264
+          },
+          {
+            "no": 11,
+            "arab": "اَللَّهُمَّ أَدْخِلْنَا مَعَهُ الْجَنَّةَ فَإِنَّهُ أَوَّلُ مَنْ يَدْخُلُهَا",
+            "latin": null,
+            "terjemahan": "ya Allah masukkan kita sorga bersama beliau karena beliau orang yang memasukinya",
+            "no_global": 265
+          },
+          {
+            "no": 12,
+            "arab": "وَأَنْزِلْنَا مَعَهُ فِي قُصُورِهَا فَإِنَّهُ أَوَّلُ مَنْ يَنْزِلُهَا",
+            "latin": null,
+            "terjemahan": "dan tempatkan kita di istana sorga karena beliau orang yang bertama nemempatinya",
+            "no_global": 266
+          },
+          {
+            "no": 13,
+            "arab": "وَارْحَمْنَا بِهِ يَوْمَ يَسْتَشْفِعُ بِهِ الْخَلاَئِقُ فَتَرْحَمُهَا",
+            "latin": null,
+            "terjemahan": "dan kasih sayangi kita di hari manusia meminta syafaat beliau maka engkau menyayanginya",
+            "no_global": 267
+          },
+          {
+            "no": 14,
+            "arab": "اَللَّهُمَّ إِنَّا قَدْ حَضَـرْنَا قِرَاءَةَ مَوْلِدِ نَبِيِّكَ الْكَرِيمْ فَأَفِضْ عَلَيْنَا بِبَرَكَتِهِ لِبَاسَ الْعِزِّ وَالتَّكْرِيمْ وأَسْكِنَّا بِجِوَارِهِ فِي دَارِ النَّعِيمِ وَنَعِّمْنَا فِي الْجَنَّةِ بِالنَّعِيمِ الْمُقِيمِ",
+            "latin": null,
+            "terjemahan": "ya allah sesungguhnya kita telah mendatangi bacaan maulid nabimu yang mulia maka alirkan kepada kita dengan barakah beliau pakaian kemuliaan dan kehormatan, dan tempatkan kita di sisi beliau di rumah kenikmatan, dan berilah kita kenikmatan di sorga dengan kenikamtan yang menetap",
+            "no_global": 268
+          },
+          {
+            "no": 15,
+            "arab": "اَللَّهُمَّ إِنَّا نَسْأَلُكَ بِجَاهِ هَذَا النَّبِيِّ الْمُصطَفَى وَآلِهِ أَهْلِ الصِّدْقِ وَالْوَفَا. كُنْ لَنَا مُعِينًا وَمُسْعِفًا وَبَوِّأْنَا مِنَ الْجَنَّةِ غُرَفًا وَارْزُقْنَا بِجَاهِهِ عِنْدَكَ قَبُولاً وَعِزًّا وَشَرَفًا",
+            "latin": null,
+            "terjemahan": "ya Allah aku memintamu dengan kehormatan nabimu yang terpilih dan keluarga beliau pemilik kejujuran dan menepati janji, jadilah engkau penolong kami dan penyelamat kami, dan tempatkan kami di kamar sorga, dan berilah rizki kami dengan kehormatan beliau diterma (amal) kemuliaan dan kehormatan",
+            "no_global": 269
+          },
+          {
+            "no": 16,
+            "arab": "اَللَّهُمَّ إِنَّا نَتَوَسَّلُ إِلَيْكَ بِنَبِـيِّكَ الْمُخْتَارِ وَآلِهِ الْأَطْهَارِ وَأَصْحَابِهِ الْأَخْيَارِ كَفِّرْ عَنَّا الذُّنُوبَ وَالْأَوْزَارَ وَاحْرُسْنَا مِنْ جَمِيعِ الْمَخَاوِفِ وَالْأَخْطَارِ وَاجْمَعْ بَيْنَنَا وبَيْنَهُ فِي دَارِ الْقَرَارِ",
+            "latin": null,
+            "terjemahan": "Ya Allah kami bertawasul kepadamu dengan nabimu yang terpilih dan keluarganya yang suci dan sahabatnya yang baik, leburlah dosa dan korotan dari kami, dan jaga kita dari seluruh yang menakkan dan bahaya, dan kempulkan kita dan beliau di rumah tinggal.",
+            "no_global": 270
+          },
+          {
+            "no": 17,
+            "arab": "وَتَقَبَّلْ مِنَّا مَا قَدَّمْنَاهُ مِنْ يَسِيرِ أَعْمَالِنَا فِي الْإِعْلاَنِ وَالْإِسْرَارِ وَارْحَمْنَا بِرَحْمَتِكَ وَاغْفِرْ لَنَا بِمَغْفِرَتِكَ إِنَّكَ أَنْتَ العَفُوُّ الْغَفَّارُ يَاغَفَّارُ",
+            "latin": null,
+            "terjemahan": "Dan terima lah dari kita apaa yang kami lakukan berupa sediknya amal kita dalam keadaan terang dan rahasia, dan kasih sayangi kami dengan rahmatmu dan ampuni kami dengan ampunanmu, sesungguhya engkau maha pengampun wahai maha pengampun",
+            "no_global": 271
+          },
+          {
+            "no": 18,
+            "arab": "إِلٰهِى ياَ كَرِيْمُ إِغْفِرْ ذُنُوْبَنَا ۞ بِجَاهِ اْلمُصْطَفٰى فَرِّجْ عَلَيْنَا",
+            "latin": null,
+            "terjemahan": "Wahai Tuhanku, wahai dzat yang mulia, ampunilah dosa-dosa kami. Dengan keagungan Muhammad saw. maka berilah kemudahan pada kami.",
+            "no_global": 272
+          },
+          {
+            "no": 19,
+            "arab": "إِلٰهِى تَمِّمِ النَّعْمَا عَلَيْنَا ۞ وَوَفِقْنَا لِشُكْرِكَ مَا بَقِيْنَا",
+            "latin": null,
+            "terjemahan": "Wahai Tuhanku, sempurnakan nikmat atas diri kami. Berilah petunjuk kepada kami untuk bersyukur kepada-Mu atas apa yang ada pada diri kami.",
+            "no_global": 273
+          },
+          {
+            "no": 20,
+            "arab": "أَذَقْنَا بَرْدَ عَفْوِكَ يَا إِلٰهِى ۞ وَهَوِّنْ كُلَّ مَطْلُوْبٍ عَلَيْنَا",
+            "latin": null,
+            "terjemahan": "Berilah kesempatan pada kami untuk merasa-kan sejuknya ampunan-Mu ya Allah. Dan mudahkanlah segala hal yang kami cari.",
+            "no_global": 274
+          },
+          {
+            "no": 21,
+            "arab": "فَإِنَّا لَا نُعَوِّلُ فِى مُهِمٍّ ۞ أَلَمْ بِنَا وَلَا مَا قَدْ لَقِيْنَا",
+            "latin": null,
+            "terjemahan": "Karena kami tidak akan minta tolong dalam hal yang penting. Yang menyakitkan pada kami dan tidak akan juga minta tolong dalam hal yang kami temui.",
+            "no_global": 275
+          },
+          {
+            "no": 22,
+            "arab": "عَلىٰ أَحـَدٍ وَلَا سَبَبٍ وَلٰكِنْ ۞ إِذَا ضَاقَتْ فَكُنْتَ لَنَا قَمِيْنَا",
+            "latin": null,
+            "terjemahan": "Kepada seseorang dan juga tidak akan minta tolong pada sesab, akan tetapi, ketika kami berada dalam kesulitan maka Engkaulah yang pantas bagi kami.",
+            "no_global": 276
+          },
+          {
+            "no": 23,
+            "arab": "وَصَلِّ عَلىٰ رَسُوْلِكَ كُلَّ حـِيْنٍ ۞ مُحَمَّدِنِ النَّبِيِّ الزَّاكِى الْأَمِيْنَا",
+            "latin": null,
+            "terjemahan": "Limpahan rahmat ta’dhim atas utusan-Mu setiap saat. Yaitu Muhammad saw. seorang Nabi yang suci dan terpercaya.",
+            "no_global": 277
+          },
+          {
+            "no": 24,
+            "arab": "كَذَا اٰلِ وَأَصْحَابِ كِرَاٍم ۞ وَتُبَّاعٍ لَهُمْ وَالصَّالِحِيْنَا",
+            "latin": null,
+            "terjemahan": "Begitu juga limpahan rahmat ta’dhim atas keluarga dan sahabat yang mulia. Dan atas pengikut dan juga atas orang-orang yang shaleh.",
+            "no_global": 278
+          },
+          {
+            "no": 25,
+            "arab": "يا الهي بحقه ۞ دمر البغي والفساد",
+            "latin": null,
+            "terjemahan": "wahai tuhanku dengan hak Muhammad hancurkan kedurhakaan dan kerusakan",
+            "no_global": 279
+          },
+          {
+            "no": 26,
+            "arab": "يا الهي بحقه ۞ جد بلطفك يا جواد",
+            "latin": null,
+            "terjemahan": "wahai tuhanku dengan hak Muhammad murahkan dengan kelumbutanmu wahai yang maha pemberi",
+            "no_global": 280
+          },
+          {
+            "no": 27,
+            "arab": "يا الهي بحقه ۞ أتنا السئل والمراد",
+            "latin": null,
+            "terjemahan": "wahai tuhanku dengan hak Muhammad berikan kita permintaan dan harapan",
+            "no_global": 281
+          },
+          {
+            "no": 28,
+            "arab": "حصل القصد والمراد ۞ وصفا الوقت والوداد",
+            "latin": null,
+            "terjemahan": "telah hasil tujujua dan harapan, dan bersih waktu dan cinta",
+            "no_global": 282
+          },
+          {
+            "no": 29,
+            "arab": "وبرؤيا محمد ۞ فرحت انفس العباد",
+            "latin": null,
+            "terjemahan": "dan dengan melihat muhammad, bahagian diri hambaa",
+            "no_global": 283
+          },
+          {
+            "no": 30,
+            "arab": "عن غرامي ولوعتي ۞ لا تحركني في الملام",
+            "latin": null,
+            "terjemahan": "karena rinduku dan membaraku , jangan gerakkan aku dalam hinaan",
+            "no_global": 284
+          },
+          {
+            "no": 31,
+            "arab": "ذاك ديني وملتي ۞ ذاك لي غاية المرام",
+            "latin": null,
+            "terjemahan": "itulah agamaku dan kepercayaanku, itulah puncak harapanku",
+            "no_global": 285
+          },
+          {
+            "no": 32,
+            "arab": "محنتي فيه لذتي ۞ سلوتي للهوى حرام",
+            "latin": null,
+            "terjemahan": "cobaanku di situ ada kenikmatanku, permintaanku dalam kesenagan adalah haram",
+            "no_global": 286
+          },
+          {
+            "no": 33,
+            "arab": "ما فتنتم كفتنني ۞ أتركوني بلا كلام",
+            "latin": null,
+            "terjemahan": "kalian tidak tercoba seperti cobaanku, tinggalkan aku tanpa omongan",
+            "no_global": 287
+          },
+          {
+            "no": 34,
+            "arab": "وصل على خير خلقك سيدنا محمد واله واصحابه اجمعين. وسلم تسليما كثيرا. واختم لنا منك بخير برحمتك يا ارحم الراحمين",
+            "latin": null,
+            "terjemahan": "dan selawatlah kepada sebaik makhlukmu, junjungan kita muhammad dan keluarganya dan sahabatnya semuanya, dan salam lah dengan salam yang banyak, dan tutuplah kita dengan kebaikan dengan rahmatmu, wahai yang maha pengasih",
+            "no_global": 288
+          },
+          {
+            "no": 35,
+            "arab": "صَلَّى اللهُ رَبُّنَا عَلىٰ النُّوْرِ الْمُبِيْنَ",
+            "latin": null,
+            "terjemahan": "Semoga rahmat ta’dhim Allah Tuhan kami untuk cahaya yang nyata.",
+            "no_global": 289
+          },
+          {
+            "no": 36,
+            "arab": "أَحْمَدَ اْلمُصْطَفٰى سَيِّدِ الْمُرْسَلِيْنَ",
+            "latin": null,
+            "terjemahan": "Yaitu Ahmad Nabi pilihan penghulu para utusan",
+            "no_global": 290
+          },
+          {
+            "no": 37,
+            "arab": "وَعَلىٰ آلِهِ وَصَحْبِهِ أَجْمَعِيْنَ",
+            "latin": null,
+            "terjemahan": "Dan atas keluarga dan sahabatnya semua.",
+            "no_global": 291
+          },
+          {
+            "no": 38,
+            "arab": "سُبْحَانَ رَبِّكَ رَبِّ اْلعِزَّةِ عَمَّا يَصِفُوِنَ * وَسَلَامٌ عَلَى الْمُرْسَلِيْنَ * وَالْحَمْدُ لِلهِ رَبِّ اْلعَالَمِيْنَ * اَلْفَاتِحَةِ *",
+            "latin": null,
+            "terjemahan": null,
+            "no_global": 292
+          },
+          {
+            "no": 39,
+            "arab": null,
+            "latin": null,
+            "terjemahan": "Maha suci Allah, Tuhan yang Perkasa, Mulia dan Agung dari segala tuduhan-tuduhan yang tidak layak dan patut bagi-Nya. Semoga keselamatan tetap dilimpahkan kepada para utusan-Nya, dan segala puji bagi Allah Tuhan seru sekalian alam. Al-Fatihah.",
+            "no_global": 293
+          }
+        ]
+      }
+    ]
+  }
+}

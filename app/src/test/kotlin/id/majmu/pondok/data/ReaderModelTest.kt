@@ -135,13 +135,21 @@ class ReaderModelTest {
 
     @Test
     fun `segmen tanpa teks tetap dipertahankan sebagai penanda struktural`() {
-        val burdah = TestDataset.entry("qasidah-burdah")
-        val empty = burdah.segments.filter { it.arabic == null && it.textId == "." }
-        assertTrue(empty.isNotEmpty())
-        val displays = buildSegmentDisplays(burdah, markTashih = false)
-        assertEquals(burdah.segments.size, displays.size)
+        val placeholder = Segment(
+            id = "placeholder-dot",
+            kind = "translation",
+            textId = ".",
+        )
+        val entry = Entry(
+            id = "test-entry",
+            titleId = "Uji",
+            category = "qasidah",
+            segments = listOf(placeholder),
+        )
+        val displays = buildSegmentDisplays(entry, markTashih = false)
+        assertEquals(1, displays.size)
         // Segmen kosong tidak dirender sebagai teks, tapi urutan tidak berubah.
-        assertTrue(empty.none { it.isRenderable() })
+        assertFalse(placeholder.isRenderable())
     }
 
     @Test

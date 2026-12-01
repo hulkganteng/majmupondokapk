@@ -14,7 +14,7 @@ class DatasetParsingTest {
     fun `skema dan jumlah sesuai dataset v1_0_0`() {
         assertEquals("1.0.0", dataset.schemaVersion)
         assertEquals(27, dataset.entries.size)
-        assertEquals(1348, dataset.entries.sumOf { it.segments.size })
+        assertEquals(1347, dataset.entries.sumOf { it.segments.size })
         assertEquals(35, dataset.sources.size)
         assertEquals("rtl", dataset.arabicDirection)
     }
@@ -36,7 +36,7 @@ class DatasetParsingTest {
         assertEquals(
             setOf(
                 "verse", "ayah", "recitation", "name", "formula", "heading",
-                "translation", "ayah_excerpt", "instruction", "related_ayah",
+                "ayah_excerpt", "instruction", "related_ayah",
             ),
             kinds,
         )
@@ -51,7 +51,7 @@ class DatasetParsingTest {
         assertEquals(null, instruction.repeat)
 
         val burdahHeading = TestDataset.entry("qasidah-burdah").segments
-            .first { it.id == "qasidah-burdah-004" }
+            .first { it.id == "qasidah-burdah-002" }
         assertEquals(null, burdahHeading.arabic)
         assertEquals(null, burdahHeading.status)
 

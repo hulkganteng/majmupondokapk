@@ -1,0 +1,1360 @@
+{
+  "metadata": {
+    "judul": "Sholawat Burdah (Qasidah Burdah) Lengkap",
+    "judul_arab": "قَصِيْدَةُ الْبُرْدَةِ",
+    "pengarang": "Imam Syarafuddin Muhammad al-Bushiri (w. 695 H)",
+    "tanggal_scrape": "2026-12-01",
+    "bahasa": [
+      "Arab",
+      "Latin",
+      "Indonesia (terjemahan)"
+    ],
+    "sumber_utama": {
+      "sumber": "Barisan.co — Sholawat Burdah Lengkap: Arab, Latin, Arti dan Makna 10 Fasal",
+      "url": "https://barisan.co/sholawat-burdah-lengkap-lirik-arab-latin-dan-artinya/",
+      "catatan": "10 tabel fasal (Arab + Latin + terjemahan). Tiap fasal 1–8 diawali refrain Maulaya; fasal 9–10 tidak mengulang refrain di sumber ini."
+    },
+    "sumber_pembanding": [
+      "Fiqihmuslim.com — Teks Bacaan Qasidah Burdah Imam Al Bushiri (teks Arab lengkap): https://www.fiqihmuslim.com/2017/01/teks-bacaan-qasidah-burdah.html — dicek bait-per-bait: urutan dan isi 166 bait cocok 1:1 dengan Barisan.co (perbedaan hanya ejaan/varian huruf).",
+      "Carifaedah.com — Burdah (Teks Bahasa Arab), Imam Muhammad Al Bushiri: https://www.carifaedah.com/2026/01/burdah-imam-muhammad-al-bushiri.html — dipakai hanya untuk bagian Pembuka (hadiah + hamdalah).",
+      "Kajian akademik (al-Bustani, Da'irat al-Ma'arif; skripsi UIN Walisongo/UIN Malang; NU Jepara — Syarah Mbah Sholeh Darat) untuk pembagian fasal: edisi dan manuskrip berbeda-beda dalam menghitung bait per fasal."
+    ],
+    "jumlah": {
+      "fasal": 10,
+      "bait": 167,
+      "refrain_maulaya": 8
+    },
+    "catatan_penting": [
+      "Jumlah bait: 167 baris di sumber utama. Bait ke-160 dalam syair itu sendiri menyebut 'abyatuha qad atat sittina ma'a mi'atin' (baitnya berjumlah 160) — namun teks cetakan yang beredar di Indonesia umumnya memuat 160–167 bait karena perbedaan edisi/manuskrip dan cara menghitung; Barisan.co dan Fiqihmuslim.com sama-sama memuat 166 bait yang sama, plus 1 baris varian doa penutup di Barisan (bait 167).",
+      "Pembagian bait per fasal di file ini mengikuti Barisan.co: F1 12, F2 16, F3 30, F4 13, F5 16, F6 16, F7 13, F8 22, F9 12, F10 17 (16 + 1 varian doa penutup). Edisi lain menggeser batas fasal (mis. F3 31/F8 21, atau F6 17/F10 10) — totalnya tetap sekitar 160–166.",
+      "Refrain 'Maulaya shalli wa sallim da'iman abadan' diulang di awal Fasal 1–8 dalam sumber ini; Fasal 9–10 tidak mengulanginya di sumber ini, padahal dalam tradisi pelantunan refrain itu biasa diulang setiap fasal.",
+      "Normalisasi yang dilakukan (dicatat, bukan mengubah makna): garis tatweel (ـ) dihapus; huruf Persia گ/ی/ک dinormalkan ke ك/ي standar; huruf Cyrillic yang menyamar sebagai huruf Latin di kolom Latin/terjemahan (а е о р с у ѕ і) dipetakan ke huruf Latin yang benar. Harakat dan ejaan Arab lainnya dipertahankan apa adanya.",
+      "Dua ejaan yang tampak keliru di sumber dipertahankan apa adanya dan diberi catatan per bait: bait 53 (F3) 'شَمْشُ' (seharusnya 'شَمْسُ') dan bait 12 (F1) 'اؐتَّهَمْتَ'. Sebelas bait di sumber menggabungkan Latin dan terjemahan dalam satu sel (kolom terjemahan kosong) — dipisah kembali pada batas kalimat Indonesianya; bait 138 dan 166 memang tanpa terjemahan di sumber, bait 167 tanpa Latin.",
+      "Tiap bait disimpan utuh sebagai satu string Arab (kedua penggalnya tidak dipisah, karena sumber tidak memberi pemisah ۞ di dalam tabel); Latin dan terjemahan mengikuti sumber.",
+      "Bagian Pembuka (hadiah + hamdalah 2 bait) diambil dari Carifaedah dan ditandai sumbernya secara terpisah — bukan bagian dari 10 fasal."
+    ]
+  },
+  "pembuka": {
+    "sumber": "carifaedah.com — Burdah (Teks Bahasa Arab), Imam Muhammad Al Bushiri",
+    "url": "https://www.carifaedah.com/2026/01/burdah-imam-muhammad-al-bushiri.html",
+    "hadiah_fatihah": "إِلَى حَضْرَةِ سَيِّدِنَا وَمَوْلَانَا مُحَمَّدٍ صَلَّى اللهُ عَلَيْهِ وَاٰلِهِ وَسَلَّمْ. ثُمَّ إِلَى اٰبَائِهِ الْأَطْهَارِ وَإِخْوَانِهِ الْأَخْيَارِ مِنَ الْأَنْبِيَاءِ وَالْمُرْسَلِيْنَ وَاٰلِ كُلٍّ مِنْهُمْ. ثُمَّ إِلَى أَرْوَاحِ أَزْوَاجِهِ وَأَوْلَادِهِ وَأَهْلِ بَيْتِهِ وَقَرَابَتِهِ وَاٰلِهِ وَأَصْحَابِهِ وَذُرِّيَّتِهِ أَجْمَعِيْنَ. ثُمَّ إِلَى أَرْوَاحِ جَمِيْعِ الْأَوْلِيَاءِ وَالْعُلَمَاءِ الْعَامِلِيْنَ وَالشُّهَدَاءِ وَالصَّالِحِيْنَ خُصُوْصًا إِلَى رُوْحِ أَبِى عَبْدِ اللهِ شَرَفِ الدِّيْنِ مُحَمَّدِ بْنِ سَعِيْدِ بْنِ حَمَّادٍ الْبُوْصِيْرِيِّ صَاحِبِ قَصِيْدَةِ الْبُرْدَةِ. ثُمَّ إِلَى أَرْوَاحِ جَمِيْعِ السَّادَاةِ بَنِى عَلَوِى وَالْمُلْحَقِيْنَ بِهِمْ أَيْنَمَا كَانُوْا وَحَلَّتْ أَرْوَاحُهُمْ. أَللّٰهُمَّ أَعْلِ دَرَجَاتِهِمْ فِى الْجَنَّةِ وَانْفَعْنَا بِبَرَكَاتِهِمْ وَعُلُوْمِهِم وَأَسْرَارِهِمْ فِى الدُّنْيَا وَالْآخِرَةِ. ثُمَّ إِلَى أَرْوَاحِ وَالِدِيْنَا وَمَشَايِخِنَا وَأَحْبَابِنَا وَأَصْحَابِ الْحُقُوْقِ عَلَيْنَا. أَنَّ اللهَ الْكَرِيْمَ يَتَغَشَّاهُمْ بِالرَّحْمَةِ وَالْمَغْفِرَةِ وَيُدْخِلُهُمُ الْجَنَّةَ بِغَيْرِ حِسَابٍ وَلَا عِقَابٍ وَلَا فِتْنَةٍ. ثُمَّ إِلَى أَرْوَاحِ الْمُؤْمِنِيْنَ وَالْمُؤْمِنَاتِ وَالْمُسْلمِيْنَ وَالْمُسْلِمَاتِ فِيْ مَشَارِقِ الْأَرْضِ وَمَغَارِبِهَا الْفَاتِحَةْ........",
+    "basmalah": "بِسْمِ اللهِ الرَّحْمٰنِ الرَّحِيْمِ",
+    "hamdalah": [
+      {
+        "no": 1,
+        "arab": "اَلْحَمْدُ لِلّٰهِ مُنْشِى الْخَلْقِ مِنْ عَدَمِ ۞ ثُمَّ الصَّلَاةُ عَلَى الْمُخْتَارِ فِى الْقِدَمِ"
+      },
+      {
+        "no": 2,
+        "arab": "يَارَبِّ صَلِّ عَلَى مَنْ حَلَّ فِى الْحَرَمِ ۞ مُحَمَّدٌ الْمُصْطَفٰى مَنْ خُصَّ بِالْكَرَمِ"
+      }
+    ],
+    "catatan": "Pembuka (hadiah + hamdalah 2 bait) ini tidak ada di sumber utama (barisan.co); dalam banyak cetakan Burdah Indonesia, qasidah diawali hadiah dan hamdalah ini sebelum Fasal 1."
+  },
+  "qasidah_burdah": {
+    "id": "sholawat-burdah-lengkap",
+    "judul": "Sholawat Burdah (Qasidah Burdah)",
+    "judul_arab": "قَصِيْدَةُ الْبُرْدَةِ",
+    "pengarang": "Imam Syarafuddin Muhammad al-Bushiri",
+    "deskripsi": "Qasidah pujian kepada Nabi Muhammad ﷺ dalam 10 fasal: kerinduan, peringatan hawa nafsu, pujian kepada Nabi, kelahiran, mukjizat, kemuliaan Al-Qur'an, Isra Mikraj, perjuangan, tawassul, dan munajat.",
+    "fasal": [
+      {
+        "no": 1,
+        "judul": "Kerinduan dan pengaduan cinta",
+        "judul_arab": "الفصل الأول: في الغزل وشكوى الغرام",
+        "refrain_maulaya": {
+          "arab": "مَوْلَايَ صَلِّ وَسَلِّمْ دَائِمًا أَبَدًا عَلىٰ حَبِيْبِكَ خَيْرِ الْخَلْقِ كًلِّهِمِ",
+          "latin": "Mawlaaya şalli wa sallim daa-iman abadan ‘Alaa Ĥabiibika Khayril khalqi kullihimi",
+          "terjemahan": "Ya Tuhanku, limpahkanlah selalu rahmat ta’dhim dan keselamatan atas kekasih-Mu yang terbaik di antara seluruh makhluk."
+        },
+        "jumlah_bait": 12,
+        "bait": [
+          {
+            "no_global": 1,
+            "no_dalam_fasal": 1,
+            "arab": "ِأَمِنْ تَذَكُّرِ جِيْرَانٍ بِذِي سَلَم ِمَزَجْتَ دَمْعََا جَرَي مِنْ مُّقْلَةِِ بِدَم",
+            "latin": "Amin tadzakkuri jîrônin bidzî salami Mazajta dam’ân jarô min muԛlatin bidami",
+            "terjemahan": "Apakah karena teringat tetangga yang tinggal di “Dzi Salam”. Sehingga engkau cucurkan airmata bercampur darah yang mengalir dari matamu"
+          },
+          {
+            "no_global": 2,
+            "no_dalam_fasal": 2,
+            "arab": "اَمْ هَبَّتِ الرِّيْحُ مِنْ تِلْقَاءِ كاظِمَةِِ ِوَأَوْمَضَ الْبَرْقُ فِي الظَّلمَاءِ مِنْ إِضَم",
+            "latin": "Am habbatir-rîhu min tilqô-i kâdhimatin Wa awmadlol barqu fîdh-dholmâ-i min idlomi",
+            "terjemahan": "Ataukah karena tiupan angin kencang yang berhembus dari arah “Kazhimah”. Atau karena sinar kilat yang membelah kegelapan malam dari Gunung “Idham”"
+          },
+          {
+            "no_global": 3,
+            "no_dalam_fasal": 3,
+            "arab": "فَمَا لِعَيْنَيْكَ إِنْ قُلْتَ اكْفُفَاهَمَتَا ِوَمَا لِقَلْبِكَ إِنْ قُلْتَ اسْتَفِقْ يَهِم",
+            "latin": "Fa maa li ‘ aynayka in qulta kfufaa hamataa Wa maa li qalbika in qulta stafiq yahimi",
+            "terjemahan": "Mengapa bila kau tahan air matamu ia tetap basah? Dan mengapa pula bila kau sadarkan hatimu ia tetap gelisah?"
+          },
+          {
+            "no_global": 4,
+            "no_dalam_fasal": 4,
+            "arab": "ٌأَيَحْسَبُ الصَّبُّ أَنَّ الْحُبَّ مُنْكَتِم ِمَا بَيْنَ مُنْسَجِمِِ مِّنْهُ وَمُضْطَرِم",
+            "latin": "Ayahsabus sabbu annal hubba munkatimun Maa bayna munsajimin minhu wa mudtarimi",
+            "terjemahan": "Apakah sang kekasih kira bahwa tersembunyi cintanya. Diantara air mata yang mengkucur dan hati yang bergelora."
+          },
+          {
+            "no_global": 5,
+            "no_dalam_fasal": 5,
+            "arab": "لَوْلَا الْهَوَى لَمْ تُرِقْ دَمعاً عَلٰى طَلَلٍ وَلَا أَرِقْتَ لِذِكْرِ الْبَانِ وَالْعَلَمِ",
+            "latin": "Law lal hawaa lam turiq dam ‘an ‘alaa talalin Wa laa ariqta li dhikril baani wal ‘alami",
+            "terjemahan": "Jika bukan karena cinta takkan kau tangisi puing-puing rumahnya. Dan takkan pula kau bergadang untuk mengingat pohon Ban dan gunung (dekat rumah orang yang engkau cintai yakni Nabi Muhammad)."
+          },
+          {
+            "no_global": 6,
+            "no_dalam_fasal": 6,
+            "arab": "ْفَكَيْفَ تُنْكِرُ حُبًّا بَعْدَ مَا شَهِدَت بِهٖ عَلَيْكَ عُدُوْلُ الدَّمْعِ وَالسَّقَمِ",
+            "latin": "Fa kayfa tunkiru hubban ba’da maa shahidat Bihi ‘ alayka‘uduulud dam’i was saqami",
+            "terjemahan": "Dapatkah engkau pungkiri cintamu, sedang air mata dan derita telah bersaksi atas cintamu dengan jujur tanpa dusta?"
+          },
+          {
+            "no_global": 7,
+            "no_dalam_fasal": 7,
+            "arab": "وَأَثْبَتَ الْوَجد خَطَّيْ عَبْرَةٍ وَضَنَى ِمِثْلُ الْبَهَارِ عَلَى خَدَّيْكَ وَالْعَنَم",
+            "latin": "Wa athbatal wajdu khaţţay ‘abratin wa dan Mithlal bahaari ‘alaa khaddayka wal ‘anami",
+            "terjemahan": "Kesedihanmu menimbulkan dua garis tangis dan kurus lemah. Bagaikan bunga kuning di kedua pipi dan mawar merah."
+          },
+          {
+            "no_global": 8,
+            "no_dalam_fasal": 8,
+            "arab": "ْنَعَمْ سَرٰى طَيْفُ مَنْ أَهْوى فَأَرَّقَنِي وَالْحُبُّ يَعْتَرِضُ اللَّذَّاتِ بِالْأَلَمِ",
+            "latin": "Na ‘ am saraa tayfu man ahwaa fa arraqanii Wal hubbu ya’ taridul ladhdhati bil alami",
+            "terjemahan": "Memang! Ia terlintas di dalam mimpiku, hingga aku susah tidur. Cintaku menghalangiku dari berbagai bentuk kenikmatan karena rasa sakit yang ku derita."
+          },
+          {
+            "no_global": 9,
+            "no_dalam_fasal": 9,
+            "arab": "ِيَا لَائِمِيْ فِى الْهَوَى الْعُذْرِيِّ مَعْذِرَة مني إليك ولو أنصفت لم تلمِ",
+            "latin": "Yaa laa- imii fil hawal ‘udhriyyi ma ‘dhiratan Minniia ilayka wa law ansafta lam talumi",
+            "terjemahan": "Wahai para pencaci gelora cintaku! Izinkan aku memohon maaf kepadamu. Namun seandainya kau bersikap adil, niscaya engkau takkan mencela diriku."
+          },
+          {
+            "no_global": 10,
+            "no_dalam_fasal": 10,
+            "arab": "عَدَتْكَ حَالِيَ لَا سِرِّيْ بِمُسْتَتِرِِ عَنِ الْوُشَاةِ وَلَا دَائِيْ بِمُنْحَسِمِ",
+            "latin": "‘Adatka haaliya laa sirriibi mustatirin ‘Anil wushaati wa laa daa – ii bi munhasimi",
+            "terjemahan": "Kini kau tahu keadaanku. Bahkan rahasiaku tidak bisa tertutupi lagi bagi para pemfitnah yang mau merusak cintaku. Sedangkan penyakitku tak juga kunjung sembuh."
+          },
+          {
+            "no_global": 11,
+            "no_dalam_fasal": 11,
+            "arab": "مَحَضْتَنِى النُّصْحَ لٰكِنْ لَّسْتُ أَسْمَعُهٗ إنّ الْمُحِبِّ عَنِ الْعُذَّالِ فِيْ صَمَمِ",
+            "latin": "Mahhadtanin nusha laakin lastu asma ‘uhu Innal Muhibba ‘anil ‘udhdhaali fii samami",
+            "terjemahan": "Begitu tulus nasihatmu, akan tetapi aku tak kan pernah mendengarnya karena telinga sang pecinta tuli bagi para pencaci."
+          },
+          {
+            "no_global": 12,
+            "no_dalam_fasal": 12,
+            "arab": "إنِّى اؐتَّهَمْتَ نَصِيْحَ الشَّيْبِ فِيْ عَذَلِيْ وَالشَّيْبُ أبْعَدُ فِيْ نُصْحِِ عَنِ التُّهَمِ",
+            "latin": "Innit tahamtu nasiihash shaybi fii’ adhalii Wash shaybu ab ‘adu fī nushin ‘anit tuhami",
+            "terjemahan": "Akupun menuduh ubanku turut serta mencercaku. Padahal ubanku pastilah tulus dalam memperingatkanku.",
+            "catatan": "Di sumber tertulis 'إنِّى اؐتَّهَمْتَ' (ada huruf garbled 'اؐ'); bandingkan 'إِنِّي اتَّهَمْتُ'. Dipertahankan sesuai sumber."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "judul": "Peringatan terhadap hawa nafsu",
+        "judul_arab": "الفصل الثاني: في التحذير من هوى النفس",
+        "refrain_maulaya": {
+          "arab": "مَوْلَايَ صَلِّ وَسَلِّمْ دَائِمًا أَبَدًا عَلىٰ حَبِيْبِكَ خَيْرِ الْخَلْقِ كًلِّهِمِ",
+          "latin": "Mawlaaya şalli wa sallim daa-iman abadan ‘Alaa Ĥabiibika Khayril khalqi kullihimi",
+          "terjemahan": "Ya Tuhanku, limpahkanlah selalu rahmat ta’dhim dan keselamatan atas kekasih-Mu yang terbaik di antara seluruh makhluk."
+        },
+        "jumlah_bait": 16,
+        "bait": [
+          {
+            "no_global": 13,
+            "no_dalam_fasal": 1,
+            "arab": "فَإنَّ أمَّارَتِيْ بِالسُّوْءِ مَا اتَّعَظَتْ مِنْ جَهْلِهَا بِنَذِيْرِ الشَّيْبِ وَالْهَرَمِ",
+            "latin": "Fa inna ammaaratii bis suu- i mat ta ‘ adhat Min jahlihaa bi nadhiirish shaybi wal harami",
+            "terjemahan": "Sungguh hawa nafsuku tetap bebal tak tersadarkan. Sebab tak mau tahu peringatan uban dan kerentaan."
+          },
+          {
+            "no_global": 14,
+            "no_dalam_fasal": 2,
+            "arab": "وَلَا أَعَدَّتْ مِنَ الْفِعْلِ الْجَمِيْلِ قِرٰى ضَيْفِِ أَلَمَّ بِرَأْسِيْ غَيْرَ مُحْتَشَمِ",
+            "latin": "Wa laa a ‘ addat minal fi ‘ lil jamiili qiraa Đayfin alamma bi ra- sii ghayra muhtashimi",
+            "terjemahan": "Nafsuku itu tidak pula mempersiapkan diri dengan amal baik untuk menjamu tamu yang bersemayam di kepalaku tanpa rasa malu."
+          },
+          {
+            "no_global": 15,
+            "no_dalam_fasal": 3,
+            "arab": "لَوْ كُنْتُ أَعْلَمُ أَنِّيْ مَا أُوَقِرُهٗ كَتَمْتُ سِرًّا بَدَا لِيْ مِنْه ُبِالْكَتَمِ",
+            "latin": "Law kuntu a ‘lamu annii maa uwaqqiruhu Katamtu sirran badaa lii minhu bil katami",
+            "terjemahan": "Jika saja aku tahu ku tak menghormati uban yang bertamu. Kan kusembunyikan dengan semir rahasia ketuaanku itu."
+          },
+          {
+            "no_global": 16,
+            "no_dalam_fasal": 4,
+            "arab": "مَنْ لِّيْ بِردِّ جِمَاحٍ مِّنْ غَوَايَتِهَا ِكَمَا يُرَدُّ جِمَاحُ الْخَيْلِ بِاللُّجُم",
+            "latin": "Man lii bi raddi jimaaĥin min ghawaayatihaa Kamaa yuraddu jimaaĥul khayli bil lujumi",
+            "terjemahan": "Siapakah yang dapat mengembalikan nafsuku dari kesesatan? Sebagaimana kuda liar dikendalikan dengan tali kekang."
+          },
+          {
+            "no_global": 17,
+            "no_dalam_fasal": 5,
+            "arab": "فَلاَ تَرُمْ بِالْمَعَاصِيْ كَسْرَ شَهْوَتِهَا إِنَّ الطَّعَامَ يُقَوِّيْ شَهْوَةََ النَّهِمِ",
+            "latin": "Fa laa tarum bil ma ‘ aaşii kasra shahwatihaa Innat ta ‘ aama yuqawwii shahwatan nahimi",
+            "terjemahan": "Jangan kau patahkan nafsumu dengan maksiat. Sebab makanan justru memperkuat nafsu si rakus pelahap."
+          },
+          {
+            "no_global": 18,
+            "no_dalam_fasal": 6,
+            "arab": "وَالنَّفْسُ كَالطِّفْلِ إِنْ تُهْمِلْهُ شَبَّ عَلٰى حُبِّ الرَّضَاعِ وَإِنْ تَفْطِمْهُ يَنْفَطِمِ",
+            "latin": "Wan nafsu kat tifli in tuhmilhu shabba ‘alaa Hubbir rađaa’ i wa in tafţimhu yanfatimi",
+            "terjemahan": "Nafsu bagai bayi, bila kau biarkan ia akan tetap menyusu. Namun apabila engkau sapih, maka ia akan tinggalkan kebiasaan menyusu itu."
+          },
+          {
+            "no_global": 19,
+            "no_dalam_fasal": 7,
+            "arab": "فَاصْرَفْ هَوَاهَا وَحَاذِرْ أَنْ تُوَلِّيَهٗ إِنَّ الْهَوٰى مَا تَوَلّٰى يُصْمِ أَوْ يَصِمِ",
+            "latin": "Faşrif hawaahaa wa ĥaadhir an tuwalliyahu Innal hawaa maa tawallaa yusmi aw yasimi",
+            "terjemahan": "Maka jauhkan nafsumu dari kenikmatan syahwati. Jangan biarkan ia berkuasa. Karena jika ia berkuasa ia akan membunuhmu atau paling tidak ia akan mencercamu."
+          },
+          {
+            "no_global": 20,
+            "no_dalam_fasal": 8,
+            "arab": "وَرَاعِهَا وَهْيَ فِى اْلأَعْمَالِ سَائِمَةٌ وَإِنْ هَيَ اسْتَحْلَتِ الْمَرْعٰى فَلَا تُسِمِ",
+            "latin": "Wa raa ‘ ihaa wa hya fil a ‘ maali saa- imatun Wa in hiya staĥlatil mar’ aa fa laa tusimi",
+            "terjemahan": "Gembalakanlah nafsumu dengan baik di dalam lapangan amal, karena jika ia tidak terkendali, maka engkau tidak akan bisa lagi menggembalakannya."
+          },
+          {
+            "no_global": 21,
+            "no_dalam_fasal": 9,
+            "arab": "كَمْ حَسّنَتْ لَذّةً لِلْمَرْءِ قَاتِلَةً مِنْ حَيْثُ لَمْ يَدْرِ أَنّ السَّمَّ فِي الدَّسَمِ",
+            "latin": "Kam ĥassanat ladhdhatan lil mar- i qaatilatan Min ĥaythu lam yadri annas summa fiddas",
+            "terjemahan": "Kerap ia goda manusia dengan kelezatan yang mematikan. Tanpa ia sadar akan racun yang terdapat dalam lezatnya makanan."
+          },
+          {
+            "no_global": 22,
+            "no_dalam_fasal": 10,
+            "arab": "وَاخْشَ الدَّسَائِسَ مِنْ جُوعٍ وَّمِنْ شَبَعِ فَرُبّ مَخْمَصَةٍ شَرُّ مِنَ التُّخَمِ",
+            "latin": "Wa khshad dasaa- isa min juu ‘ in wa min shiba Fa rubba makhmaşatin sharrun minat tukha",
+            "terjemahan": "Takutlah akan malapetaka yang tersembunyi karena lapar dan kenyang. Terkadang kelaparan lebih berbahaya dari pada kekenyangan."
+          },
+          {
+            "no_global": 23,
+            "no_dalam_fasal": 11,
+            "arab": "وَاسْتَفْرِغِ الدَّمْعَ مِنْ عَيْنٍ قَدِ امْتَلَأَتْ مِنَ الْمَحَارِمِ وَالْزَمْ حِمْيَةَ النَّدَمِ",
+            "latin": "Wa stafrighid dam ‘ a min ‘ aynin qadi mtala- Minal maĥaarimi wal zam ĥimyatan nadami",
+            "terjemahan": "Deraikanlah airmata, dari pelupuk mata yang penuh noda dosa. Peliharalah rasa sesal dan kecewa karena dosa."
+          },
+          {
+            "no_global": 24,
+            "no_dalam_fasal": 12,
+            "arab": "وَخَالِفِ النّفْسَ وَالشّيْطَانَ وَاعْصِهِمَا وَإِنْ هُمَا مَحّضَاكَ النُّصْحَ فَاتَّهِمِ",
+            "latin": "Wa khaalifin nafsa wash shayţaana wa ‘şihimaa Wa in humaa maĥadaakan nusĥa fat tahimi",
+            "terjemahan": "Lawanlah hawa nafsu dan setan durhaka, dan awasilah keduanya. Jika mereka tulus menasehati, maka engkau harus mencurigainya."
+          },
+          {
+            "no_global": 25,
+            "no_dalam_fasal": 13,
+            "arab": "وَلاَ تُطِعْ مِنْهُمَا خَصْمًا وَلاَحَكَمًا فَأَنْتَ تَعْرِفُ كَيْدَ الخَصْمِ وَالْحَكَمِ",
+            "latin": "Wa laa tuţi ‘ minhumaa khasman wa laa hakam Fa anta ta ‘ rifu kaydal khaşmi wal ĥakami",
+            "terjemahan": "Janganlah engkau taat kepada nafsu dan setan, baik selaku musuh atau selaku hakim. Sebab engkau sudah tahu dengan nyata, bagaimana tipu dayanya seorang musuh maupun seorang hakim."
+          },
+          {
+            "no_global": 26,
+            "no_dalam_fasal": 14,
+            "arab": "أَسْتَغْفِرُ الَّلهَ مِنْ قَوْلٍ بِلاَعَمَلٍ لَقَدْ نَسَبْتُ بِهِ نَسْلً لِذِي عُقُمِ",
+            "latin": "AstaghfiruLlaaha min qawlin bi laa ‘ amalin Laqad nasbtu bihi naslan li dhii’ uqumi",
+            "terjemahan": "Aku mohon ampunan kepada Allah atas perkara tanpa perbuatan, aku telah nisbahkan dengannya keturunan bagi yang mandul."
+          },
+          {
+            "no_global": 27,
+            "no_dalam_fasal": 15,
+            "arab": "أَمَرْتُكَ الْخَيْرَ لٰكِنْ مَا أْتَمَرْتُ بِهِ وَمَا اسْتَقَمْتُ فَمَا قَوْلِى لَكَ اسْتَقِمِ",
+            "latin": "Amartukal khayra laakin maa – tamartu bihi Wa maa staqamtu fa maa qawliiblaka staqimi",
+            "terjemahan": "Engkau ku perintah lakukan amal kebaikan, namun aku sendiri enggan mengerjakannya. Maka tiada guna ucapanku agar kau berlaku benar."
+          },
+          {
+            "no_global": 28,
+            "no_dalam_fasal": 16,
+            "arab": "وَلَاتَزَوَّدْتُ قَبْلَ الْمَوْتِ نَافِلَةً وَلَمْ أُصَلِّ سِوَى فَرْضٍ وَلَمْ أَصُمِ",
+            "latin": "Wa laa tazawwadtu qablal mawti naafilatan Wa lam usalli siwaa farđin wa lam asumi",
+            "terjemahan": "Dan diriku tiada menambah bekal amal ibadah kesunahan, sebelum kematian datang. Dan tidak pula aku shalat dan puasa, kecuali hanya ibadah yang wajib saja."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "judul": "Pujian kepada Nabi Muhammad",
+        "judul_arab": "الفصل الثالث: في مدح سيد المرسلين",
+        "refrain_maulaya": {
+          "arab": "مَوْلَايَ صَلِّ وَسَلِّمْ دَائِمًا أَبَدًا عَلىٰ حَبِيْبِكَ خَيْرِ الْخَلْقِ كًلِّهِمِ",
+          "latin": "Mawlaaya şalli wa sallim daa-iman abadan ‘Alaa Ĥabiibika Khayril khalqi kullihimi",
+          "terjemahan": "Ya Tuhanku, limpahkanlah selalu rahmat ta’dhim dan keselamatan atas kekasih-Mu yang terbaik di antara seluruh makhluk."
+        },
+        "jumlah_bait": 30,
+        "bait": [
+          {
+            "no_global": 29,
+            "no_dalam_fasal": 1,
+            "arab": "ظَلَمْتُ سُنَّةَ مَنْ أَحْيَاالظُّلَامَ إِلٰى أَنِ اشْتَكَتْ قَدَمَاهُ الضُّرَّمِنْ وَرَمِ",
+            "latin": "Dhalamtu sunnata man ahyaadh dhalaama ilaa Ani shtakat Qadamaahuđ đurra min warami",
+            "terjemahan": "Kutinggalkan sunnah nabi, yang selalu beribadah menghidupkan gelap gulitanya malam hari. Hingga telapak kaki sakit, membengkak karena ibadah di malam hari tersebut."
+          },
+          {
+            "no_global": 30,
+            "no_dalam_fasal": 2,
+            "arab": "وَشَدّ مِنْ سَغَبٍ أَحْشَاءَهُ وَطَوٰى تَحْتَ الْحِجَارَةِ كَشْحًا مُتْرَفَ الَدَمِ",
+            "latin": "Wa shadda min saghabin ahshaa – ahu wa ţaw Taĥtal ĥijaarati kash – ĥan mutrafal adami",
+            "terjemahan": "Nabi yang begitu hebat, menahan nafsu dan lapar. Mengikatkan batu halus pada perut, karena begitu zuhud keduniawian."
+          },
+          {
+            "no_global": 31,
+            "no_dalam_fasal": 3,
+            "arab": "وَرَاوَدَتْهُ الْجِبَالُ الشُّمّ مِنْ ذَهَبٍ عَنْ نَفْسِهِ فَأَرَاهَا أَيَّمَا شَمَمِ",
+            "latin": "Wa raawadat – hul jibaalush shummu min dhah ‘An nafsihi fa araahaa ayyamaa shamami",
+            "terjemahan": "Nabi yang ditawarkan gunung emas menjulang tinggi. Namun beliau tolak, dengan penuh perasaan bangga."
+          },
+          {
+            "no_global": 32,
+            "no_dalam_fasal": 4,
+            "arab": "وَأَكَّدَتْ زُهْدَهُ فِيْهَا ضَرُورَتُهُ إِنَّ الضَرُورَةَ لَا تَعْدُوْ عَلىَ الْعِصَمِ",
+            "latin": "Wa akkadat Zuhdahu fīhaa Daruuratuhu Innad đaruyrata laa ta ‘ duu ‘alal ‘işami",
+            "terjemahan": "Sungguh menambah kezuhudan nabi, butuh harta namun tidak menerimanya Meskipun ketika butuh harta, tidaklah merusak nilai kesuciannya."
+          },
+          {
+            "no_global": 33,
+            "no_dalam_fasal": 5,
+            "arab": "فَكَيْفَ تَدْعُوا إِلَي الدّنْيا ضَرُورَةُ مَنْ لَوْلَاهُ لَمْ تَخْرُجِ الدّنْيَا مِنَ العَدَمِ",
+            "latin": "Wa kayfa tad ‘u ilad dunyaa Daruratu man Law laa hu lam tukhrajid dunyaa minal ‘adam",
+            "terjemahan": "Bagaimana mungkin nabi nan mulia tertarik kepada kemilau harta dunia Andai saja tanpa nabi Muhammad saw, dunia takkan pernah ada"
+          },
+          {
+            "no_global": 34,
+            "no_dalam_fasal": 6,
+            "arab": "مُحَمَّدٌ سَيِّدُ الْكَوْنَيْنِ وَالثَّقَلَيْ والفريقين مِنْ عُرْبٍ وَمِنْ عَجَمِ",
+            "latin": "Muhammadun Sayyidul kawnayni wath tha – ni wal fariuqayni min ‘ urbin wa min ‘ ajami",
+            "terjemahan": "Dialah Nabi Muhammad Saw, sang penghulu seorang pemimpin baik di dunia dan akhirat Juga pemimpin jin dan manusia, baik bangsa arab ataupun ajam"
+          },
+          {
+            "no_global": 35,
+            "no_dalam_fasal": 7,
+            "arab": "نَبِيّنَا اْلآمِرُ النّاهِي فَلَا أَحَدٌ أَبَرَّ فِيْ قَوْلِ لاَ مِنْهُ وَلاَ نَعَمِ",
+            "latin": "Nabiyyunal amirun nahii fa laa ahadun Abarra fī qawli laa minhu wa laa na ‘ami",
+            "terjemahan": "Nabi kita Rasulullah Saw, sang penganjur kebaikan dan pencegah kemunkaran Tak seorangpun lebih baik perkataanya daripada Rasulullah saw saat menolak seseorang dengan berkata ‘jangan’ atau saat ditanya dengan berkata ‘ia’."
+          },
+          {
+            "no_global": 36,
+            "no_dalam_fasal": 8,
+            "arab": "هُوَ الْحَبِيْبُ الَّذِىْ تُرْجَى شَفَاعَتُهُ لِكُلِّ هَوْلٍ مِنَ اْلأَهْوَالِ مُقْتَحِمِ",
+            "latin": "Huwal Habiibul ladhii turjaa shafaa atuhu Li kulli hawlin minal ahwaali muqtaĥami",
+            "terjemahan": "Dialah kekasih yang diharapkan syafa’atnya untuk menghadapi setiap peristiwa dahsyat yang menimpa umat manusia."
+          },
+          {
+            "no_global": 37,
+            "no_dalam_fasal": 9,
+            "arab": "دَعَا إِليَ اللهِ فَالْمُسْتَمْسِكُونَ بِهِ مُسْتَمْسِكُونَ بِحَبْلٍ غَيْرِ مُنْفَصِمِ",
+            "latin": "Da’ aa ilaLlaahi fal mustamsikuuna bihi Mustamsikuuna bi hablin ghayri munfaşimi",
+            "terjemahan": "Beliau mengajak menuju keridhaan Allah Swt. Maka siapapun yang berpegang teguh padanya, berarti ia berpegang pada tali yang takkan pernah putus"
+          },
+          {
+            "no_global": 38,
+            "no_dalam_fasal": 10,
+            "arab": "فَاقَ النَّبِيِّيْنَ فِى خَلْقٍ وَفِى خُلُقٍ وَلَمْ يُدَانُوْهُ فِى عِلْمٍ وَلَا كَرَمٍ",
+            "latin": "Faaqan Nabiyyiina fī khalqin wa fī khuluqin Wa lam yudaanuuhu fī ‘ ilmin wa laavkarami",
+            "terjemahan": "Ia mengungguli para Nabi dalam bentuk rupa maupun akhlak dan merekapun tidak bisa mendekatinya dalam hal ilmu pengetahuan maupun kemurahan hati."
+          },
+          {
+            "no_global": 39,
+            "no_dalam_fasal": 11,
+            "arab": "وَكُلُّهُمْ مِنْ رَسُوْلِ اللهِ مُلْتَمِسٌ غُرْفًا مِنَ اْلبَحْرِ أَوْرَشْفًا مِنَ الدِّ يَمِ",
+            "latin": "Wa kulluhum min RasuuliLlaahi multamisun Gharfan minal baĥri aw rashfan minad diya",
+            "terjemahan": "Mereka semua mendapatkan dari Rasulullah bagaikan mengambil segenggam air dari lautan atau seteguk air hujan."
+          },
+          {
+            "no_global": 40,
+            "no_dalam_fasal": 12,
+            "arab": "وَوَاقِفُونَ لَدَيْهِ عِنْدَ حَدِّهِمِ مِنْ نُقْطَةِ الْعِلْمِ أَوْ مِنْ شَكْلَةِ الَحِكَمِ",
+            "latin": "Wa waaqifuuna ladayhi ‘ inda haddihimi Min nuqtatil ‘ ilmi aw min shaklatil hikami",
+            "terjemahan": "Berdirilah mereka para nabi di sisi Rasulullah saw pada puncak mereka Mengharap setitik ilmu dan sebaris tanda bunyi huruf dalam hikmah"
+          },
+          {
+            "no_global": 41,
+            "no_dalam_fasal": 13,
+            "arab": "فَهْوَ الذِّيْ تَمَّ مَعْنَاهُ وَصُوْرَتُهُ ثُمّ اصْطَفَاهُ حَبِيْبًا بَارِئُ النَّسَمِ",
+            "latin": "Fa huwal ladhii tamma ma ‘naahu wa şuuratuhu Thumma stafaahu Ĥabiban Baari – un nasami",
+            "terjemahan": "Dialah nabi yang sempurna baik batin atau lahirnya Kemudian Rasulullah Saw terpilih sebagai kekasih Allah Swt, pencipta manusia"
+          },
+          {
+            "no_global": 42,
+            "no_dalam_fasal": 14,
+            "arab": "مُنَزَّهٌ عَنْ شَرِيكٍ فِيْ مَحَاسِنِهِ فَجَوْهَرُ الْحُسْنِ فِيِهِ غَيْرُ مُنْقَسِمِ",
+            "latin": "Munazzahun ‘ an shariikin fī maĥaasinihi Fa jawharul ĥusni fīhi ghayru munqasimi",
+            "terjemahan": "Dia sang nabi yang suci dari persamaan dalam segala kebaikan Inti kebaikan pada diri nabi tak mungkin terbagi"
+          },
+          {
+            "no_global": 43,
+            "no_dalam_fasal": 15,
+            "arab": "دَعْ مَاادّعَتْهُ النَّصَارٰى فِي نَبِيّهِمِ وَاحْكُمْ بِمَا شِئْتَ مَدْحًا فِيْهِ وَاحْتَكِمِ",
+            "latin": "Da’ mad – da ‘at – hun naşaaraabfī Nabiyyihimi Wa ĥkum bi maa shi – ta madĥan fīhi wa ĥtaki",
+            "terjemahan": "Tinggalkanlah tuduhan kaum nasrani tentang nabi-nabi mereka Tetapkanlah untaian pujian kepada para nabi mereka, pujian apapun yang engkau suka tanpa berlebihan dan belalah mereka dengan gigih."
+          },
+          {
+            "no_global": 44,
+            "no_dalam_fasal": 16,
+            "arab": "وَانْسُبْ إِلَي ذَاتِهِ مَا شِئْتَ مِنْ شَرَفٍ وَانْسُبْ إِلىٰ قَدْرُهُ مَا شِئْتَ مِنْ عِظَمِ",
+            "latin": "Wansub ilaa dhaatihi maa shi – ta min sharafin Wansub ilaa qadrihi maa shi – ta min ‘idhami",
+            "terjemahan": "Nisbahkan semua bentuk kemuliaan pada dzat nabi Muhammmad saw sekehendakmu Dan nisbahkan pula semua penghormatan dan ketinggian sebuah derajat pada derajat nabi Muhammmad saw sekehendakmu"
+          },
+          {
+            "no_global": 45,
+            "no_dalam_fasal": 17,
+            "arab": "فَإِنَّ فَضْلَ رَسُوْلِ اللهِ لَيْسَ لَهُ حَدٌّ فَيُعْرِبَ عَنْهُ نَاطِقٌ بِفَمِ",
+            "latin": "Fa inna fađla RasuuliLlaahi laysa lahu Ĥaddun fa yu ‘riba ‘ anhu naaţiqun bi fami",
+            "terjemahan": "Karena keutamaan Rasulullah Saw tiada batasnya Sehingga mengurai terasa mudah bagi lisan yang berkata"
+          },
+          {
+            "no_global": 46,
+            "no_dalam_fasal": 18,
+            "arab": "لَوْ نَاسَبَتْ قَدْرَهُ أٰيَاتُهُ عِظَمًا أَحْيَا أسْمُهُ حِيَ يُدْعٰى دَارِسَ الرِّمَمِ",
+            "latin": "Law naasabat qadrahu aayaatuhu ‘ idhaman Aĥya- smuhu ĥiina yud’ aa daarisar rimami",
+            "terjemahan": "Andai saja keagungan mukjizat Rasulullah Saw sama dengan ketinggian derajatnya Maka dengan sebutan namanya dapat hidupkan orang yang telah hancur tulangnya"
+          },
+          {
+            "no_global": 47,
+            "no_dalam_fasal": 19,
+            "arab": "لَمْ يَمْتَحِنَّا بِمَا تَعْيَا الْعُقُوْلُ بِهِ حِرْصًا عَلَيْنَا فَلَمْ نَرْتَبْ وَلَمْ نَهِمْ",
+            "latin": "Lam yamtaĥinnaa bi maa ta’ yal ‘ uquulu bihi Ĥirsan ‘ alayna fa lam nartab wa lam nahimi",
+            "terjemahan": "Nabi tidaklah menguji kita dengan apa yang tidak terjangkau oleh akal manusia, karena beliau sangat mencinta kita agar mendapat hidayah hingga tidak ada keraguan serta kebimbangan pada apa yang beliau bawa."
+          },
+          {
+            "no_global": 48,
+            "no_dalam_fasal": 20,
+            "arab": "أَعْيَا الوَرٰى فَهْمَ مَعْنَاهُ فَلَيْسَ يُرٰى لِلْقُرْبِ وَالْبُعْدِ فِيهِ غَيْرَ مُنْفَحِمِ",
+            "latin": "A’ yal waraq fahmu ma ‘naahu fa laysa yuraa Fil qurbi wal bu’ di fīhi ghayru munfaĥimi",
+            "terjemahan": "Seluruh makhluk rapuh, tiada mampu memahami rahasia hakikat kenabian Nabi Muhammad saw Takkan melihat dari dekat atau jauh kecuali lemah tak berdaya berdiam diri"
+          },
+          {
+            "no_global": 49,
+            "no_dalam_fasal": 21,
+            "arab": "كَالشّمْسِ تَظْهَرُ لِلْعَيْنَيْنِ مِنْ بُعُدٍ صَغِيْةً وَتُكِلُّ الطّرْفَ مِنْ أَمَمِ",
+            "latin": "Kash shamsi tadh- haru lil ‘ aynayni min bu ‘u Şaghiiratan wa tukilluţ ţarfa min amami",
+            "terjemahan": "Nabi Muhammad Saw bagaikan matahari, tampak kecil bagi kedua mata yang melihat dari jarak jauh Padahal mata tiada akan mampu melihat apabila berdekatan dengannya"
+          },
+          {
+            "no_global": 50,
+            "no_dalam_fasal": 22,
+            "arab": "وَكَيْفَ يُدْرِكُ فِي الدّنْيَا حَقِيقَتَهُ قَوْمٌ نِيَامٌ تَسَلّوْا عَنْهُ بِالْحُلُمِ",
+            "latin": "Wa kayfa yudriku fid dunyaa Haqiqatahu Qawmun niyaamun tasalluu’ anhu bil hulumi",
+            "terjemahan": "Bagaimana hakikat nabi dapat diketahui di dunia Sedangkan mereka rela berjumpa nabi hanya dalam mimpi"
+          },
+          {
+            "no_global": 51,
+            "no_dalam_fasal": 23,
+            "arab": "فَمَبْلَغُ الْعِلْمِ فِيْهِ أَنّهُ بَشَرٌ وَأَنّهُ خَيْرُ خَلْقِ اللَّهِ كُلِّهِمِ",
+            "latin": "Fa mablaghul ‘ ilmi fīhi annahu basharun wa annahu Khayru khalqiLlāhi kullihimi",
+            "terjemahan": "Puncak pengetahuan tentang Rasulullah saw, bahwa sesungguhanya beliau adalah manusia dan sesungguhnya beliau sebaik-baik semua makhluk Allah Swt."
+          },
+          {
+            "no_global": 52,
+            "no_dalam_fasal": 24,
+            "arab": "وَكُلُّ آيٍ أَتَى الرُّسُلُ اْلكِرَامُ بِهَا فَإِنَّمَا اتَّصَلَتْ مِنْ نُوْرِهِ بِهِمْ",
+            "latin": "Wa kullu aayin atar Ruslul kiraamu bihaa Fa innamat taşalat min Nuurihi bihimi",
+            "terjemahan": "Sesungguhnya semua mukjizat yang dibawa para rasul yang mulia, Tidak lain semua itu terhubung dengan nurnya Rasulullah Saw"
+          },
+          {
+            "no_global": 53,
+            "no_dalam_fasal": 25,
+            "arab": "فَإِنَّهُ شَمْشُ فَضْلٍ هُمْ كَوَاكِبُهَا يُظْهِرْنَ أَنْوَارَهَا لِلنَّاسِ فِى الظُّلَمِ",
+            "latin": "Fa innahu shamsu fađlin hum kawaakibuhaa Yudh- hirna anwaarahā lin naasi fidh dhulami",
+            "terjemahan": "Maka sesungguhnya Rasulullah Saw bagaikan mentari keutamaan, sedangkan para nabi bagaikan bintang-bintangnya Bintang-bintang itu menampakkan cahaya sang surya kepada manusia di dalam suasana malam yang gelap gulita",
+            "catatan": "Di sumber tertulis 'فَإِنَّهُ شَمْشُ فَضْلٍ' (syamsyu); bacaan yang benar 'شَمْسُ فَضْلٍ' (syamsu). Dipertahankan sesuai sumber."
+          },
+          {
+            "no_global": 54,
+            "no_dalam_fasal": 26,
+            "arab": "أَكْرِمْ بِخَلْقِ نَبِيٍ زَانَهُ خُلُقٌ بِالْحُسْنِ مُشْتَمِلٍ بِالْبِشْرِ مُتَّسِمِ",
+            "latin": "Akrim bi khalqi Nabiyyin zaanahu khuluqun Bil ĥusni mushtamilin bil bishri muttasimi",
+            "terjemahan": "Alangkah rupawan Nabi Muhammad saw yang dihiasi dengan budi pekerti yang elok serta wajah yang berseri"
+          },
+          {
+            "no_global": 55,
+            "no_dalam_fasal": 27,
+            "arab": "كَالزَّهْرِ فِيْ تَرَفٍ وَالبَدْرِ فِي شَرَفٍ وَالبَحْرِ فِي كَرَمٍ وَالدّهْرِ فِي هِمَمِ",
+            "latin": "Kaz zahri fī tarafin wal badri fī sharafin Wal baĥri fī karamin wad dahri fī himami",
+            "terjemahan": "Keanggunannya laksana bunga, dan kemuliaannya bagaikan purnama Kedermawanannya laksana samudera, cita-citanya bagai perjalanan masa"
+          },
+          {
+            "no_global": 56,
+            "no_dalam_fasal": 28,
+            "arab": "كَأَنّه وَهُوَ فَرْدٌ مِنْ جَلَالَتِهِ فِي عَسْكِرٍ حِيَنَ تَلْقَاهُ وَفِي حَشَمِ",
+            "latin": "Ka annahu wa hwa fardun min jalaalatihi Fī ‘ askarin ĥiina talqaahu wa fī ĥashami",
+            "terjemahan": "Saat kau berjumpa dengan Rasulullah saw, engkau seakan-akan berhadapan dengan bala tentara besar atau seakan-akan engkau berhadapan dengan para pembantu-pembantunya, sekalipun ia kau jumpai sendirian."
+          },
+          {
+            "no_global": 57,
+            "no_dalam_fasal": 29,
+            "arab": "كَأَنّمَا اللُّؤْلُؤُ الَكْنُوْنُ فِيْ صَدَفٍ مِنْ مَّعْدِنَيْ مَنْطِقٍ مِنْهُ وَمُبْتَسَمِ",
+            "latin": "Ka annamal lu – lu – ul maknuunu fī şadafin Min ma ‘ dinay manţiqin minhu wa mubtasa",
+            "terjemahan": "Mutiara yang tersimpan dalam kerangnya itu dari ucapan dan senyumnya Nabi Muhammad Saw"
+          },
+          {
+            "no_global": 58,
+            "no_dalam_fasal": 30,
+            "arab": "لَا طِيْبَ يَعْدِلُ تُرْبًا ضُمَّ أَعْظُمَهُ طُوبَ لِمُنْتَشِقٍ مِنْهُ وَمُلْتَثِمِ",
+            "latin": "Laa ţiiba ya’ dilu turban Damma a ‘ dhumahu Ţuubaa li muntashiqin minhu wa multathimi",
+            "terjemahan": "Tiada keharuman melebihi tanah buana, tanah yang mengubur jasadnya Betapa bahagia orang yang mencium dan mengecupnya"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "judul": "Kelahiran Nabi Muhammad",
+        "judul_arab": "الفصل الرابع: في مولده",
+        "refrain_maulaya": {
+          "arab": "مَوْلَايَ صَلِّ وَسَلِّمْ دَائِمًا أَبَدًا عَلىٰ حَبِيْبِكَ خَيْرِ الْخَلْقِ كًلِّهِمِ",
+          "latin": "Mawlaaya şalli wa sallim daa-iman abadan ‘Alaa Ĥabiibika Khayril khalqi kullihimi",
+          "terjemahan": "Ya Tuhanku, limpahkanlah selalu rahmat ta’dhim dan keselamatan atas kekasih-Mu yang terbaik di antara seluruh makhluk."
+        },
+        "jumlah_bait": 13,
+        "bait": [
+          {
+            "no_global": 59,
+            "no_dalam_fasal": 1,
+            "arab": "أَبَانَ مَوْلِدُهُ عَنْ طِيْبِ عُنْصُرِهِ يَا طِيْبَ مُبْتَدَإٍ مِنْهُ وَمُخْتَتَمِ",
+            "latin": "Abaana Mawliduhu ‘ an tiibi ‘ unşurihi Yaa Ţība mubtada – in minhu wa mukhtatami",
+            "terjemahan": "Kelahiran sang nabi menampakkan kesucian unsurnya Alangkah indah permulaan maupun penghabisannya"
+          },
+          {
+            "no_global": 60,
+            "no_dalam_fasal": 2,
+            "arab": "يَوْمٌ تَفَرَّسَ فِيْهِ الفُرْسُ أَنّهُمُ قَدْ أُنْذِرُوا بِحُلُولِ الْبُؤْسِ وَالنّقَمِ ‘",
+            "latin": "Yawmun tafarrasa fīhil fursu annahumu Qad undhiruu bi ĥuluulil bu – si wan niqami",
+            "terjemahan": "Hari kelahiran Rasulullah Saw adalah hari dimana para ahli nujum telah meramal Bahwa mereka akan mendapatkan peringatan akan datangnya bencana dan siksa"
+          },
+          {
+            "no_global": 61,
+            "no_dalam_fasal": 3,
+            "arab": "وَبَاتَ إِيْوَانُ كِسْرٰى وَهُوَ مُنْصَدِعٌ كشَمْلِ أَصْحَابِ كِسْرٰى غَيْرَ مُلْتَئِمِ",
+            "latin": "Wa baata iiwaanu kisraabwa hwa munşadi ‘ un Ka shamli asĥaabi kisraa ghayra multa- imi",
+            "terjemahan": "Saat menjelang malam tiba, istana Kisra hancur terbelah sebagaimana kumpulan sahabat Kisra tiada menyatu terpecah belah"
+          },
+          {
+            "no_global": 62,
+            "no_dalam_fasal": 4,
+            "arab": "وَالنّارُ خَامِدَةُ الْأَنْفَاسِ مِنْ أَسَفٍ عَلَيْهِ وَالنَّهْرُ سَاهِيْ العَيْنَ مِنْ سَدَمِ",
+            "latin": "Wan naru khaamidatul anfaasi min asafin ‘Alayhi wan nahru saahil ‘ ayni min sadami",
+            "terjemahan": "Api sesembahan orang-orang Persia, padam karena duka yang mencekam Sungai eufrat tak mengalir, karena kesedihan yang amat dalam"
+          },
+          {
+            "no_global": 63,
+            "no_dalam_fasal": 5,
+            "arab": "وَسَآءَ سَاوَةَ أَنْ غَاضَتْ بُحَيْرَتُهَا وَرُدَّ وَارِدُهَا بِالغَيْظِ حِيْنَ ظَمِيْ",
+            "latin": "Wa saa – a saawata an ghaadat buhayratuhaa Wa rudda waariduhaabbil ghaydhi ĥīna dhamī",
+            "terjemahan": "Penduduk sekitar danau Saawah resah saat danaunya kering Pengambil air kembali dengan tangan hampa kecewa ketika terjerat rasa dahaga"
+          },
+          {
+            "no_global": 64,
+            "no_dalam_fasal": 6,
+            "arab": "كَأَنَّ بِالنّارِ مَا بِالْمَآءِ مِنْ بَلَلٍ حُزْنًا وَبِالمَآءِ مَا بِالنّارِ مِنْ ضَرَمِ",
+            "latin": "Ka anna bin naari maa bil maa- i min balalin Ĥuznan wa bil maa- i maa bin naari min đarami",
+            "terjemahan": "Seakan akan pada api tersebut terdapat air danau Saawah karena duka Dan pada air danau Saawah terdapat api yang menyala"
+          },
+          {
+            "no_global": 65,
+            "no_dalam_fasal": 7,
+            "arab": "وَالْجِنُّ تَهْتِفُ وَالْأَنْوَارُ سَاطِعُةٌ وَالْحَقُّ يَظْهَرُ مِنْ مَّعْنًى وَمِنْ كَلِمِ",
+            "latin": "Wal jinnu tahtifu wal anwaaru saaţi ‘ atun Wal ĥaqqu yadhharu min ma’nan wa min kalimi",
+            "terjemahan": "Para jin menjerit, cahaya membumbung tinggi ke angkasa Kebenaran tampak nyata dari makna maupun kata"
+          },
+          {
+            "no_global": 66,
+            "no_dalam_fasal": 8,
+            "arab": "عَمُوْا وَصَمُّوا فَإِعْلَانُ الْبَشَائِرِ لَمْ تُسْمَعْ وَبَارِقَةُ اْلِإنْذَارِ لَمْ تُشَمِ ‘",
+            "latin": "Ammuu wa şammuubfa i ‘ laanul bashaa- iri lam Tusma’ wa baariqatul indhaari lam tushami",
+            "terjemahan": "Mereka buta dan tuli. Kabar gembira tidak mereka dengar Begitu juga kilatan peringatan sama sekali tidak mereka hiraukan"
+          },
+          {
+            "no_global": 67,
+            "no_dalam_fasal": 9,
+            "arab": "مِنْ بَعْدِ مَا أَخْبَرَ الْأَقْوَامَ كَاهِنُهُمْ بِأَنّ دِيْنَهُمُ الْمُعَوَّجُ لَمْ يَقُمِ",
+            "latin": "Min ba ‘ di maa akhbaral aqwaama kaahinuhum Bi anna dīnahumul mu ‘ wajja lam yaqumi",
+            "terjemahan": "Para rahib mereka telah kabarkan berita bahwa agama mereka yang melenceng itu tak akan bertahan lama"
+          },
+          {
+            "no_global": 68,
+            "no_dalam_fasal": 10,
+            "arab": "وَبَعْدَمَا عَايَنُوْا فِيْ الْأُفُقِ مِنْ شُهُبٍ مُنْقَضَّةٍ وَّفْقَ مَا فِيْ الْأَرْضِ مِنْ صَنَمِ",
+            "latin": "Wa ba ‘ da maa ‘ aayanuubfil ufqi min shuhubin Munqađđatin wifqa maa fil ardi min şanami",
+            "terjemahan": "Setelah mereka menyaksikan bintang-bintang di ufuk berjatuhan bersamaan di bumi ada kejadian berhala-berhala runtuh bergelimpangan"
+          },
+          {
+            "no_global": 69,
+            "no_dalam_fasal": 11,
+            "arab": "حَتَّى غَدَا عَنْ طَرِيقِ الْوَحْيِ مُنْهَزِمٍ مِنَ الشَّيَاطِيْنَ يَقْفُ إِثْرَ مُنْهَزِمِ",
+            "latin": "Ĥattaa ghadaa ‘ an tariiqil waĥyiibmunhazimun Minash shayaaţiini yaqfuubithra munhazimi",
+            "terjemahan": "Hingga lenyap setan berlari terbirit-birit dari pintu langit jalan wahyu ilahi Mereka lari mengikuti setan nan berlari tak henti"
+          },
+          {
+            "no_global": 70,
+            "no_dalam_fasal": 12,
+            "arab": "كَأَنَّهُمْ هَرَبًا أَبْطَالُ أَبْرَهَةٍ أَوْ عَسْكَرٌ بِالَحَصٰى مِنْ رَاحَتَيْهِ رُمِيْ",
+            "latin": "Ka annahum haraban abţaalu abrahatin Aw ‘ Askarin bil ĥaşaa min raaĥatayhi rumii",
+            "terjemahan": "Mereka berlarian laksana laskar Raja Abrahah Atau bak pasukan yang dihujani kerikil oleh tangan Rasul"
+          },
+          {
+            "no_global": 71,
+            "no_dalam_fasal": 13,
+            "arab": "نَبْذًا بِهِ بَعْدَ تَسْبِيحٍ بِبَطْنِهِمَا نَبْذَ الْمُسَبِّحِ مِنْ أَحْشَآءِ مُلْتَقِمِ",
+            "latin": "Nabdhan bihi ba ‘ da tasbiiĥin bi baţnihimaa Nabdhal Musabbiĥi min aĥshaa- i multaqimi",
+            "terjemahan": "Batu yang dalam genggaman kedua telapak tangan Nabi Muhammad saw lemparkan, setelah batu itu bertasbih Itu bak terlemparnya nabi yunus dari perut ikan paus"
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "judul": "Mukjizat Nabi",
+        "judul_arab": "الفصل الخامس: في معجزاته",
+        "refrain_maulaya": {
+          "arab": "مَوْلَايَ صَلِّ وَسَلِّمْ دَائِمًا أَبَدًا عَلىٰ حَبِيْبِكَ خَيْرِ الْخَلْقِ كًلِّهِمِ",
+          "latin": "Mawlaaya şalli wa sallim daa-iman abadan ‘Alaa Ĥabiibika Khayril khalqi kullihimi",
+          "terjemahan": "Ya Tuhanku, limpahkanlah selalu rahmat ta’dhim dan keselamatan atas kekasih-Mu yang terbaik di antara seluruh makhluk."
+        },
+        "jumlah_bait": 16,
+        "bait": [
+          {
+            "no_global": 72,
+            "no_dalam_fasal": 1,
+            "arab": "جَآءَتْ لِدَعْوَتِهِ الْأَشْجَارُ سَاجِدَةً تَمْشِيْ إِلَيْهِ عَلىٰ سَاقٍ بِلاَ قَدَمِ",
+            "latin": "Jaa_ at li da ‘ watihil ashjāru saajidatan Tamshii ilayhi ‘ alaa saaqin bilaa qadami",
+            "terjemahan": "Pepohonan datang memenuhi panggilannya dengan sikap tunduk sopan Berjalan menghadap kepadanya dengan batang tanpa telapak"
+          },
+          {
+            "no_global": 73,
+            "no_dalam_fasal": 2,
+            "arab": "كَأَنّ مَا سَطَرَتْ سَطْرًا لِمَا كَتَبَتْ فُرُوعُهَا مِنْ بَدِيْعِ الْخَطِّ فِيْ اللِّقَمِ",
+            "latin": "Ka annamaa saţarat saţran limaavkatabat Furuu uhaa min badii ‘ il khaţţi bil laqami",
+            "terjemahan": "Seakan-akan pepohonan itu menulis sesuatu dengan ranting-rantingnya dengan tulisan yang indah di tengah jalan"
+          },
+          {
+            "no_global": 74,
+            "no_dalam_fasal": 3,
+            "arab": "مَثْلُ الْغَمَامَةِ أَنّٰى سَارَ سَآئِرَةً تَقِيهِ حَرَّ وَطِيْسٍ لِّلْهَجِيِرِحَمِي",
+            "latin": "Mithlal ghamaamati annaavsaara saa- iratan Taqiihi ĥarra waţiisin lil hajiiri ĥamii",
+            "terjemahan": "Sebagaimana gumpalan awan ke mana saja Nabi pergi Ia menjadi payung yang melindungi Nabi dari sengatan panas matahari di siang hari"
+          },
+          {
+            "no_global": 75,
+            "no_dalam_fasal": 4,
+            "arab": "أَقْسَمْتُ بِالْقَمَرِ الْمُنْتَشَقِّ إِنّ لَهُ مِنْ قَلْبِهِ نِسْبَةً مَبْرُورَةَ الْقَسَمِ",
+            "latin": "Aqsamtu bil qamaril munshaqqi inna lahu Min qalbihi nisbatan mabruuratal qasami",
+            "terjemahan": "Aku bersumpah demi penguasa rembulan nan pecah Sesungguhnya hati Nabi nan terbelah bak bulan yang terbelah"
+          },
+          {
+            "no_global": 76,
+            "no_dalam_fasal": 5,
+            "arab": "وَمَا حَوَى الْغَارُ مِنْ خَيْرٍ وَّمِنْ كَرَمِ وَكُلُّ طَرْفٍ مِنَ الكُفّارِ عَنْهُ عَمِيْ",
+            "latin": "Wa maa hawal ghaaru min khayrin wa min ka Wa kullu ţarfin minal kuffaari ‘ anhu ‘ amii",
+            "terjemahan": "Di dalam gua tsur, Nabi Muhammad saw masuk bersama Abu Bakar Ra. Semua mata kafir jadi buta tak dapat melihat keberadaan mereka berdua"
+          },
+          {
+            "no_global": 77,
+            "no_dalam_fasal": 6,
+            "arab": "فَالصِّدْقُ فِي الْغَارِ وَالصِّدِّيْقُ لَمْ يَرِمَا وَهُمْ يَقُولُونَ مَا بِالْغَارِ مِنْ أَرِمِ",
+            "latin": "Faş Şidqu fil ghaari waş Şiddiiqu lam yarimaa Wa hum yaquuluuna maa bil ghaari min arimi",
+            "terjemahan": "Nabi dan Abu Bakar As-Siddiq keduanya berada dalam gua Mereka orang-orang kafir berkata tak seorang pun di dalam gua ini"
+          },
+          {
+            "no_global": 78,
+            "no_dalam_fasal": 7,
+            "arab": "ظَنُّوْا الْحَمَامِ وَظَنُّوا الْعَنْكَبُوتَ عَلىٰ خَيْرِ الْبَرِيّةِ لَمْ تَنْسُجْ وَلَمْ تَحُمِ",
+            "latin": "Dhannul ĥamaama wa dhannul ‘ ankabuuta ‘ al Khayril bariyyati lam tansuj wa lam taĥumi",
+            "terjemahan": "Mereka berperasangka terhadap Nabi yang merupakan sebaik-baik makhluk bahwa jika beliau berada di dalam gua, maka merpati takkan mungkin berputar mengelilingi gua itu Dan laba laba pun takkan menenun sarangnya di mulut gua."
+          },
+          {
+            "no_global": 79,
+            "no_dalam_fasal": 8,
+            "arab": "وِقَايَةُ الله أَغْنَتْ عَنْ مُضَاعَفَةٍ مِنَ الدُّرُوْعِ وَعَنْ عَالٍ مِنَ الْأُطُمِ",
+            "latin": "WiqaayatuLlaahi aghnat ‘ an mudaa ‘ afatin Minad duruu’ i wa ‘ an ‘ aalin minal uţumi",
+            "terjemahan": "Hal itu sebagai bentuk perlindungan dari Allah SWT, sehingga Rasulullah saw tidak lagi membutuhkan baju berlapis besi dan benteng-benteng nan tinggi"
+          },
+          {
+            "no_global": 80,
+            "no_dalam_fasal": 9,
+            "arab": "مَا سَامَنِى الدَّهْرُ ضَيْماً وَّاسْتَجَرْتُ بِهِ إِلَّا وَنِلْتُ جِوَاراً مِنْهُ لَمْ يُضُمِ",
+            "latin": "Maa saamanid dahru Dayman wa stajartu bihi Illaa wa niltu jiwaaran minhu lam yudami",
+            "terjemahan": "Aku tidak akan meminta harta kekayaan dunia dan akhirat dari tangan Beliau melainkan aku kan mengambil pemberian dari sebaik-baik orang dalam memenuhi permintaan umatnya"
+          },
+          {
+            "no_global": 81,
+            "no_dalam_fasal": 10,
+            "arab": "لَا تُنْكِرِ الْوَحْيَ مِنْ رُؤيَاهُ إنَّ لَهُ قَلْبًا إِذَا نَامَتِ الْعَيْنَانِ لَمْ يَنَمِ",
+            "latin": "Laa tunkiril wahya min Ru – yaahu inna lahu Qalban idhaa naamatil ‘ aynaani lam yanami",
+            "terjemahan": "Tidak dapat kau ingkari wahyu di dalam mimpinya Rasulullah saw Karena ia punya hati yang ketika kedua matanya tertidur, hati beliau tetap terjaga"
+          },
+          {
+            "no_global": 82,
+            "no_dalam_fasal": 11,
+            "arab": "وذاكَ حِيْنَ بُلُوغٍ مِن نُبُوّتِهِ فَلَيْسَ يُنكَرُ فِيْهِ حَالُ مُحْتَلَمِ",
+            "latin": "Wa dhaaka ĥiina buluughin min Nubuwwatihi Fa laysa yunkaru fīhi ĥaalu muĥtalimi",
+            "terjemahan": "Demikian itu terjadi tatkala beliau telah diangkat menjadi Nabi Maka sejak saat itu, mimpi sang Nabi tidak boleh diingkari oleh siapapun dari umat Nabi Muhammad saw"
+          },
+          {
+            "no_global": 83,
+            "no_dalam_fasal": 12,
+            "arab": "تَبَارَكَ اللهُ مَا وَحْيٌ بِمُكْتَسَبِ وَلَا نَبِيٌّ عَلَى غَيْبٍ بِمُتَّهَمِ",
+            "latin": "Tabaarak Allahu maa waĥyun bi muktasabin Wa laa nabiyyun ‘ alaa ghaybin bi muttahami",
+            "terjemahan": "Allah maha suci wahyu tiada dapat dicari Tak ada seorang nabi dalam berita ghaibnya dicurigai"
+          },
+          {
+            "no_global": 84,
+            "no_dalam_fasal": 13,
+            "arab": "كَمْ أَبْرَأَتْ وَصِبًا بِاللَّمْسِ رَاحَتُهُ وَأَطْلَقَتْ أَرِبًا مِنْ رِبْقَهِ اللَّمَمِ",
+            "latin": "Kam abra- at waşiban bil lamsi raahatuhu Wa aţlaqat ariban min ribqatil lamami",
+            "terjemahan": "Betapa banyak orang sakit sembuh ketika telapak tangannya menyentuh Dan menyelamatkan orang yang butuh, dari sakit gila yang terus kambuh"
+          },
+          {
+            "no_global": 85,
+            "no_dalam_fasal": 14,
+            "arab": "وَأَحْيَتِ السَّنَةَ الشّهْبَاءَ دَعْوَتُهُ حَتّٰى حَكَتْ غُرّةً فِيْ الْأَعْصُرِ الدّهُمِ",
+            "latin": "Wa aĥyatis sanatash shahbaa – a da ‘ watuhu Ĥattaa ĥakat ghurratan fil a’ surid duhumi",
+            "terjemahan": "Doa nabi dapat menghidupkan tahun kering Hingga bak titik putih dalam lipatan hitamnya masa"
+          },
+          {
+            "no_global": 86,
+            "no_dalam_fasal": 15,
+            "arab": "بِعَارِضٍ جَاَد أَوْ خِلْتَ الْبِطَاحَ بِهَا سَيْبًا مِّنَ الْيَمِّ أَوْ سَيْلاً مِنَ العَرِمِ",
+            "latin": "Bi ‘aaridin jaada aw khiltal biţaaĥa bihaa Sayban minal yammi aw saylan minal ‘ arimi",
+            "terjemahan": "Dengan awan yang hujannya deras hingga kau duga jurang nan luas Air mengalir dari samudera atau mengalir dari lembah yang menganga"
+          },
+          {
+            "no_global": 87,
+            "no_dalam_fasal": 16,
+            "arab": "دَعْنِ وَوَصْفِيَ أٰيَاتٍ لَهُ ظَهَرَتْ ظُهُورَ نَارِ الْقُرٰى لَيْلً عَلَى عَلَمِ",
+            "latin": "Da’ nii wa waşfī aayaatin lahu dhaharat Dhuhuura naaril qiraa laylan ‘ alaa ‘ alami",
+            "terjemahan": "Biarkan aku mengurai mukjizat yang tampak pada nabi Tampak bagai api jamuan malam hari di atas gunung menjulang tinggi"
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "judul": "Kemuliaan Al-Qur'an",
+        "judul_arab": "الفصل السادس: في شرف القرآن ومدحه",
+        "refrain_maulaya": {
+          "arab": "مَوْلَايَ صَلِّ وَسَلِّمْ دَائِمًا أَبَدًا عَلىٰ حَبِيْبِكَ خَيْرِ الْخَلْقِ كًلِّهِمِ",
+          "latin": "Mawlaaya şalli wa sallim daa-iman abadan ‘Alaa Ĥabiibika Khayril khalqi kullihimi",
+          "terjemahan": "Ya Tuhanku, limpahkanlah selalu rahmat ta’dhim dan keselamatan atas kekasih-Mu yang terbaik di antara seluruh makhluk."
+        },
+        "jumlah_bait": 16,
+        "bait": [
+          {
+            "no_global": 88,
+            "no_dalam_fasal": 1,
+            "arab": "فَالدُّرُّ يَزْدَادُ حُسْنًا وَّهُوَ مُنْتَظِمٌ وَلَيْسَ يَنْقُصُ قَدْرًا غَيْرَ مُنْتَظِمِ",
+            "latin": "Fad durru yazdaadu ĥusnan wa hwa muntad Wa laysa yanquşu qadran ghayra muntadhi",
+            "terjemahan": "Mutiara bertambah indah anggun bila ia rapi tersusun Nilainya tak berkurang sedikitpun walau tak tersusun"
+          },
+          {
+            "no_global": 89,
+            "no_dalam_fasal": 2,
+            "arab": "فَمَا تُطَاوِلَ أٰمَالِ الْمَديحِ إِلىٰ مَا فِيهِ مِنْ كَرَمِ الْأَخْلَاقِ وَالشِّيَمِ",
+            "latin": "Fa maa taţqqwulu aamaalil madiiĥi ilaa Maa fīhi min karamil akhlaaqi wash shiyami",
+            "terjemahan": "Maka harapan para pengagum sang Rasul tak kan bisa menjangkau terhadap apa yang ada pada diri sang Rasul yakni budi pekerti yang sudah menjadi watak dan kepribadian beliau"
+          },
+          {
+            "no_global": 90,
+            "no_dalam_fasal": 3,
+            "arab": "أٰيَاتُ حَقٍّ مِنَ الرّحْمٰنُ مُحْدَثَةٌ قَدِيْةٌ صِفَةُ الْمَوْصُوْفِ بِالقِدَمِ",
+            "latin": "AAyaatu haqqin min ar- Raĥmaani muhdathatun Qadiimatun şifatul mawşuufi bil qidami",
+            "terjemahan": "Ayat- ayat Al-Quran adalah dari Tuhan yang Maha Pengasih Baru turunnya, terdahulu maknanya dan merupakan sifat dari Dzat yang Maha Dahulu ‘Qadim’"
+          },
+          {
+            "no_global": 91,
+            "no_dalam_fasal": 4,
+            "arab": "لَمْ تَقْتَرِنْ بِزَمِانٍ وَّهْيَ تُخْبِرُنَا عَنِ الْمَعَادِ وَعَنْ عَادٍ وَعَنْ إِرَمِ",
+            "latin": "Lam taqtarin bi zamaanin wa hya tukhbirunaa ‘Anil Ma ‘aadi wa ‘an ‘aadin wa ‘an irami",
+            "terjemahan": "Ayat-ayat al-Qur’an tak bersamaan dengan zaman Dan ayat-ayat al-Qur’an telah kabarkan pada kita tentang akhirat, kaum `Ãd dan kota Iram."
+          },
+          {
+            "no_global": 92,
+            "no_dalam_fasal": 5,
+            "arab": "دَامَتْ لَدَيْنَا فَفَاقَتْ كُلَّ مُعْجِزَةً مِنَ النَّبِيِّيْنَ إِذْ جَآءَتْ وَلَمْ تَدُمِ",
+            "latin": "Daamat ladaynaa fa faaqat kulla mu’ jizatin Minan Nabiyyiina idh jaa- at wa lam tadumi",
+            "terjemahan": "Ayat ayat ilahi di sisi kita Mengungguli mukjizat para nabi karena mukjizat mereka tidak abadi"
+          },
+          {
+            "no_global": 93,
+            "no_dalam_fasal": 6,
+            "arab": "مُحَكَّمَاتٌ فَمَا يُبْقِيَنَ مِنْ شُبَهٍ لِذِيْ شِقَاقٍ وَلاَ يَبْغِيْنَ مِنْ حَكَمِ",
+            "latin": "Muhkamaatun fa maa tubqiina min shubahin Li dhii shiqaaqin wa maa tabghiina min ĥakam",
+            "terjemahan": "Sungguh kokoh itu al-quran tak tinggalkan keserupaan Bagi yang punya perselisihan dan tak usah cari hakim kebenaran"
+          },
+          {
+            "no_global": 94,
+            "no_dalam_fasal": 7,
+            "arab": "مَا حُوْرِبَتْ قَطُّ إِلّا عَادَ مِنْ حَرَبٍ أَعْدَى الْأَعَادِيْ إِلَيْهَا مُلْقِيَ السَّلَمِ",
+            "latin": "Maa ĥuuribat qattu illaa’ aada min ĥarabin A’dal a ‘aadii ilayha mulqiyas salami",
+            "terjemahan": "Sama sekali al-Qur’an takkan pernah ditentang kecuali akan kembali dari medan perang, musuh yang sangat hebat dalam keadaan pasrah/menyerah."
+          },
+          {
+            "no_global": 95,
+            "no_dalam_fasal": 8,
+            "arab": "رَدَّتْ بَلَاغَتُهَا دَعْوٰى مُعَارِضِهَا رَدَّ الْغُيْورِ يَدَ الْجَانِ عَنِ الْحَرَمِ",
+            "latin": "Raddat balaaghatuhaa da ‘ waa mu’ aaridihaa Raddal ghayuuri yadal jaanii’ anil ĥurami",
+            "terjemahan": "Keindahan sastranya menaklukkan penentangnya Sebagaimana penolakan pencemburu (dalam membela) keluarganya dari tangan pendosa yang akan menjamahnya"
+          },
+          {
+            "no_global": 96,
+            "no_dalam_fasal": 9,
+            "arab": "لَهَا مَعَانٍ كَمَوْجِ الْبَحْرِ فِيْ مَدَدٍ وَفَوْقَ جَوْهَرِهِ فِيْ الْحُسْنِ وَالْقِيَمِ",
+            "latin": "Lahaa ma’ aanin ka mawjil bahri fī madadin Wa fawqa jawharihi fil ĥusni wal qiyami",
+            "terjemahan": "Bagi al-Qur’an berlimpah ruah maknanya bak ombak samudera Keindahan dan nilainya melebihi mutiara samudera"
+          },
+          {
+            "no_global": 97,
+            "no_dalam_fasal": 10,
+            "arab": "فما تُعَدُّ وَلَا تُحْصٰى عَجَائِبُهَا وَلَا تُسَامُ عَلىَ الْإِكْثَارِ باِلسَّأَمِ",
+            "latin": "Fa maa tu’ addu wa laa tuĥşaa ajaa – ibuhaa Wa laa tusaamu ‘ alal ikthaari bis sa – ami",
+            "terjemahan": "Keajaiban ayat ayat al-Quran tak bisa dibatasi dengan hitungan Maknanya nan banyak bertebaran sama sekali tak kan pernah membosankan"
+          },
+          {
+            "no_global": 98,
+            "no_dalam_fasal": 11,
+            "arab": "قَرَّتْ بِهَا عَيْنُ قَارِيْهَا فَقُلْتُ لَهُ لَقَدْ ظَفِرْتَ بِحَبْلِ الِلّٰهِ فَاعْتَصِمِ",
+            "latin": "Qarrat bihaa ‘ aynu qaariihaa fa qultu lahu Laqad dhafirta bi ĥabliLlaahi fa ‘ taşimi",
+            "terjemahan": "Sejuklah mata pembacanya lalu aku katakan padanya Sungguh anda telah beroleh bahagia berpeganglah selalu pada tali Allah Swt"
+          },
+          {
+            "no_global": 99,
+            "no_dalam_fasal": 12,
+            "arab": "إِنْ تَتْلُهَا خِيْفَ مِنْ حَرِّ نَارِ لَظىٰ أَطْفَأْتَ حَرِّ لَظىٰ مِنْ وِّرْدِهَا الشِّبيَمِ",
+            "latin": "In tatluhaa khiifatan min harri naari ladhaa Aţfa- ta ĥarra ladhaa min wirdihash shabimi",
+            "terjemahan": "Jika kau baca ayat-ayat al-Qur’an karena takut akan panasnya neraka ladhza (jahanam) Maka kau dapat memadamkan panasnya neraka karena saking sejuknya airnya"
+          },
+          {
+            "no_global": 100,
+            "no_dalam_fasal": 13,
+            "arab": "كَأَنَّهَا الحَوْضُ تَبْيَضُّ الْوُجُوهُ بِهِ مِنَ العُصَاةِ وَقَدْ جَآءُوهُ كَالْحُمَمِ",
+            "latin": "Ka annahal Ĥawđu tabyaddul wujuuhu bihi Minal ‘ uşaati wa qad jaa_ uuhu kal ĥumami",
+            "terjemahan": "al-Quran laksana telaga yang mampu memutihkan wajah-wajah para pendosa yang datang dengan wajah hitam bagaikan arang"
+          },
+          {
+            "no_global": 101,
+            "no_dalam_fasal": 14,
+            "arab": "وَكَالصِّرَاطِ وَكَالْمِيْزَانِ مَعْدَلَةً فَالْقِسْطُ مِنْ غَيْرِهَا فِيْ النَّاسِ لَمْ يَقُمِ",
+            "latin": "Wa kaş Şiraaţi wa kal Miizaani ma ‘ dalatan Fal qisţu min ghayrihaa fin naasi lam yaqumi",
+            "terjemahan": "al-Quran tegak bak lurusnya jalan laksana keadilan timbangan Keadilan selain al-Quran di kalangan manusia tiada yang langgeng bertahan lama"
+          },
+          {
+            "no_global": 102,
+            "no_dalam_fasal": 15,
+            "arab": "لَا تَعْجَبَنْ لِحَسُوْدٍ رَّاحَ يُنْكِرُهَا تَجَاهُلً وَّهُوَ عَيْنُ الْحَاذِقِ الْفَهِمِ",
+            "latin": "Laa ta ‘ jaban li ĥasuudin raaĥa yunkiruhaa Tajaahulan wa hwa ‘ aynul ĥaadhiqil fahimi",
+            "terjemahan": "Jangan heran pada pendengki yang berusaha mengingkari ayat-ayat al-Qur’an Pura pura bodoh padahal ia begitu cerdas memahami ayat-ayat al-Qur’an tersebut"
+          },
+          {
+            "no_global": 103,
+            "no_dalam_fasal": 16,
+            "arab": "قَدْ تُنْكِرُ الْعَيْنُ ضَوْءَ الشَّمْسِ مِنْ رَّمَدٍ وَيُنْكِرُ الْفَمُ طَعْمَ الْمَآءِ مِنْ سَقَمِ",
+            "latin": "Qad tunkirul ‘ aynu daw – ash shamsi min ra Wa yunkirul famu ta ‘ mal maa, i min saqami",
+            "terjemahan": "Terkadang mata mengingkari pada terangnya sinar matahari karena sakit mata Segarnya air tekadang mulut pungkiri karena sakit yang menyelimuti"
+          }
+        ]
+      },
+      {
+        "no": 7,
+        "judul": "Isra Mikraj",
+        "judul_arab": "الفصل السابع: في إسرائه ومعراجه",
+        "refrain_maulaya": {
+          "arab": "مَوْلَايَ صَلِّ وَسَلِّمْ دَائِمًا أَبَدًا عَلىٰ حَبِيْبِكَ خَيْرِ الْخَلْقِ كًلِّهِمِ",
+          "latin": "Mawlaaya şalli wa sallim daa-iman abadan ‘Alaa Ĥabiibika Khayril khalqi kullihimi",
+          "terjemahan": "Ya Tuhanku, limpahkanlah selalu rahmat ta’dhim dan keselamatan atas kekasih-Mu yang terbaik di antara seluruh makhluk."
+        },
+        "jumlah_bait": 13,
+        "bait": [
+          {
+            "no_global": 104,
+            "no_dalam_fasal": 1,
+            "arab": "يَا خَيْرَ مَنْ يَّمَّمَ الْعّافُونَ سَاحَتَهُ سَعْيًا وَّفَوْقَ مُتُوْنِ الْأَيْنُقِ الرُّسُمِ",
+            "latin": "Yaa Khayra man yammamal ‘ āaafuuna saahatahu Sa’ yan wa fawqa mutuunil aynuqir rusumi",
+            "terjemahan": "Wahai sebaik-baiknya manusia dimana kediamannya menjadi tujuan para pencari kebaikan dengan berjalan kaki atau unta yang cepat berlari"
+          },
+          {
+            "no_global": 105,
+            "no_dalam_fasal": 2,
+            "arab": "وَمَنْ هُوَ الْأَيَةُ الكُبْرٰى لِمُعْتَبِرٍ وَمَنْ هُوَ الِنّعْمَةُ الْعُظْمٰى لِمُغْتَنِمِ",
+            "latin": "Wa man huwal AAyatul Kubraa li mu’ tabirin Wa man huwan Ni’ matul ‘ Udhmaa li mughta",
+            "terjemahan": "Dan wahai nabi nan jadi pertanda besar bagi pencari i`tibar Dan duhai nabi nan sebagai nikmat agung bagi orang yang ingin beruntung"
+          },
+          {
+            "no_global": 106,
+            "no_dalam_fasal": 3,
+            "arab": "سَرَيْتَ مِنْ حَرَمٍ لَيْلً إِلَىٰ حَرَمٍ كَمَا سَرَى الْبَدْرُ فِيْ دَاجٍ مِّنَ الظُّلَمِ",
+            "latin": "Sarayta min Haramin laylan ilaa Haramin Kamaa saral badru fī dājin minadh dhulami",
+            "terjemahan": "Dikala malam engkau berjalan dari Masjidil Haram ke Masjidil Aqsha Bagai purnama yang berjalan menembus malam gulita"
+          },
+          {
+            "no_global": 107,
+            "no_dalam_fasal": 4,
+            "arab": "وَبِتَّ تَرْقىٰ إِلىٰ أَنْ نِلْتَ مَنْزِلَةً مِنْ قَابِ قَوْسَيْنِ لَمْ تُدْرَكْ وَلَمْ تَرُمِ",
+            "latin": "Wa bitta tarqaa ilaa an nilta manzilatan Min qaabi qawsayni lam tudrak wa lam tura",
+            "terjemahan": "Dan engkau terus naik di waktu malam hingga suatu tempat engkau gapai yaitu tempat sekira-kira tali busur dengan panahnya yang belum pernah dicapai dan diasa",
+            "catatan": "Terjemahan di sumber terpotong di tengah kata ('...dan diasa'). Dipertahankan apa adanya."
+          },
+          {
+            "no_global": 108,
+            "no_dalam_fasal": 5,
+            "arab": "وَقَدَّمَتْكَ جَمِيعُ الْأنْبِيَآءِ بِهَا وَالرُّسْلِ تَقْدِيَمَ مَخْدُومٍ عَلىٰ خَدَمِ",
+            "latin": "Wa qaddamatka jamii ‘ ul Anbiyaa i bihaa War Rusli taqdiima makhduumin ‘ alaa khadam",
+            "terjemahan": "Para nabi dan utusan mempersilahkan anda di depan Laksana penghormatan pelayan kepada sang majikan"
+          },
+          {
+            "no_global": 109,
+            "no_dalam_fasal": 6,
+            "arab": "وَأَنْتَ تَخْتَرِقُ السَّبْعَ الطِّبَاقَ بِهِمْ فِيْ مَوْكِبٍ كُنْتَ فِيهِ صّاحِبَ الْعَلَمِ",
+            "latin": "Wa Anta takhtariqus sab ‘ at tibaaqa bihim Fii mawkibin Kunta fīhi Şaahibal ‘ Alami",
+            "terjemahan": "Engkau tembus langit ketujuh bersama para rasul dan para nabi Dimana engkaulah pemegang bendera"
+          },
+          {
+            "no_global": 110,
+            "no_dalam_fasal": 7,
+            "arab": "حَتّٰى إِذَا لَمْ تَدَعْ شَأْوًا لِمُسْتَبِقٍ مِنَ الدُّنُوِّ وَلاَ مَرْقًى لِمُسْتَنِمِ",
+            "latin": "Ĥattaa idhaa lam tada ‘ sha- wan li mustabiqin Minad dunuwwi wa laa marqan li mustanimi",
+            "terjemahan": "Hingga tak satu puncak kau sisakan bagi orang yang ingin mendahului Dan tidak pula menemukan tangga bagi pencari derajat tinggi"
+          },
+          {
+            "no_global": 111,
+            "no_dalam_fasal": 8,
+            "arab": "خَفَضْتَ كُلَّ مَقَامٍ بِاْلِإضَافَةٍ إِذْ نُوْدِيتَ بِالرّفْعِ مِثْلَ الْمُفْرَدِ الْعَلَمِ",
+            "latin": "Khafadta kulla maqaamin bil idaafati idh Nuuduta bir raf ‘ i mithlal mufradil ‘ alami",
+            "terjemahan": "Dibandingkan dengan derajatmu, derajat siapapun menjadi rendah semua Karena dengan khusus dipanggil namamu bak mufrad `alam dalam kekhususannya"
+          },
+          {
+            "no_global": 112,
+            "no_dalam_fasal": 9,
+            "arab": "كَيْمَا تَفُوْزَ بِوَصْلٍ أَيِّ مُسْتَتِرٍ عَنِ الْعُيُونِ وَسِرٌّ أَيِّ مُكْتَتَمِ",
+            "latin": "Kaymaa tafuuza bi waşlin ayyi mustatirin ‘ Anil ‘ uyuuni wa sirrin ayyi muktatami",
+            "terjemahan": "Agar kau peroleh hubungan sempurna tertutup dari pandangan mata Dan rahasia nan tiada terbuka tersimpan dari makhluk tercipta"
+          },
+          {
+            "no_global": 113,
+            "no_dalam_fasal": 10,
+            "arab": "فَحُزْتَ كُلَّ فِخَارٍ غَيْرَ مُشْتَرِكٍ وَجُزْتَ كُلَّ مَقَامٍ غَيْرَ مُزْدَحَمِ",
+            "latin": "Fa huzta kulla fakhaarin ghayra mushtarakin Wa juzta kulla maqaamin ghayra muzdahami",
+            "terjemahan": "Kau kumpulkan semua kebanggaan keutamaan nan tak terbagi Kau lewati setiap derajat ketinggian hanya seorang diri"
+          },
+          {
+            "no_global": 114,
+            "no_dalam_fasal": 11,
+            "arab": "وَجَلَّ مِقْدَارُ مَا وُلِّيَتَ مِنْ رُتَبٍ وَعَزَّ إِدْرَاكُ مَا أُولِيْتَ مِنْ نِّعَمِ",
+            "latin": "Wa jalla miqdaaru waa wullīta min rutabin Wa ‘ azza idraaku maa uulīta min ni ‘ ami",
+            "terjemahan": "Sungguh agung nilainya derajat yang kau dapati Sungguh jarang lagi langka dapatkan nikmat yang telah diberi"
+          },
+          {
+            "no_global": 115,
+            "no_dalam_fasal": 12,
+            "arab": "بُشْرَى لَنَا مَعْشَرَ اْلإِسَلَامِ إِنَّ لَنَا مِنَ اْلعِنَايَةِ رُكْنًا غَيْرَ مُنْهَدَمِ",
+            "latin": "Bushra lanaa ma ‘ sharal Islaami inna lanaa Minal ‘ inaayati ruknan ghayra munhadimi",
+            "terjemahan": "Kabar gembira wahai golongan umat islam Karena kita punya tiang kokoh yang takkan roboh (Islam) atas pertolongan Allah Swt"
+          },
+          {
+            "no_global": 116,
+            "no_dalam_fasal": 13,
+            "arab": "لَمَّادَعَااللهُ دَاعِيْنَا لِطَاعَتِهِ بِأَكْرَمِ الرُّسْلِ كُنَّا أَكْرَمَ اْلأُمَمِ",
+            "latin": "Lammaa da ‘ aaLlaahu daa ‘ iinaa li thoaa’atihi Bi Akramir Rusli kunna akramal umami",
+            "terjemahan": "Tatkala Allah panggil nabi pengajak kita karena ketaatannya kepada Allah Swt Dengan panggilan rasul termulia, maka jadilah kita umat yang paling mulia"
+          }
+        ]
+      },
+      {
+        "no": 8,
+        "judul": "Perjuangan Nabi",
+        "judul_arab": "الفصل الثامن: في جهاد النبي",
+        "refrain_maulaya": {
+          "arab": "مَوْلَايَ صَلِّ وَسَلِّمْ دَائِمًا أَبَدًا عَلىٰ حَبِيْبِكَ خَيْرِ الْخَلْقِ كًلِّهِمِ",
+          "latin": "Mawlaaya şalli wa sallim daa-iman abadan ‘Alaa Ĥabiibika Khayril khalqi kullihimi",
+          "terjemahan": "Ya Tuhanku, limpahkanlah selalu rahmat ta’dhim dan keselamatan atas kekasih-Mu yang terbaik di antara seluruh makhluk."
+        },
+        "jumlah_bait": 22,
+        "bait": [
+          {
+            "no_global": 117,
+            "no_dalam_fasal": 1,
+            "arab": "رَاعَتْ قُلُوبَ الْعِدٰى أَنْبَاءُ بِعْثَتِهِ كَنَبْأَةٍ أَجْفَلَتْ غُفْلً مِّنَ الْغَنَمِ",
+            "latin": "Ra ‘at quluubal ‘ idaa anbaa- u bi ‘thatihi Kanab- atin ajfalat ghuflan minal ghanami",
+            "terjemahan": "Berita kenabian jadikan hati musuh gentar ketakutan Bak lolongan harimau takutkan kambing nan lupa"
+          },
+          {
+            "no_global": 118,
+            "no_dalam_fasal": 2,
+            "arab": "مَا زَالَ يَلْقَاهُمُ فِيْ كُلِّ مُعْتَرَكٍ حَتّٰى حَكَوْا بِالْقَنَا لَحْمًا عَلَى وَضَمِ",
+            "latin": "Maa zaala yalqaahumu fī kulli mu ‘ tarakin Ĥattaa hakaw bil qanaa lahman ‘ alaa wadami",
+            "terjemahan": "Nabi tiada henti musuh dilawan dalam setiap medan pertempuran Hingga daging mereka bertumpukan laksana daging di tempat pemotongan"
+          },
+          {
+            "no_global": 119,
+            "no_dalam_fasal": 3,
+            "arab": "وَدُّوا الْفِرَارَ فَكَادُوا يَغْبِطُونَ بِهِ أَشْلَآءَ شَالَتْ مَعَ الْعِقْبَانِ وَالرَّخَمِ",
+            "latin": "Waddul firaara fa kaaduu yaghbiţuuna bihi Ashlaa- a shaalat ma ‘ al ‘ iqbaani war rakhami",
+            "terjemahan": "Mereka (para musuh-musud Islam) ingin lari hampir saja mereka berharap agar anggota badan mereka terbang bersama burung besar dan rajawali"
+          },
+          {
+            "no_global": 120,
+            "no_dalam_fasal": 4,
+            "arab": "تَمْضِيْ اللَّيَالِيْ وَلاَ يَدْرُونَ عِدَّتَهَا مَا لَمْ تَكُنْ مِّنْ لَيَالِي الْأَشْهُرِ الْحُرُمِ",
+            "latin": "Tamdil layaaliibwa laa yadruuna ‘ iddatahaa Maa lam takun min layaalil ash – huril ĥurumi",
+            "terjemahan": "Siang malam berlalu tanpa mereka ketahui hitungannya Selagi siang malam itu tidak berada dalam bulan-bulan nan mulia"
+          },
+          {
+            "no_global": 121,
+            "no_dalam_fasal": 5,
+            "arab": "كَأَنّمَا الدِّيْنُ ضَيْفٌ حَلَّ سَاحَتَهُمْ بِكُلِّ قَرْمٍ إِلىٰ لَحْمِ الْعِدٰى قَرَمِ",
+            "latin": "Ka annamad Dīnu dayfun halla saahatahum Bi kulli qarmin ilaa laĥmil ‘ idaa qarimi",
+            "terjemahan": "Islam datang bagai tamu undangan, singgah di halaman sahabat nabi Bersama orang-orang jantan yang sangat ingin membunuh musuh Islam"
+          },
+          {
+            "no_global": 122,
+            "no_dalam_fasal": 6,
+            "arab": "يَجُرُّ بَحْرَ خَمْيسٍ فَوْقَ سَابِحَةٍ تَرْمِيْ بِمَوْجٍ مِنَ الْأَبْطَالِ مُلْتَطِمِ",
+            "latin": "Yajurru bahra khamiisin fawqa saabihatin Yarmii bi mawjin minal abtaali multatimi",
+            "terjemahan": "Ia membawa lautan pasukan di atas kuda yang berenang jaya Membawa para pemberani lagi jantan bagai debur ombak samudera"
+          },
+          {
+            "no_global": 123,
+            "no_dalam_fasal": 7,
+            "arab": "مِنْ كُلِّ مُنْتَدِبٍ لِلّٰهِ مُحْتَسِبٍ يِسْطُوا بِمُسْتَأْصِلٍ لِلكُفْرِ مُصْطَلَمِ",
+            "latin": "Min kulli muntadibin liLlaahi muhtasibin Yasţmtuu bi musta – silin lil kufri mustalimi",
+            "terjemahan": "Setiap orang yang penuhi panggilan Allah dan mengharap pahala di sisi Allah Swt Menyerang akar kekufuran dengan pedang yang memusnahkan para musuh Islam"
+          },
+          {
+            "no_global": 124,
+            "no_dalam_fasal": 8,
+            "arab": "حَتّٰى غَدَتْ مِلَّةُ الْأِسْلَامِ وَهْيَ بِهِمْ مِنْ بَعْدِ غُرْبَتِهَا مَوْصُولَةُ الرَّحِمِ",
+            "latin": "Hatta ghadat Millatul Islaami wa hya bihim Min ba’di ghurbatihaa mawsuulatar rahimi",
+            "terjemahan": "Berkat kegigihan para ksatria hingga jadilah Islam agama Setelah terasing jauh dari pemeluknya terjalin erat hubungan keluarga"
+          },
+          {
+            "no_global": 125,
+            "no_dalam_fasal": 9,
+            "arab": "مَكْفُوْلَةً أَبَدًا مِّنْهُمْ بِخَيْرِ أَبٍ وَخَيْرِ بَعْلٍ فَلَمْ تَيْتَمْ وَلَمْ تَئِمِ",
+            "latin": "Makfuulatan abadan minhum bi khayri abin Wa khayri ba ‘ lin fa lam taytam wa lam ta- i",
+            "terjemahan": "Islam terjamin selamanya dari mereka dengan sebaik-baik ayah Dan sebaik-baik suami tercinta mereka takkan jadi yatim dan janda"
+          },
+          {
+            "no_global": 126,
+            "no_dalam_fasal": 10,
+            "arab": "هُمُ الْجِبَالُ فَسَلْ عَنْهُمْ مُّصَادِمَهُمْ مَاذَا رَأَى مِنْهُمُ فِيْ كُلِّ مُصْطَدَمِ",
+            "latin": "Humul jibaalu fa sal ‘ anhum muşaadimahum Ma dhaa ra- aa minhumu fī kulli mustadami",
+            "terjemahan": "Mereka ksatria bak gunung nan kokoh kuat, maka tanyakan lawan tentang hebatnya gempuran Apa yang mereka lihat dalam setiap medan peperangan?"
+          },
+          {
+            "no_global": 127,
+            "no_dalam_fasal": 11,
+            "arab": "وَسَلْ حُنَيْنًا وَسَلْ بَدْرًا وَسَلْ أُحُدًا فُصُولَ حَتْفٍ لَّهُمْ أَدْهٰى مِنَ الوَخَمِ",
+            "latin": "Wa sal Hunaynan wa sal Badran wa sal Uhu Fuşuula ĥatfin lahum ad – haa minal wakhami",
+            "terjemahan": "Dan tanyakanlah kepada mereka tentang perang Hunain, Badar dan Uhud? Semua itu adalah tempat malapetaka yang terasa lebih ganas dari penyakit menular"
+          },
+          {
+            "no_global": 128,
+            "no_dalam_fasal": 12,
+            "arab": "اَلْمُصْدِرِى الْبِيْضِ حُمْرًا بَعْدَ مَا وَرَدَتْ مِنَ العِدٰى كُلَّ مُسْوَدٍّ مِّنَ اللِّمَمِ",
+            "latin": "Almusdiril biidi humran ba ‘ da maa waradat Minal ‘ idaa kulla muswaddin minal limami",
+            "terjemahan": "Pedang mereka nan putih berkilauan kembali menjadi merah padam Setelah banyak memenggal leher lawan hitam sehitam rambut nan kelam"
+          },
+          {
+            "no_global": 129,
+            "no_dalam_fasal": 13,
+            "arab": "وَالكَاتِبِيَ بِسُمْرِ الْخَطِّ مَا تَرَكَتْ أَقْلَمُهُمْ حَرْفٌ جِسْمٍ غَيْرَ مُنَعَجِمِ",
+            "latin": "Wal kaatibiina bi sumril khatti maa tarakat Aqlaamuhum ĥarfa jismin ghayra mun’ ajimi",
+            "terjemahan": "Dengan kayu khat sebagai tombak senjata, mereka tusukkan pada para musuh Tombak pena takkan tinggalkan sisa daging terkoyak dari tubuh"
+          },
+          {
+            "no_global": 130,
+            "no_dalam_fasal": 14,
+            "arab": "شَاكِى السُّلاَحِ لَهُمْ سِيمَا تُمَيِّزُهُمْ وَالْوَرْدُ يَمْتَازُ بِالسِّيْمَا مِنَ السَّلَمِ",
+            "latin": "Shaakis silaaĥi lahum siimaa tumayyizuhum Wal wardu yamtaazu bis siimaa ‘ anis salami",
+            "terjemahan": "Para tentara nan tajam senjatanya miliki tanda pembeda Bak mawar nan mempesona dengan pohon salam ada tanda pembeda"
+          },
+          {
+            "no_global": 131,
+            "no_dalam_fasal": 15,
+            "arab": "تُهْدِيْ إِلَيْكَ رِيَاحُ النَّصْرِ نَشْرَهُمُ فَتَحْسَبُ الزّهْرَ فِيْ الْأَكْمَامِ كُلَّ كَمِيْ",
+            "latin": "Tuhdii ilayka riyaaĥun nasri nashrahumu Fa taĥsabuz zahra fil akmaami kulla kamii",
+            "terjemahan": "Angin kemenangan kirimkan padamu semerbak keharuman tentara Hingga bunga di kelopak tersangka olehmu tentara nan gagah perkasa"
+          },
+          {
+            "no_global": 132,
+            "no_dalam_fasal": 16,
+            "arab": "كَأَنّهُمْ فِيْ ظُهُورِ الْخَيْلِ نَبْتُ رُبًا مِنْ شِدَّةِ الْحَزْمِ لَا مِنْ شِدَّةِ الْحُزُمِ",
+            "latin": "Ka annahum fī dhuhuuril khayli nabtu ruban Min shiddatil ĥazmi laa min shiddatil ĥuzum",
+            "terjemahan": "Seakan-akan mereka dipunggung kuda laksana pepohonan di bukit tinggi Karena kuatnya kemantapan belaka bukan karena kuatnya tali"
+          },
+          {
+            "no_global": 133,
+            "no_dalam_fasal": 17,
+            "arab": "طَارَتْ قُلُوبُ الْعِدٰى مِنْ بَأْسِهِمْ فَرَقًا فَمَا تُفَرِّقُ بَيْنَ الْبَهْمِ وَالبُهَمِ",
+            "latin": "Taarat quluubul ‘ idaa min ba – sihim faraqan Fa maa tufarriqu baynal bahmi wal buhami",
+            "terjemahan": "Hati para musuh goncang duka karena takut serangan dahsyat para ksatria Maka tak dapat bedakan antara kumpulan anak domba dan sekelompok pemberani perkasa"
+          },
+          {
+            "no_global": 134,
+            "no_dalam_fasal": 18,
+            "arab": "وَمَنْ تَكُنْ بِرَسُولِ اللهِ نَصْرَتُهُ إِنْ تَلْقَهُ الْأُسْدُ فِيْ أٰجَامِهَا تَجِمِ",
+            "latin": "Wa man takun bi RasuuliLlaahi nusratuhu In talqahul usdu fī aajaamihaa tajimi",
+            "terjemahan": "Barangsiapa meraih kemenangan sebab rasulullah bila singa di rimba menjumpainya, maka ia akan diam tunduk padanya"
+          },
+          {
+            "no_global": 135,
+            "no_dalam_fasal": 19,
+            "arab": "وَلَنْ تَرٰى مِنْ وَّلِيٍّ غَيْرِ مُنْتَصِرٍ بِهِ وَلَا مِنْ عَدُوٍّ غَيْرَ مُنْقَصِمِ",
+            "latin": "Wa lan taraa min waliyyin ghayri muntaşirin bihi wa laa min ‘ aduwwin ghayri munqasimi",
+            "terjemahan": "Tak kau lihat kekasih beriman kecuali beroleh kemenangan Dan tak kau lihat musuh nabi utusan kecuali mendapat kekalahan"
+          },
+          {
+            "no_global": 136,
+            "no_dalam_fasal": 20,
+            "arab": "أَحَلَّ أُمّتَهُ فِيْ حِرْزِ مِلَّتِهِ كَاللَّيْثِ حَلَّ مَعَ الْأَشْبَالِ فِيْ أَجَمِ",
+            "latin": "Aĥalla ummatahu fī ĥirzi millatihi Kal laythi ĥalla ma’ al ashbāli fī ajami",
+            "terjemahan": "Nabi tempatkan umatnya dalam benteng agamanya Bagai singa tempatkan anak-anaknya dalam hutan belantara"
+          },
+          {
+            "no_global": 137,
+            "no_dalam_fasal": 21,
+            "arab": "كَمْ جَدّلَتْ كَلِمَاتُ اللهِ مِنْ جَدَلٍ فِيْهِ وَكَمْ خَصَّمَ الْبُرْهَانُ مِنْ خَصِمِ",
+            "latin": "Kam jaddalat KalimaatuLlaahi min jadilin Fīhi wa kam khaşamal burhaanu min khaşim",
+            "terjemahan": "Seringkali kitab suci al-Qur’an jatuhkan musuh dalam perdebatan dan telah banyak dalil-dalil pasti kalahkan musuh-musuh sejati"
+          },
+          {
+            "no_global": 138,
+            "no_dalam_fasal": 22,
+            "arab": "كَفَاكَ بِالْعِلْمِ فِي اْلأُمِّيِّ مُعْجِزَةً فِي الْجَا هِلِيَّةِ والتَّأْدِيْبِ فِي الْيُتُمِ",
+            "latin": "Kafaaka bil ‘ ilmi fil Ummiyyi mu ‘ jizatan Fil jaahiliyyati wat ta- diibi fil Yutumi",
+            "terjemahan": null,
+            "catatan": "Terjemahan bait ini tidak ada di sumber (kolom terjemahan kosong)."
+          }
+        ]
+      },
+      {
+        "no": 9,
+        "judul": "Penyesalan, taubat, dan permohonan pertolongan",
+        "judul_arab": "الفصل التاسع: في التوسل بالنبي",
+        "refrain_maulaya": null,
+        "jumlah_bait": 12,
+        "bait": [
+          {
+            "no_global": 139,
+            "no_dalam_fasal": 1,
+            "arab": "خَدَمْتُهُ بِمَدِيحٍ أَسْتَقِيلُ بِهِ ذُنُوبَ عُمْرٍ مَّضٰى فِي الشِّعْرِ وَالنَّدِمِ",
+            "latin": "Khadamtuhu bi madīĥin astaqīlu bihi Dhunūba ‘ umrin mađā fish shi ‘ ri wal khida",
+            "terjemahan": "Aku abadikan diriku pada sang nabi dengan pujian dengan mengharap ampunan atas dosa-dosa hidup yang terlewatkan dalam bersyair dan pelayanan terhadap raja"
+          },
+          {
+            "no_global": 140,
+            "no_dalam_fasal": 2,
+            "arab": "إِذْ قَلّدَانِيَ مَا تَخْشٰى عَوَاقِبُهُ كَأَنَّنِيْ بِهِمَا هَدْىٌ مِنَ النَّعَمِ",
+            "latin": "Idh qalladāniya mā tukhshā ‘ awāqibuhu Ka annanī bihimā hadyun minan na ‘ ami",
+            "terjemahan": "Keduanya mengalungi diriku sesuatu yang akibatnya menakutkan dengan dua perkara itu, seakan-akan diriku hewan sembelihan berupa unta"
+          },
+          {
+            "no_global": 141,
+            "no_dalam_fasal": 3,
+            "arab": "أَطَعْتُ غَيَّ الصِّبَا فِيْ الحَالَتَيْنِ وَمَا حَصَّلْتُ إِلاَّ عَلَى الْأَثَامِ وَالنَّدَمِ",
+            "latin": "Aţa’ tu ghayyaş şibā fil ĥālatayni wa mā Ĥaşaltu illā ‘ alal āthāmi wan nadami",
+            "terjemahan": "Kuturuti bujuk rayu masa muda dalam bersyair dan berkhidmah Tak ada yang kudapatkan kecuali dosa dan penyesalan"
+          },
+          {
+            "no_global": 142,
+            "no_dalam_fasal": 4,
+            "arab": "فَيَا خَسَارَةَ نَفْسٍ فِيْ تِجَارَتِهَا لَمْ تَشْتَرِ الدِّيْنَ بِالدُّنْيَا وَلَمْ تَسُمِ",
+            "latin": "Fa yā khasārata nafsin fī tijāratihā Lam tashtarid Dīna bid dunyā wal lam tasu",
+            "terjemahan": "Alangkah ruginya jiwaku yang dalam perdagangannya tidak pernah membeli agama dengan dunia pun tak pernah menawarnya"
+          },
+          {
+            "no_global": 143,
+            "no_dalam_fasal": 5,
+            "arab": "وَمَنْ يَبِعْ أٰجِلً مِنْهُ بِعَاجِلِهِ بَيْنَ لَهُ الْغَبْنُ فِيْ بَيْعٍ وَفِيْ سَلَمِ",
+            "latin": "Wa man yabi ‘ ājilan minhu bi ‘ ājilihi Yabin lahul ghabnu fī bay’ in wa fī salami",
+            "terjemahan": "Barangsiapa menjual akhirat dengan dunia Maka nyata baginya kerugian dalam jual beli dan akad salam"
+          },
+          {
+            "no_global": 144,
+            "no_dalam_fasal": 6,
+            "arab": "إِنْ أٰتِ ذَنْبًا فَمَا عَهْدِيْ بِمُنْتَقِضٍ مِنَ النَّبِيِّ وَلاَ حَبْلِيْ بِمُنْصَرِمِ",
+            "latin": "In āti dhanban fa mā ‘ ahdī bi muntaqiđin Minan Nabiyyi wa lā ĥablī bi munşarimi",
+            "terjemahan": "Jika dosa kulakukan janjiku pada nabi tidaklah terputuskan Dan juga tali hubungan takkan terputuskan"
+          },
+          {
+            "no_global": 145,
+            "no_dalam_fasal": 7,
+            "arab": "فَإِنَّ لِيْ ذِمَّةً مِنْهُ بِتَسْمِيَتِى مُحَمَّدًا وَهْوَ أَوْفَى الْخَلْقِ بِالذِّمَمِ",
+            "latin": "Fa inna lī dhimmatan minhu bi tasmiyatī Muĥammadan wa hwa awfāl khalqi bidh dh",
+            "terjemahan": "Sesungguhnya aku punya jaminan yakni namaku ‘muhammad’ Dan beliau adalah makhluk ciptaan Allah yang paling sempurna dalam hal janji"
+          },
+          {
+            "no_global": 146,
+            "no_dalam_fasal": 8,
+            "arab": "إِنْ لَمْ يَكُنْ فِيْ مَعَادِيْ أٰخِذًا بِيَدِيْ فَضْلً وَإِلاَّ فَقُلْ يَا زَلَّةَ الْقَدَمِ",
+            "latin": "In lam yakun fī ma ‘ ādī ākhidhan bi yadī Fađlan wa illā fa qul yā zallatal qadami",
+            "terjemahan": "Jika di akhirat nabi tak ulurkan tangan menolongku sebagai anugerah, maka sampaikanlah kata “wahai orang yang tergelincir kakinya”"
+          },
+          {
+            "no_global": 147,
+            "no_dalam_fasal": 9,
+            "arab": "حَاشَاهُ أَنْ يَّحْرِمَ الرَّاجِيْ مَكَارِمَهُ أَوْ يَرْجِعَ الْجَارُ مِنْهُ غَيْرَ مُحْتَرَمِ",
+            "latin": "Ĥāshāhu an yaĥrimar rājī makārimahu Aw yarji’ al jāru minhu ghayra muĥtarami",
+            "terjemahan": "Terlalu jauh (tidak mungkin) apabila nabi menolak tuk memberi syafa’atnya kepada para pengharap syafaat Pun tidak mungkin pula seorang tetangga Rasul kan kembali tanpa mendapatkan penghormatan darinya"
+          },
+          {
+            "no_global": 148,
+            "no_dalam_fasal": 10,
+            "arab": "وَمُنْذُ أَلْزَمْتُ أَفْكَارِيْ مَدَائِحَهُ وَجَدْتُهُ لِخَلَصِي خَيْرَ مُلْتَزِمِ",
+            "latin": "Wa mundhu alzamtu afkārī madā – iĥahu Wajadtuhu li khalāşī khayra multazimi",
+            "terjemahan": "Sejak kucurahkan segala pikiran untuk memberikan aneka pujian Maka untuk keselamatanku, nabi kudapatkan sebaik baik pemberi jaminan"
+          },
+          {
+            "no_global": 149,
+            "no_dalam_fasal": 11,
+            "arab": "وَلَنْ يَفُوتَ الْغِنٰى مِنْهُ يَدًا تَرِبَتْ إَنّ الْحَيَا يُنْبِتُ الْأَزْهَارَ فِيْ اْلأَكَمِ",
+            "latin": "Wa lan yafūtal ghinā minhu yadan taribat Innal ĥayā yunbitul azhāra fil akami",
+            "terjemahan": "Pemberian nabi takkan luputkan setiap tangan yang membutuhkan Susungguhnya hujan akan menghidupi bunga-bunga di bukit tinggi"
+          },
+          {
+            "no_global": 150,
+            "no_dalam_fasal": 12,
+            "arab": "وَلَمْ أُرِدْ زُهْرَةَ الدُّنْيَا الَّتِي اقْتَطَفَتْ يَدَا زُهَيْرٍ بِمَا أَثْنٰى عَلَى حَرَمِ",
+            "latin": "Wa lam urid zahratad dunyal lati qtaţafat Yadā zuhayrin bimā athnā ‘ alā harimi",
+            "terjemahan": "Aku tidaklah mengharapkan dunia yang penuh kenikmatan Seperti yang zuhair petik dengan tangannya atas raja haram yang ia puja"
+          }
+        ]
+      },
+      {
+        "no": 10,
+        "judul": "Munajat dan penyampaian hajat",
+        "judul_arab": "الفصل العاشر: في المناجاة وعرض الحاجات",
+        "refrain_maulaya": null,
+        "jumlah_bait": 17,
+        "bait": [
+          {
+            "no_global": 151,
+            "no_dalam_fasal": 1,
+            "arab": "يآ أَكْرَمَ الْخَلْقِ مَالِىْ مَنْ أَلُوْذُ بِهِ سِوَاكَ عِنْدَ حُلُوْلِ الْحَادِثِ اْلعَمَمِ",
+            "latin": "Yā Akramal khalqi mā lī man alūdhu bihi Siwāka ‘ inda ĥulūlil ĥādithil ‘ amimi",
+            "terjemahan": "Wahai makhluk paling mulia, tiada orang tempat perlindungan hamba selain engkau baginda kala huru-hara kiamat melanda semua manusia"
+          },
+          {
+            "no_global": 152,
+            "no_dalam_fasal": 2,
+            "arab": "وَلَنْ يَضِيقَ رَسُولَ اللهِ جَاهُكَ بِيْ إِذَا الْكَرِيِمُ تَجَلّٰى بِاسْمِ مُنْتَقِمِ",
+            "latin": "Wa lan yađīqa RasūlaLlāhi Jāhuka bī Idhal – Karīmu tajjalā bismi Muntaqimi",
+            "terjemahan": "Wahai Rasululloh, keagunganmu tiada sempit karena diriku Tatkala Dzat yang Maha Mulia bersifat dengan nama Dzat Penyiksa (melaksanakan siksaan-Nya)"
+          },
+          {
+            "no_global": 153,
+            "no_dalam_fasal": 3,
+            "arab": "فَإِنَّ مِنْ جُودِكَ الدُّنْيَا وَضُرّتَهَا وَمِنْ عُلُومِكَ عِلْمَ اللَّوْحِ وَالْقَلَمِ",
+            "latin": "Fa inna min Jūdikad dunyā wa đarratahā Wa min ‘ Ulūmika ‘ ilmal Lawĥi wal Qalami",
+            "terjemahan": "Di antara kemurahanmu adalah dunia dan akhirat Dan di antara ilmumu adalah ilmu lauh mahfudh dan qalam"
+          },
+          {
+            "no_global": 154,
+            "no_dalam_fasal": 4,
+            "arab": "يَا نَفْسُ لَا تَقْنَطِيْ مِنْ زَلَّةٍ عَظُمَتْ إِنَّ الْكَبَآئِرَ فِيْ الغُفْرَانِ كَاللَّمَمِ",
+            "latin": "Yā nafsu lā taqnaţī min zallatin ‘ adhumat Innal kabā- ira fil ghufrāni kal lamami",
+            "terjemahan": "Wahai jiwaku! Janganlah putus asa karena dosa besar yang telah dilakukan Sesungguhnya dosa-dosa besar dalam luasnya ampunan Allah adalah kecil"
+          },
+          {
+            "no_global": 155,
+            "no_dalam_fasal": 5,
+            "arab": "لَعَلَّ رَحْمَةَ رَبِّي حِيْنَ يَقْسِمُهَا تَأْتِي عَلىٰ حَسَبِ العِصْيَانِ فِي الْقِسَمِ",
+            "latin": "La ‘ alla Raĥmata Rabbī ĥīna yaqsimuhā Ta- tī ‘ alā ĥasabil ‘ işyāni fil qisami",
+            "terjemahan": "Semoga rahmat Tuhanku, ketika dibagi-bagikan pada hambanya sesuai dengan kadar kedurhakaannya"
+          },
+          {
+            "no_global": 156,
+            "no_dalam_fasal": 6,
+            "arab": "يَا رَبِّ وَاجْعَلْ رَجَآئِيْ غَيْرَ مُنْعَكِسٍ لَدَيْكَ وَاجْعَلْ حِسَابِيْ غَيْرَ مُنْخَرِمِ",
+            "latin": "Yā Rabbi waj’ al rajā – ī ghayra mun’ akisin Ladayka waj’ al ĥisābī ghayra munkharimi",
+            "terjemahan": "Ya allah jadikanlah harapanku tak berbeda dengan apa yang ada disisi-mu Dan jadikanlah keyakinanku tiada putus-putus kepada-Mu"
+          },
+          {
+            "no_global": 157,
+            "no_dalam_fasal": 7,
+            "arab": "وَالْطُفْ بِعَبْدِكَ فِي الدَّارَيْنِ إَنَّ لَهُ صَبْرًا مَتٰى تَدْعُهُ الَهْوَالُ يَنْهَزِمِ",
+            "latin": "Walţuf bi ‘ abdika fid dārayni inna lahu Şabran matā tad ‘ uhul ahwālu yanhazimi",
+            "terjemahan": "Ya Allah, kasihanilah hamba-mu ini di dunia maupun akhirat nanti Sesungguhnya ia punya kesabaran yang sangat lemah. Kapan saja bencana menimpanya, ia pasti lari tak tahan"
+          },
+          {
+            "no_global": 158,
+            "no_dalam_fasal": 8,
+            "arab": "وَأْذَنْ لِسُحْبِ صَلاَةٍ مِنْكَ دَائِمَةً عَلَى النَّبِيِّ بِمُنْهَلٍّ وَمُنْسَجِمِ",
+            "latin": "Wa- dhan li suĥbi şalātin minka dā – imatin ‘Alan Nabiyyi bi munhallin wa munsajimi",
+            "terjemahan": "Ya Allah, semoga Engkau curahkan awan shalawat-mu abadi tak terbatas Kepada junjungan nabi Agung Muhammad Saw, layaknya hujan mengalir deras"
+          },
+          {
+            "no_global": 159,
+            "no_dalam_fasal": 9,
+            "arab": "مَا رَنَّحَتْ عَذَبَاتِ الْبَانِ رِيحُ صَبًا وَأَطْرَبَ الْعِيْسَ حَادِي الْعِيْسِ بِالنَّغَمِ",
+            "latin": "Mā rannaĥat ‘ adhabātil bāni rīĥu şaban Wa aţrabal ‘ īsa ĥādil ‘ īsi bin naghami",
+            "terjemahan": "Selagi angin timur masih menggerakkan dahan-dahan pohon Ban Dan selagi pengembala unta, senangkan unta dengan merdu suara"
+          },
+          {
+            "no_global": 160,
+            "no_dalam_fasal": 10,
+            "arab": "ثُمَّ الرِّضَا عَنْ أَبِي بَكْرٍ وَعَنْ عُمَرٍ وَعَنْ عَلِيٍّ وَعَنْ عُثْمَانَ ذِي الْكَرَمِ",
+            "latin": "Thummar Ridhā ‘ an Abī Bakrin wa ‘ an ‘ Uma Wa ‘ an ‘ Aliyyin wa ‘ an ‘ Uthmāna Dhil Kara",
+            "terjemahan": "Kemudian ridho-Mu semoga tercurahkan kepada para sahabat rasulmu; Abu Bakar ra, Umar ra, Ali ra, dan Utsman ra."
+          },
+          {
+            "no_global": 161,
+            "no_dalam_fasal": 11,
+            "arab": "وَاْلآلِ وَالصَّحْبِ ثُمَّ التَّابِعِيْنَ فَهُمْ أَهْلُ التُّقٰى وَالنَّقٰى وَالْحِلْمِ وَاْلكَرَمِ",
+            "latin": "Wal Āli waş Şaĥbi thummat Tābi ‘ īna fa hum Ahlut Tuqā wan Naqā wal Ĥilmi wal Karami",
+            "terjemahan": "Begitu pula keluarga, para sahabat-sahabat Rasul yang lain, para tabi’in. Mereka adalah orang yang ahli takwa, bersih, belas kasihan dan mulia"
+          },
+          {
+            "no_global": 162,
+            "no_dalam_fasal": 12,
+            "arab": "يِا رَبِّ بِالمُصْطَفَى بَلِّغْ مَقَاصِدَنَا وَاغْفِرْ لَنَا مَا مَضَى يَا وَاسِعَ الكَرَمِ",
+            "latin": "Yā Rabbi bil Muşţafā balligh maqāşidanā Waghfir lanā mā mađā Yā Wāsi ‘ al- Karami",
+            "terjemahan": "Wahai Tuhanku! Melalui perantara kekasihmu (Muhammad saw) sampaikanlah kami pada tujuan kami. Dan ampunilah dosa-dosa kami yang lalu, wahai Sang Maha Pemurah."
+          },
+          {
+            "no_global": 163,
+            "no_dalam_fasal": 13,
+            "arab": "وَاغْفِرْ إِلٰهِي لِكُلِّ الْمُسْلِمِينَ بِمَا يَتْلُونَ فيِ المَسْجِدِ الأَقْصٰى وَفِي الْحَرَمِ",
+            "latin": "Waghfir Ilāhī li kullil Muslimīna bimā Yatluhu fil Masjidil Aqşā wa fil Ĥarami",
+            "terjemahan": "Ampunilah segenap kaum muslimin ya Tuhanku atas dosa-dosa mereka sebab apa yang mereka baca di masjid al-Aqsha dan di masjid al Haram"
+          },
+          {
+            "no_global": 164,
+            "no_dalam_fasal": 14,
+            "arab": "بِجَاهِ مَنْ بَيْتَهُ فيِ طَيْبَةٍ حَرَمٌ وَاسْمُهُ قَسَمٌ مِنْ أَعْظَمِ الْقَسَمِ",
+            "latin": "Bi Jāhi man baytuhu fī Ţaybatin Ĥaramun Wasmuhu qasamun min a ‘ dhamil qasami",
+            "terjemahan": "melalui keagungan seorang nabi yang rumahnya di tanah haram. Dan namanya menjadi sumpah paling agung"
+          },
+          {
+            "no_global": 165,
+            "no_dalam_fasal": 15,
+            "arab": "وَهَذِهِ بُرْدَةُ المُخْتَارِ قَدْ خُتِمَتْ وَالحَمْدُ للهِ فيِ بِدْءٍ وَفيِ خَتَمِ",
+            "latin": "Wa hādhihi Burdatul Mukhtāri qad khutima Walĥamdu liLlāhi fī bad- in wa fī khatami",
+            "terjemahan": "Inilah syair-syair burdah yang telah sampai pada penghabisan. Segala puji bagi Allah SWT, dari permulaan sampai penghabisan"
+          },
+          {
+            "no_global": 166,
+            "no_dalam_fasal": 16,
+            "arab": "أَبْيَاتُهَا قَدْ أَتَتْ سِتِّينَ مَعْ مِائَةٍ فَرِّجْ بِهَا كَرْبَنَا يَا وَاسِعَ الْكَرَمِ",
+            "latin": "Abyātuhā qad atat sittīna ma’ mi – atin Farrij bihā karbanā Yā Wāsi’ al- Karami",
+            "terjemahan": null,
+            "catatan": "Terjemahan bait ini tidak ada di sumber (kolom terjemahan kosong)."
+          },
+          {
+            "no_global": 167,
+            "no_dalam_fasal": 17,
+            "arab": "يَا رَبِّ بالْمُصْطَفٰى بَلِّغْ مَقَاصِدَنَا وَاغْفِرْ لَنَا ذَنْبَنَا يَا وَاسِعَ الْكَرَمِ",
+            "latin": null,
+            "terjemahan": "Ya Tuhanku, dengan berkah Nabi pilihan, sampaikanlah semua keinginan kami dan ampunilah dosa-dosa kami, ya Tuhan Yang Maha Luas Kemurahan-Nya.",
+            "catatan": "Varian kedua doa penutup 'Ya Rabbi bil-Mushthafa' (waghfir lana dzanbana); dalam teks pembanding (fiqihmuslim.com) doa ini hanya muncul sekali (versi 'waghfir lana ma madha', bait 161 di file ini). Latin bait ini tidak ada di sumber; hanya terjemahannya yang tersedia."
+          }
+        ]
+      }
+    ]
+  }
+}

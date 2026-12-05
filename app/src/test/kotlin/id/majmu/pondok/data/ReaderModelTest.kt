@@ -26,33 +26,36 @@ class ReaderModelTest {
 
     @Test
     fun `repeat segmen ditandai tanpa menggandakan segmen`() {
-        val ratib = TestDataset.entry("ratib-al-haddad")
-        val displays = buildSegmentDisplays(ratib, markTashih = false)
+        val tahlil = TestDataset.entry("tahlil")
+        val displays = buildSegmentDisplays(tahlil, markTashih = false)
 
-        assertEquals(ratib.segments.size, displays.size)
-        val tahlil100 = displays.first { it.segment.id == "ratib-al-haddad-033" }
+        assertEquals(tahlil.segments.size, displays.size)
+        val tahlil100 = displays.first { it.segment.id == "tahlil-027" }
         assertEquals("Dibaca 100 kali", tahlil100.repeatLabel)
-        assertEquals(1, displays.count { it.segment.id == "ratib-al-haddad-033" })
+        assertEquals(1, displays.count { it.segment.id == "tahlil-027" })
     }
 
     @Test
-    fun `rangkaian Al-Ikhlas Ratib ditandai 3 kali sebagai satu grup`() {
-        val ratib = TestDataset.entry("ratib-al-haddad")
-        assertEquals(listOf(RepeatGroup(id = "ratib-ikhlas", repeat = 3)), ratib.repeatGroups)
+    fun `rangkaian ayat bertanda grup ditandai sekali di awal`() {
+        val amaliyah = TestDataset.entry("amaliyah-pondok")
+        assertEquals(
+            listOf(RepeatGroup(id = "amaliyah-laqodja", repeat = 7), RepeatGroup(id = "amaliyah-anam", repeat = 3)),
+            amaliyah.repeatGroups,
+        )
 
-        val displays = buildSegmentDisplays(ratib, markTashih = false)
-        val ikhlas = displays.filter { it.segment.repeatGroup == "ratib-ikhlas" }
+        val displays = buildSegmentDisplays(amaliyah, markTashih = false)
+        val laqodja = displays.filter { it.segment.repeatGroup == "amaliyah-laqodja" }
 
-        assertEquals(4, ikhlas.size)
-        assertEquals("Rangkaian dibaca 3 kali", ikhlas.first().groupRepeatLabel)
+        assertEquals(2, laqodja.size)
+        assertEquals("Rangkaian dibaca 7 kali", laqodja.first().groupRepeatLabel)
         // Penanda hanya di awal rangkaian, tidak diulang pada tiap ayat.
-        assertTrue(ikhlas.drop(1).all { it.groupRepeatLabel == null })
+        assertTrue(laqodja.drop(1).all { it.groupRepeatLabel == null })
         // Pengulangan grup tidak diterapkan per ayat.
-        assertTrue(ikhlas.all { it.repeatLabel == null })
+        assertTrue(laqodja.all { it.repeatLabel == null })
         // Segmen tidak digandakan.
-        assertEquals(1, displays.count { it.segment.id == "ratib-al-haddad-039" })
-        assertEquals("ratib-al-haddad-039", ikhlas.first().segment.id)
-        assertEquals("ratib-al-haddad-042", ikhlas.last().segment.id)
+        assertEquals(1, displays.count { it.segment.id == "amaliyah-pondok-001" })
+        assertEquals("amaliyah-pondok-001", laqodja.first().segment.id)
+        assertEquals("amaliyah-pondok-002", laqodja.last().segment.id)
     }
 
     @Test
@@ -112,11 +115,11 @@ class ReaderModelTest {
 
     @Test
     fun `status review ditandai hanya pada build internal`() {
-        val ratib = TestDataset.entry("ratib-al-haddad")
-        val internal = buildSegmentDisplays(ratib, markTashih = true)
-        val publik = buildSegmentDisplays(ratib, markTashih = false)
+        val hajat = TestDataset.entry("hajat")
+        val internal = buildSegmentDisplays(hajat, markTashih = true)
+        val publik = buildSegmentDisplays(hajat, markTashih = false)
 
-        val reviewIds = ratib.segments.filter { it.status == "review" }.map { it.id }.toSet()
+        val reviewIds = hajat.segments.filter { it.status == "review" }.map { it.id }.toSet()
         assertTrue(reviewIds.isNotEmpty())
         assertEquals(reviewIds, internal.filter { it.showTashih }.map { it.segment.id }.toSet())
         assertTrue(publik.none { it.showTashih })

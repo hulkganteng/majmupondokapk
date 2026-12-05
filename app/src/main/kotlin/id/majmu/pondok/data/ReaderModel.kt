@@ -14,8 +14,6 @@ data class SegmentDisplay(
     val repeatLabel: String?,
     val groupRepeatLabel: String?,
     val variantOptions: List<VariantOption>,
-    /** Sumber segmen yang tidak sudah tercakup sumber entri. */
-    val extraSourceIds: List<String>,
     val showTashih: Boolean,
 ) {
     val isGroupStart: Boolean get() = groupRepeatLabel != null
@@ -35,7 +33,6 @@ const val DEFAULT_VARIANT_LABEL = "Teks bawaan naskah"
 fun buildSegmentDisplays(entry: Entry, markTashih: Boolean): List<SegmentDisplay> {
     val groupRepeats = entry.repeatGroups.associate { it.id to it.repeat }
     val markedGroups = mutableSetOf<String>()
-    val entrySourceIds = entry.sourceIds.toSet()
 
     return entry.segments.map { segment ->
         val groupId = segment.repeatGroup
@@ -50,7 +47,6 @@ fun buildSegmentDisplays(entry: Entry, markTashih: Boolean): List<SegmentDisplay
             repeatLabel = segment.repeat?.takeIf { it > 0 }?.let { "Dibaca $it kali" },
             groupRepeatLabel = groupLabel,
             variantOptions = buildVariantOptions(segment),
-            extraSourceIds = segment.sourceIds.filterNot { it in entrySourceIds },
             showTashih = markTashih && needsTashih(segment.status),
         )
     }

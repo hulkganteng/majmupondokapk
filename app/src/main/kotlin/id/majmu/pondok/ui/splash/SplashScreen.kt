@@ -57,7 +57,7 @@ fun SplashScreen(
                 animationSpec = tween(durationMillis = 550, easing = FastOutSlowInEasing),
             )
         }
-        delay(1500L)
+        delay(1100L)
         onFinished()
     }
 
@@ -91,26 +91,25 @@ fun SplashScreen(
             Text(
                 text = "Majmu Pondok",
                 style = MaterialTheme.typography.headlineMedium,
-                fontWeight = FontWeight.Bold,
                 color = MaterialTheme.colorScheme.primary,
                 textAlign = TextAlign.Center,
             )
 
-            Spacer(Modifier.height(8.dp))
+            Spacer(Modifier.height(10.dp))
 
             HorizontalDivider(
                 modifier = Modifier
-                    .width(64.dp)
-                    .clip(RoundedCornerShape(2.dp)),
-                thickness = 2.dp,
-                color = MaterialTheme.colorScheme.secondary,
+                    .width(40.dp)
+                    .clip(RoundedCornerShape(1.dp)),
+                thickness = 1.dp,
+                color = MaterialTheme.colorScheme.secondary.copy(alpha = 0.7f),
             )
 
             Spacer(Modifier.height(10.dp))
 
             Text(
-                text = "Pondok Pesantren Assyafiiyah\nBungah Gresik",
-                style = MaterialTheme.typography.titleSmall,
+                text = "Pondok Pesantren Assyafiiyah\nBungah, Gresik",
+                style = MaterialTheme.typography.bodyMedium,
                 color = MaterialTheme.colorScheme.onSurfaceVariant,
                 textAlign = TextAlign.Center,
             )

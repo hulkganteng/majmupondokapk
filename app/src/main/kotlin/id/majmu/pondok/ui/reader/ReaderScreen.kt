@@ -6,15 +6,19 @@ import androidx.compose.animation.fadeIn
 import androidx.compose.animation.fadeOut
 import androidx.compose.animation.scaleIn
 import androidx.compose.animation.scaleOut
+import androidx.compose.foundation.BorderStroke
+import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.ExperimentalLayoutApi
 import androidx.compose.foundation.layout.FlowRow
+import androidx.compose.foundation.layout.IntrinsicSize
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.fillMaxHeight
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
@@ -33,11 +37,8 @@ import androidx.compose.material.icons.automirrored.filled.List
 import androidx.compose.material.icons.filled.Check
 import androidx.compose.material.icons.filled.Favorite
 import androidx.compose.material.icons.filled.FavoriteBorder
-import androidx.compose.material.icons.filled.Info
 import androidx.compose.material.icons.filled.KeyboardArrowUp
 import androidx.compose.material.icons.filled.Refresh
-import androidx.compose.material3.CardDefaults
-import androidx.compose.material3.ElevatedCard
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.FilledTonalIconButton
 import androidx.compose.material3.FilterChip
@@ -68,14 +69,14 @@ import androidx.compose.runtime.setValue
 import androidx.compose.runtime.snapshotFlow
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
 import androidx.compose.ui.hapticfeedback.HapticFeedbackType
 import androidx.compose.ui.platform.LocalHapticFeedback
-import androidx.compose.ui.platform.LocalUriHandler
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.SpanStyle
 import androidx.compose.ui.text.buildAnnotatedString
-import androidx.compose.ui.text.font.FontFamily
+import androidx.compose.ui.text.font.FontStyle
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.style.TextDirection
@@ -86,7 +87,6 @@ import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.lifecycle.viewmodel.compose.viewModel
 import id.majmu.pondok.AppContainer
 import id.majmu.pondok.data.SegmentDisplay
-import id.majmu.pondok.data.Source
 import id.majmu.pondok.data.UserPreferences
 import id.majmu.pondok.data.arabicFor
 import id.majmu.pondok.ui.components.ErrorPanel
@@ -94,9 +94,6 @@ import id.majmu.pondok.ui.components.LoadingPanel
 import id.majmu.pondok.ui.theme.arabicTextStyle
 import kotlinx.coroutines.launch
 import kotlin.math.roundToInt
-
-private const val HEADER_KEY = "__header__"
-private const val SOURCES_KEY = "__sources__"
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
@@ -116,6 +113,7 @@ fun ReaderRoute(
     ReaderScreen(
         state = state,
         onBack = onBack,
+        onRetry = viewModel::retry,
         onToggleFavorite = viewModel::onToggleFavorite,
         onTextSizeChange = viewModel::onArabicTextSizeChange,
         onVariantSelected = viewModel::onVariantSelected,
@@ -128,25 +126,25 @@ fun ReaderRoute(
 fun ReaderScreen(
     state: ReaderUiState,
     onBack: () -> Unit,
+    onRetry: () -> Unit,
     onToggleFavorite: () -> Unit,
     onTextSizeChange: (Float) -> Unit,
     onVariantSelected: (String, String?) -> Unit,
     onSegmentVisible: (String) -> Unit,
 ) {
-    var showSources by remember { mutableStateOf(false) }
     var showToc by remember { mutableStateOf(false) }
-    val sheetState = rememberModalBottomSheetState(skipPartiallyExpanded = true)
+    var showTextSettings by remember { mutableStateOf(false) }
     val tocSheetState = rememberModalBottomSheetState(skipPartiallyExpanded = true)
+    val textSheetState = rememberModalBottomSheetState(skipPartiallyExpanded = true)
     val listState = rememberLazyListState()
     val coroutineScope = rememberCoroutineScope()
-    val uriHandler = LocalUriHandler.current
     val haptic = LocalHapticFeedback.current
 
     val entry = state.entry
     val tocItems = remember(state.segments) {
         state.segments.mapIndexedNotNull { index, display ->
             val label = display.segment.titleId ?: display.segment.nameAr
-            if (label != null) index + 1 to label else null
+            if (label != null) index to label else null
         }
     }
     val showScrollToTop by remember {
@@ -154,8 +152,8 @@ fun ReaderScreen(
     }
     val scrollProgress by remember(state.segments.size) {
         derivedStateOf {
-            if (state.segments.isEmpty()) 0f
-            else (listState.firstVisibleItemIndex.toFloat() / state.segments.size.toFloat()).coerceIn(0f, 1f)
+            if (state.segments.size <= 1) 0f
+            else (listState.firstVisibleItemIndex.toFloat() / (state.segments.size - 1).toFloat()).coerceIn(0f, 1f)
         }
     }
 
@@ -180,6 +178,18 @@ fun ReaderScreen(
                         }
                     },
                     actions = {
+                        if (entry != null && entry.id.isNotBlank()) {
+                            TextButton(
+                                onClick = { showTextSettings = true },
+                                modifier = Modifier.semantics { contentDescription = "Atur ukuran huruf Arab" },
+                            ) {
+                                Text(
+                                    text = "Aa",
+                                    style = MaterialTheme.typography.titleSmall,
+                                    color = MaterialTheme.colorScheme.onSurface,
+                                )
+                            }
+                        }
                         if (tocItems.isNotEmpty()) {
                             IconButton(
                                 onClick = { showToc = true },
@@ -213,12 +223,6 @@ fun ReaderScreen(
                                 )
                             }
                         }
-                        IconButton(
-                            onClick = { showSources = true },
-                            modifier = Modifier.semantics { contentDescription = "Info sumber dan catatan" },
-                        ) {
-                            Icon(Icons.Filled.Info, contentDescription = null)
-                        }
                     },
                     colors = TopAppBarDefaults.topAppBarColors(containerColor = MaterialTheme.colorScheme.surface),
                 )
@@ -228,7 +232,7 @@ fun ReaderScreen(
                         modifier = Modifier
                             .fillMaxWidth()
                             .height(2.dp),
-                        trackColor = MaterialTheme.colorScheme.surfaceVariant,
+                        trackColor = MaterialTheme.colorScheme.outlineVariant.copy(alpha = 0.4f),
                     )
                 }
             }
@@ -260,27 +264,55 @@ fun ReaderScreen(
             when {
                 state.isLoading -> LoadingPanel(Modifier.fillMaxSize())
 
-                state.entryNotFound -> ErrorPanel(
-                    message = "Bacaan ini tidak tersedia pada build aplikasi.",
-                    detail = "Entri tidak ada atau belum disetujui untuk rilis publik.",
-                )
+                state.entryNotFound -> Column(
+                    Modifier.fillMaxSize(),
+                    verticalArrangement = Arrangement.Center,
+                ) {
+                    ErrorPanel(
+                        message = "Bacaan ini belum tersedia.",
+                        detail = "Silakan pilih bacaan lain dari beranda.",
+                    )
+                }
 
-                state.errorMessage != null -> ErrorPanel(message = state.errorMessage)
+                state.errorMessage != null -> Column(
+                    Modifier.fillMaxSize(),
+                    verticalArrangement = Arrangement.Center,
+                ) {
+                    ErrorPanel(
+                        message = state.errorMessage,
+                        onRetry = onRetry,
+                    )
+                }
 
                 entry != null -> ReaderContent(
                     state = state,
                     listState = listState,
-                    onTextSizeChange = onTextSizeChange,
                     onVariantSelected = onVariantSelected,
                     onSegmentVisible = onSegmentVisible,
-                    onOpenSources = { showSources = true },
                 )
             }
         }
     }
 
+    if (showTextSettings) {
+        ModalBottomSheet(
+            onDismissRequest = { showTextSettings = false },
+            sheetState = textSheetState,
+            containerColor = MaterialTheme.colorScheme.surface,
+        ) {
+            ArabicTextSizeSheet(
+                currentSizeSp = state.arabicTextSizeSp,
+                onTextSizeChange = onTextSizeChange,
+            )
+        }
+    }
+
     if (showToc && entry != null) {
-        ModalBottomSheet(onDismissRequest = { showToc = false }, sheetState = tocSheetState) {
+        ModalBottomSheet(
+            onDismissRequest = { showToc = false },
+            sheetState = tocSheetState,
+            containerColor = MaterialTheme.colorScheme.surface,
+        ) {
             TableOfContentsSheet(
                 entryTitle = entry.titleId,
                 items = tocItems,
@@ -291,36 +323,17 @@ fun ReaderScreen(
             )
         }
     }
-
-    if (showSources && entry != null) {
-        ModalBottomSheet(onDismissRequest = { showSources = false }, sheetState = sheetState) {
-            SourcesSheet(
-                entryTitle = entry.titleId,
-                entrySources = state.entrySources,
-                editorialNotes = state.editorialNotes,
-                onOpenUrl = { uriHandler.openUri(it) },
-            )
-        }
-    }
 }
 
 @Composable
 private fun ReaderContent(
     state: ReaderUiState,
     listState: LazyListState,
-    onTextSizeChange: (Float) -> Unit,
     onVariantSelected: (String, String?) -> Unit,
     onSegmentVisible: (String) -> Unit,
-    onOpenSources: () -> Unit,
 ) {
     val segments = state.segments
-    val itemKeys = remember(segments) {
-        buildList {
-            add(HEADER_KEY)
-            segments.forEach { add(it.segment.id) }
-            add(SOURCES_KEY)
-        }
-    }
+    val itemKeys = remember(segments) { segments.map { it.segment.id } }
 
     LaunchedEffect(state.initialSegmentId, segments.size) {
         val target = state.initialSegmentId ?: return@LaunchedEffect
@@ -331,7 +344,7 @@ private fun ReaderContent(
     LaunchedEffect(listState, itemKeys) {
         snapshotFlow { listState.firstVisibleItemIndex }.collect { index ->
             val key = itemKeys.getOrNull(index)
-            if (key != null && key != HEADER_KEY && key != SOURCES_KEY) {
+            if (key != null) {
                 onSegmentVisible(key)
             }
         }
@@ -340,16 +353,8 @@ private fun ReaderContent(
     LazyColumn(
         state = listState,
         modifier = Modifier.fillMaxSize(),
-        contentPadding = PaddingValues(bottom = 80.dp),
+        contentPadding = PaddingValues(top = 8.dp, bottom = 84.dp),
     ) {
-        item(key = HEADER_KEY) {
-            ReaderHeader(
-                state = state,
-                onTextSizeChange = onTextSizeChange,
-                onOpenSources = onOpenSources,
-            )
-        }
-
         itemsIndexed(segments, key = { _, display -> display.segment.id }) { index, display ->
             SegmentBlock(
                 display = display,
@@ -359,125 +364,72 @@ private fun ReaderContent(
                 showDivider = index < segments.lastIndex,
             )
         }
-
-        item(key = SOURCES_KEY) {
-            SourcesFooter(state = state, onOpenSources = onOpenSources)
-        }
     }
 }
 
 @Composable
-private fun ReaderHeader(
-    state: ReaderUiState,
+private fun ArabicTextSizeSheet(
+    currentSizeSp: Float,
     onTextSizeChange: (Float) -> Unit,
-    onOpenSources: () -> Unit,
 ) {
-    val entry = state.entry ?: return
-    Column(Modifier.padding(horizontal = 16.dp, vertical = 12.dp)) {
-        Surface(
-            color = MaterialTheme.colorScheme.surfaceVariant.copy(alpha = 0.6f),
-            shape = RoundedCornerShape(14.dp),
+    Column(
+        modifier = Modifier
+            .fillMaxWidth()
+            .padding(start = 20.dp, end = 20.dp, bottom = 36.dp),
+        verticalArrangement = Arrangement.spacedBy(12.dp),
+    ) {
+        Text(
+            text = "Ukuran huruf Arab",
+            style = MaterialTheme.typography.titleMedium,
+        )
+        Row(
+            verticalAlignment = Alignment.CenterVertically,
+            horizontalArrangement = Arrangement.spacedBy(12.dp),
+            modifier = Modifier.fillMaxWidth(),
         ) {
-            Column(Modifier.padding(horizontal = 14.dp, vertical = 10.dp)) {
-                Row(
-                    verticalAlignment = Alignment.CenterVertically,
-                    horizontalArrangement = Arrangement.spacedBy(8.dp),
-                ) {
-                    Text(
-                        text = "Ukuran teks Arab",
-                        style = MaterialTheme.typography.labelLarge,
-                        modifier = Modifier.weight(1f),
-                    )
-                    FilledTonalIconButton(
-                        onClick = { onTextSizeChange(state.arabicTextSizeSp - SIZE_STEP) },
-                        enabled = state.arabicTextSizeSp > UserPreferences.MIN_ARABIC_TEXT_SIZE,
-                        modifier = Modifier
-                            .size(34.dp)
-                            .semantics { contentDescription = "Perkecil ukuran teks Arab" },
-                    ) {
-                        Text("A−", style = MaterialTheme.typography.labelMedium, fontWeight = FontWeight.Bold)
-                    }
-                    Text(
-                        text = "${state.arabicTextSizeSp.toInt()} pt",
-                        style = MaterialTheme.typography.labelMedium,
-                        fontWeight = FontWeight.SemiBold,
-                        modifier = Modifier.semantics {
-                            contentDescription = "Ukuran teks Arab ${state.arabicTextSizeSp.toInt()}"
-                        },
-                    )
-                    FilledTonalIconButton(
-                        onClick = { onTextSizeChange(state.arabicTextSizeSp + SIZE_STEP) },
-                        enabled = state.arabicTextSizeSp < UserPreferences.MAX_ARABIC_TEXT_SIZE,
-                        modifier = Modifier
-                            .size(34.dp)
-                            .semantics { contentDescription = "Perbesar ukuran teks Arab" },
-                    ) {
-                        Text("A+", style = MaterialTheme.typography.labelMedium, fontWeight = FontWeight.Bold)
-                    }
-                }
-                Slider(
-                    value = state.arabicTextSizeSp,
-                    onValueChange = { raw ->
-                        onTextSizeChange((raw / SIZE_STEP).roundToInt() * SIZE_STEP)
-                    },
-                    valueRange = UserPreferences.MIN_ARABIC_TEXT_SIZE..UserPreferences.MAX_ARABIC_TEXT_SIZE,
-                    modifier = Modifier
-                        .fillMaxWidth()
-                        .semantics { contentDescription = "Geser untuk mengatur ukuran teks Arab" },
-                )
-            }
-        }
-
-        if (state.editorialNotes.isNotEmpty()) {
-            Spacer(Modifier.height(12.dp))
-            Surface(
-                color = MaterialTheme.colorScheme.surfaceVariant,
-                shape = RoundedCornerShape(12.dp),
+            FilledTonalIconButton(
+                onClick = { onTextSizeChange(currentSizeSp - SIZE_STEP) },
+                enabled = currentSizeSp > UserPreferences.MIN_ARABIC_TEXT_SIZE,
+                modifier = Modifier
+                    .size(40.dp)
+                    .semantics { contentDescription = "Perkecil ukuran huruf Arab" },
             ) {
-                Column(Modifier.padding(12.dp)) {
-                    Row(
-                        verticalAlignment = Alignment.CenterVertically,
-                        horizontalArrangement = Arrangement.spacedBy(6.dp),
-                    ) {
-                        Icon(
-                            imageVector = Icons.Filled.Info,
-                            contentDescription = null,
-                            tint = MaterialTheme.colorScheme.primary,
-                            modifier = Modifier.size(16.dp),
-                        )
-                        Text(
-                            text = "Catatan penyunting",
-                            style = MaterialTheme.typography.labelMedium,
-                            fontWeight = FontWeight.SemiBold,
-                        )
-                    }
-                    state.editorialNotes.forEach { note ->
-                        Spacer(Modifier.height(4.dp))
-                        Text(
-                            text = note,
-                            style = MaterialTheme.typography.bodySmall.copy(textDirection = TextDirection.Ltr),
-                        )
-                    }
-                }
+                Text("A−", style = MaterialTheme.typography.labelLarge)
             }
-        }
-
-        if (entry.sourceIds.isNotEmpty()) {
-            Spacer(Modifier.height(6.dp))
-            TextButton(
-                onClick = onOpenSources,
-                modifier = Modifier.semantics {
-                    contentDescription = "Lihat sumber rujukan ${entry.titleId}"
+            Slider(
+                value = currentSizeSp,
+                onValueChange = { raw ->
+                    onTextSizeChange((raw / SIZE_STEP).roundToInt() * SIZE_STEP)
                 },
+                valueRange = UserPreferences.MIN_ARABIC_TEXT_SIZE..UserPreferences.MAX_ARABIC_TEXT_SIZE,
+                modifier = Modifier
+                    .weight(1f)
+                    .semantics { contentDescription = "Geser untuk mengatur ukuran huruf Arab" },
+            )
+            FilledTonalIconButton(
+                onClick = { onTextSizeChange(currentSizeSp + SIZE_STEP) },
+                enabled = currentSizeSp < UserPreferences.MAX_ARABIC_TEXT_SIZE,
+                modifier = Modifier
+                    .size(40.dp)
+                    .semantics { contentDescription = "Perbesar ukuran huruf Arab" },
             ) {
-                Icon(
-                    imageVector = Icons.Filled.Info,
-                    contentDescription = null,
-                    modifier = Modifier.size(16.dp),
-                )
-                Spacer(Modifier.width(6.dp))
-                Text("Sumber rujukan (${entry.sourceIds.size})")
+                Text("A+", style = MaterialTheme.typography.labelLarge)
             }
+        }
+        Surface(
+            color = MaterialTheme.colorScheme.surfaceContainerLow,
+            shape = RoundedCornerShape(12.dp),
+            border = BorderStroke(1.dp, MaterialTheme.colorScheme.outlineVariant.copy(alpha = 0.6f)),
+            modifier = Modifier.fillMaxWidth(),
+        ) {
+            Text(
+                text = "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ",
+                style = arabicTextStyle(currentSizeSp).copy(textDirection = TextDirection.Rtl),
+                textAlign = TextAlign.Center,
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .padding(horizontal = 16.dp, vertical = 14.dp),
+            )
         }
     }
 }
@@ -502,15 +454,15 @@ private fun SegmentBlock(
 
     Column(
         Modifier.padding(
-            horizontal = 16.dp,
-            vertical = if (isCompactAyah) 8.dp else 12.dp,
+            horizontal = 18.dp,
+            vertical = if (isCompactAyah) 8.dp else 14.dp,
         ),
     ) {
         if (display.groupRepeatLabel != null) {
             RepeatMarker(
                 label = display.groupRepeatLabel,
                 targetCount = null,
-                modifier = Modifier.padding(bottom = 6.dp),
+                modifier = Modifier.padding(bottom = 8.dp),
             )
         }
 
@@ -518,13 +470,12 @@ private fun SegmentBlock(
             Row(
                 verticalAlignment = Alignment.CenterVertically,
                 horizontalArrangement = Arrangement.spacedBy(8.dp),
-                modifier = Modifier.padding(bottom = 4.dp),
+                modifier = Modifier.padding(bottom = 6.dp),
             ) {
                 if (segment.titleId != null && !isBasmalah) {
                     Text(
                         text = segment.titleId,
-                        style = MaterialTheme.typography.labelLarge.copy(textDirection = TextDirection.Ltr),
-                        fontWeight = FontWeight.SemiBold,
+                        style = MaterialTheme.typography.titleSmall.copy(textDirection = TextDirection.Ltr),
                         color = MaterialTheme.colorScheme.primary,
                         modifier = Modifier.weight(1f, fill = false),
                     )
@@ -542,7 +493,7 @@ private fun SegmentBlock(
             Spacer(Modifier.height(4.dp))
             Text(
                 text = segment.nameAr,
-                style = arabicTextStyle(arabicSizeSp * 1.1f).copy(textDirection = TextDirection.Rtl),
+                style = arabicTextStyle(arabicSizeSp * 1.08f).copy(textDirection = TextDirection.Rtl),
                 textAlign = TextAlign.Right,
                 modifier = Modifier
                     .fillMaxWidth()
@@ -592,21 +543,22 @@ private fun SegmentBlock(
 
             if (isCenteredArabic) {
                 Surface(
-                    color = MaterialTheme.colorScheme.primaryContainer.copy(alpha = 0.45f),
+                    color = MaterialTheme.colorScheme.primaryContainer.copy(alpha = 0.3f),
                     shape = RoundedCornerShape(12.dp),
+                    border = BorderStroke(1.dp, MaterialTheme.colorScheme.primary.copy(alpha = 0.14f)),
                     modifier = Modifier
                         .fillMaxWidth()
                         .padding(vertical = 4.dp),
                 ) {
                     Text(
                         text = annotatedArabic,
-                        style = arabicTextStyle(arabicSizeSp * 1.05f)
+                        style = arabicTextStyle(arabicSizeSp * 1.04f)
                             .copy(textDirection = TextDirection.Rtl),
                         textAlign = TextAlign.Center,
-                        fontWeight = FontWeight.SemiBold,
+                        fontWeight = FontWeight.Medium,
                         modifier = Modifier
                             .fillMaxWidth()
-                            .padding(horizontal = 12.dp, vertical = 10.dp),
+                            .padding(horizontal = 14.dp, vertical = 12.dp),
                     )
                 }
             } else {
@@ -620,51 +572,47 @@ private fun SegmentBlock(
         }
 
         if (indonesian != null) {
-            Spacer(Modifier.height(if (!arabic.isNullOrEmpty()) 8.dp else 4.dp))
+            Spacer(Modifier.height(if (!arabic.isNullOrEmpty()) 10.dp else 4.dp))
             if (isInstruction) {
-                Surface(
-                    color = MaterialTheme.colorScheme.surfaceVariant.copy(alpha = 0.55f),
-                    shape = RoundedCornerShape(10.dp),
-                    modifier = Modifier.fillMaxWidth(),
+                Row(
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .height(IntrinsicSize.Min)
+                        .clip(RoundedCornerShape(8.dp))
+                        .background(MaterialTheme.colorScheme.surfaceContainerLow),
                 ) {
-                    Row(
-                        modifier = Modifier.padding(horizontal = 12.dp, vertical = 8.dp),
-                        horizontalArrangement = Arrangement.spacedBy(8.dp),
-                        verticalAlignment = Alignment.Top,
-                    ) {
-                        Icon(
-                            imageVector = Icons.Filled.Info,
-                            contentDescription = null,
-                            tint = MaterialTheme.colorScheme.primary,
-                            modifier = Modifier
-                                .padding(top = 2.dp)
-                                .size(15.dp),
-                        )
-                        Text(
-                            text = indonesian,
-                            style = MaterialTheme.typography.bodyMedium.copy(
-                                textDirection = TextDirection.Ltr,
-                                fontStyle = androidx.compose.ui.text.font.FontStyle.Italic,
-                            ),
-                            textAlign = TextAlign.Start,
-                            color = MaterialTheme.colorScheme.onSurfaceVariant,
-                            modifier = Modifier.fillMaxWidth(),
-                        )
-                    }
+                    Box(
+                        modifier = Modifier
+                            .width(3.dp)
+                            .fillMaxHeight()
+                            .background(MaterialTheme.colorScheme.secondary.copy(alpha = 0.7f)),
+                    )
+                    Text(
+                        text = indonesian,
+                        style = MaterialTheme.typography.bodyMedium.copy(
+                            textDirection = TextDirection.Ltr,
+                            fontStyle = FontStyle.Italic,
+                        ),
+                        textAlign = TextAlign.Start,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant,
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .padding(horizontal = 12.dp, vertical = 9.dp),
+                    )
                 }
             } else {
                 Text(
                     text = indonesian,
                     style = MaterialTheme.typography.bodyMedium.copy(textDirection = TextDirection.Ltr),
                     textAlign = TextAlign.Start,
-                    color = MaterialTheme.colorScheme.onSurface.copy(alpha = 0.85f),
+                    color = MaterialTheme.colorScheme.onSurface.copy(alpha = 0.86f),
                     modifier = Modifier.fillMaxWidth(),
                 )
             }
         }
 
         if (display.variantOptions.isNotEmpty()) {
-            Spacer(Modifier.height(10.dp))
+            Spacer(Modifier.height(12.dp))
             VariantPicker(
                 options = display.variantOptions,
                 selectedVariantId = selectedVariantId,
@@ -672,20 +620,11 @@ private fun SegmentBlock(
             )
         }
 
-        if (display.extraSourceIds.isNotEmpty()) {
-            Spacer(Modifier.height(6.dp))
-            Text(
-                text = "Rujukan: ${display.extraSourceIds.joinToString(", ")}",
-                style = MaterialTheme.typography.labelSmall,
-                color = MaterialTheme.colorScheme.onSurfaceVariant,
-            )
-        }
-
         if (showDivider) {
-            Spacer(Modifier.height(if (isCompactAyah) 8.dp else 12.dp))
+            Spacer(Modifier.height(if (isCompactAyah) 10.dp else 14.dp))
             HorizontalDivider(
                 thickness = 0.5.dp,
-                color = MaterialTheme.colorScheme.surfaceVariant,
+                color = MaterialTheme.colorScheme.outlineVariant.copy(alpha = 0.55f),
             )
         }
     }
@@ -758,7 +697,7 @@ private fun RepeatMarker(
         targetValue = if (isDone) {
             MaterialTheme.colorScheme.primaryContainer
         } else {
-            MaterialTheme.colorScheme.secondaryContainer
+            MaterialTheme.colorScheme.secondaryContainer.copy(alpha = 0.75f)
         },
         label = "repeatContainer",
     )
@@ -773,6 +712,7 @@ private fun RepeatMarker(
 
     Surface(
         modifier = modifier
+            .clip(RoundedCornerShape(8.dp))
             .then(
                 if (isInteractive) {
                     Modifier
@@ -781,25 +721,33 @@ private fun RepeatMarker(
                             count = if (count >= targetCount!!) 0 else count + 1
                         }
                         .semantics {
-                            contentDescription = "$label. Hitungan saat ini $count dari $targetCount. Ketuk untuk menghitung."
+                            contentDescription = "$label. Hitungan $count dari $targetCount. Ketuk untuk menghitung."
                         }
                 } else {
                     Modifier
                 },
             ),
         color = containerColor,
-        shape = RoundedCornerShape(10.dp),
+        shape = RoundedCornerShape(8.dp),
+        border = BorderStroke(
+            width = 1.dp,
+            color = if (isDone) {
+                MaterialTheme.colorScheme.primary.copy(alpha = 0.25f)
+            } else {
+                MaterialTheme.colorScheme.secondary.copy(alpha = 0.22f)
+            },
+        ),
     ) {
         Row(
-            modifier = Modifier.padding(horizontal = 10.dp, vertical = 4.dp),
+            modifier = Modifier.padding(horizontal = 10.dp, vertical = 5.dp),
             verticalAlignment = Alignment.CenterVertically,
-            horizontalArrangement = Arrangement.spacedBy(6.dp),
+            horizontalArrangement = Arrangement.spacedBy(5.dp),
         ) {
             Icon(
                 imageVector = if (isDone) Icons.Filled.Check else Icons.Filled.Refresh,
                 contentDescription = null,
                 tint = contentColor,
-                modifier = Modifier.size(14.dp),
+                modifier = Modifier.size(13.dp),
             )
             Text(
                 text = if (isInteractive && count > 0) {
@@ -808,7 +756,6 @@ private fun RepeatMarker(
                     label
                 },
                 style = MaterialTheme.typography.labelSmall,
-                fontWeight = FontWeight.Medium,
                 color = contentColor,
             )
         }
@@ -825,34 +772,28 @@ private fun TableOfContentsSheet(
         contentPadding = PaddingValues(start = 20.dp, end = 20.dp, bottom = 36.dp),
     ) {
         item {
-            Row(
-                verticalAlignment = Alignment.CenterVertically,
-                horizontalArrangement = Arrangement.spacedBy(10.dp),
-            ) {
-                Icon(
-                    imageVector = Icons.AutoMirrored.Filled.List,
-                    contentDescription = null,
-                    tint = MaterialTheme.colorScheme.primary,
+            Column {
+                Text("Daftar bagian", style = MaterialTheme.typography.titleLarge)
+                Spacer(Modifier.height(2.dp))
+                Text(
+                    text = entryTitle,
+                    style = MaterialTheme.typography.bodySmall.copy(textDirection = TextDirection.Ltr),
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
                 )
-                Column {
-                    Text("Daftar bagian", style = MaterialTheme.typography.titleLarge)
-                    Text(
-                        text = entryTitle,
-                        style = MaterialTheme.typography.bodySmall.copy(textDirection = TextDirection.Ltr),
-                        color = MaterialTheme.colorScheme.onSurfaceVariant,
-                    )
-                }
             }
             Spacer(Modifier.height(14.dp))
-            HorizontalDivider(color = MaterialTheme.colorScheme.surfaceVariant)
+            HorizontalDivider(
+                thickness = 0.5.dp,
+                color = MaterialTheme.colorScheme.outlineVariant.copy(alpha = 0.7f),
+            )
         }
 
-        itemsIndexed(items, key = { idx, pair -> "toc-$idx-${pair.first}" }) { _, (listIndex, label) ->
+        itemsIndexed(items, key = { idx, pair -> "toc-$idx-${pair.first}" }) { idx, (listIndex, label) ->
             Row(
                 modifier = Modifier
                     .fillMaxWidth()
                     .clickable { onSelectItem(listIndex) }
-                    .padding(vertical = 12.dp),
+                    .padding(vertical = 13.dp),
                 verticalAlignment = Alignment.CenterVertically,
                 horizontalArrangement = Arrangement.spacedBy(12.dp),
             ) {
@@ -866,170 +807,15 @@ private fun TableOfContentsSheet(
                 Icon(
                     imageVector = Icons.AutoMirrored.Filled.KeyboardArrowRight,
                     contentDescription = null,
-                    tint = MaterialTheme.colorScheme.onSurfaceVariant,
+                    tint = MaterialTheme.colorScheme.onSurfaceVariant.copy(alpha = 0.7f),
                     modifier = Modifier.size(18.dp),
                 )
             }
-            HorizontalDivider(color = MaterialTheme.colorScheme.surfaceVariant.copy(alpha = 0.6f))
-        }
-    }
-}
-
-@Composable
-private fun SourcesFooter(state: ReaderUiState, onOpenSources: () -> Unit) {
-    ElevatedCard(
-        modifier = Modifier
-            .fillMaxWidth()
-            .padding(16.dp)
-            .clickable(onClick = onOpenSources),
-        colors = CardDefaults.elevatedCardColors(containerColor = MaterialTheme.colorScheme.surfaceVariant),
-        shape = RoundedCornerShape(14.dp),
-    ) {
-        Row(
-            modifier = Modifier.padding(16.dp),
-            verticalAlignment = Alignment.CenterVertically,
-            horizontalArrangement = Arrangement.spacedBy(12.dp),
-        ) {
-            Icon(
-                imageVector = Icons.Filled.Info,
-                contentDescription = null,
-                tint = MaterialTheme.colorScheme.primary,
-            )
-            Column(Modifier.weight(1f)) {
-                Text("Sumber dan atribusi", style = MaterialTheme.typography.titleSmall)
-                Spacer(Modifier.height(2.dp))
-                Text(
-                    text = state.entrySources.joinToString(", ") { it.publisher }.ifBlank {
-                        "Belum ada sumber tercatat untuk bacaan ini."
-                    },
-                    style = MaterialTheme.typography.bodySmall,
-                    color = MaterialTheme.colorScheme.onSurfaceVariant,
-                )
-            }
-            Icon(
-                imageVector = Icons.AutoMirrored.Filled.KeyboardArrowRight,
-                contentDescription = null,
-                tint = MaterialTheme.colorScheme.onSurfaceVariant,
-            )
-        }
-    }
-}
-
-@Composable
-private fun SourcesSheet(
-    entryTitle: String,
-    entrySources: List<Source>,
-    editorialNotes: List<String>,
-    onOpenUrl: (String) -> Unit,
-) {
-    LazyColumn(
-        contentPadding = PaddingValues(start = 20.dp, end = 20.dp, bottom = 40.dp),
-    ) {
-        item {
-            Row(
-                verticalAlignment = Alignment.CenterVertically,
-                horizontalArrangement = Arrangement.spacedBy(10.dp),
-            ) {
-                Icon(
-                    imageVector = Icons.Filled.Info,
-                    contentDescription = null,
-                    tint = MaterialTheme.colorScheme.primary,
-                )
-                Column {
-                    Text("Sumber bacaan", style = MaterialTheme.typography.titleLarge)
-                    Text(
-                        text = entryTitle,
-                        style = MaterialTheme.typography.bodyMedium.copy(textDirection = TextDirection.Ltr),
-                        color = MaterialTheme.colorScheme.onSurfaceVariant,
-                    )
-                }
-            }
-            Spacer(Modifier.height(16.dp))
-        }
-
-        items(entrySources.size, key = { entrySources[it].id }) { index ->
-            val source = entrySources[index]
-            Column(Modifier.padding(vertical = 8.dp)) {
-                Text(
-                    text = source.title,
-                    style = MaterialTheme.typography.titleSmall.copy(textDirection = TextDirection.Ltr),
-                )
-                Text(
-                    text = source.publisher,
-                    style = MaterialTheme.typography.bodySmall,
-                    color = MaterialTheme.colorScheme.onSurfaceVariant,
-                )
-                Spacer(Modifier.height(4.dp))
-                Row(
-                    modifier = Modifier
-                        .clickable { onOpenUrl(source.url) }
-                        .padding(vertical = 2.dp)
-                        .semantics { contentDescription = "Buka tautan ${source.title} di peramban" },
-                    verticalAlignment = Alignment.CenterVertically,
-                    horizontalArrangement = Arrangement.spacedBy(4.dp),
-                ) {
-                    Text(
-                        text = source.url,
-                        style = MaterialTheme.typography.bodySmall.copy(textDirection = TextDirection.Ltr),
-                        color = MaterialTheme.colorScheme.primary,
-                        modifier = Modifier.weight(1f, fill = false),
-                    )
-                    Icon(
-                        imageVector = Icons.AutoMirrored.Filled.KeyboardArrowRight,
-                        contentDescription = null,
-                        tint = MaterialTheme.colorScheme.primary,
-                        modifier = Modifier.size(16.dp),
-                    )
-                }
-                source.licenseUrl?.let { license ->
-                    Spacer(Modifier.height(2.dp))
-                    Text(
-                        text = "Lisensi: $license",
-                        style = MaterialTheme.typography.bodySmall.copy(textDirection = TextDirection.Ltr),
-                        color = MaterialTheme.colorScheme.primary,
-                        modifier = Modifier
-                            .clickable { onOpenUrl(license) }
-                            .semantics { contentDescription = "Buka lisensi ${source.title}" },
-                    )
-                }
-                source.usageId?.let {
-                    Spacer(Modifier.height(4.dp))
-                    Text(text = it, style = MaterialTheme.typography.bodySmall)
-                }
-                source.copyrightNotice?.let { notice ->
-                    Spacer(Modifier.height(8.dp))
-                    Surface(
-                        color = MaterialTheme.colorScheme.surfaceVariant,
-                        shape = MaterialTheme.shapes.small,
-                    ) {
-                        Text(
-                            text = notice,
-                            style = MaterialTheme.typography.bodySmall.copy(
-                                fontFamily = FontFamily.Monospace,
-                                textDirection = TextDirection.Ltr,
-                            ),
-                            modifier = Modifier.padding(12.dp),
-                        )
-                    }
-                }
-                Spacer(Modifier.height(8.dp))
+            if (idx < items.lastIndex) {
                 HorizontalDivider(
-                    color = MaterialTheme.colorScheme.surfaceVariant,
+                    thickness = 0.5.dp,
+                    color = MaterialTheme.colorScheme.outlineVariant.copy(alpha = 0.5f),
                 )
-            }
-        }
-
-        if (editorialNotes.isNotEmpty()) {
-            item {
-                Spacer(Modifier.height(8.dp))
-                Text("Catatan penyunting", style = MaterialTheme.typography.titleSmall)
-                editorialNotes.forEach { note ->
-                    Spacer(Modifier.height(6.dp))
-                    Text(
-                        text = note,
-                        style = MaterialTheme.typography.bodySmall.copy(textDirection = TextDirection.Ltr),
-                    )
-                }
             }
         }
     }

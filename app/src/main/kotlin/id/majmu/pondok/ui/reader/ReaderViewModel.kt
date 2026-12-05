@@ -11,7 +11,6 @@ import id.majmu.pondok.data.Entry
 import id.majmu.pondok.data.MajmuRepository
 import id.majmu.pondok.data.PreferencesStore
 import id.majmu.pondok.data.SegmentDisplay
-import id.majmu.pondok.data.Source
 import id.majmu.pondok.data.UserPreferences
 import id.majmu.pondok.data.buildSegmentDisplays
 import kotlinx.coroutines.flow.MutableStateFlow
@@ -29,8 +28,6 @@ data class ReaderUiState(
     val entry: Entry? = null,
     val entryNotFound: Boolean = false,
     val segments: List<SegmentDisplay> = emptyList(),
-    val entrySources: List<Source> = emptyList(),
-    val editorialNotes: List<String> = emptyList(),
     val isFavorite: Boolean = false,
     val arabicTextSizeSp: Float = UserPreferences.DEFAULT_ARABIC_TEXT_SIZE,
     /** Pilihan varian per segmentId. */
@@ -69,8 +66,6 @@ class ReaderViewModel(
             entry = base.entry,
             entryNotFound = base.entryNotFound,
             segments = base.segments,
-            entrySources = base.entrySources,
-            editorialNotes = base.entry.editorialNotes,
             isFavorite = base.entry.id in prefs.favoriteEntryIds,
             arabicTextSizeSp = prefs.arabicTextSizeSp,
             variantSelection = variants,
@@ -86,12 +81,17 @@ class ReaderViewModel(
         load()
     }
 
+    fun retry() {
+        loadError.value = null
+        load()
+    }
+
     private fun load() {
         viewModelScope.launch {
             val result = repository.catalog()
             val catalog = result.getOrNull()
             if (catalog == null) {
-                loadError.value = "Data bacaan tidak dapat dibaca dari aset aplikasi."
+                loadError.value = "Bacaan gagal dimuat. Coba lagi atau kembali ke beranda."
                 return@launch
             }
             val entry = catalog.entry(entryId)
@@ -100,7 +100,6 @@ class ReaderViewModel(
                 loaded.value = Loaded(
                     entry = EMPTY_ENTRY,
                     segments = emptyList(),
-                    entrySources = emptyList(),
                     entryNotFound = true,
                     initialSegmentId = null,
                 )
@@ -109,7 +108,6 @@ class ReaderViewModel(
             loaded.value = Loaded(
                 entry = entry,
                 segments = buildSegmentDisplays(entry, markTashih),
-                entrySources = catalog.sourcesOf(entry),
                 entryNotFound = false,
                 initialSegmentId = resolveStartSegment(catalog, entry),
             )
@@ -148,7 +146,6 @@ class ReaderViewModel(
     private data class Loaded(
         val entry: Entry,
         val segments: List<SegmentDisplay>,
-        val entrySources: List<Source>,
         val entryNotFound: Boolean,
         val initialSegmentId: String?,
     )

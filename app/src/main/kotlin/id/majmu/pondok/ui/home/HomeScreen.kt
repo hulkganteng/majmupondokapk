@@ -6,6 +6,7 @@ import androidx.compose.animation.fadeIn
 import androidx.compose.animation.fadeOut
 import androidx.compose.animation.scaleIn
 import androidx.compose.animation.scaleOut
+import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
@@ -17,28 +18,22 @@ import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
-import androidx.compose.foundation.layout.offset
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
+import androidx.compose.foundation.lazy.itemsIndexed
 import androidx.compose.foundation.lazy.rememberLazyListState
-import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.KeyboardArrowRight
-import androidx.compose.material.icons.automirrored.filled.List
-import androidx.compose.material.icons.filled.Check
 import androidx.compose.material.icons.filled.Close
 import androidx.compose.material.icons.filled.Favorite
 import androidx.compose.material.icons.filled.FavoriteBorder
 import androidx.compose.material.icons.filled.KeyboardArrowUp
 import androidx.compose.material.icons.filled.PlayArrow
-import androidx.compose.material.icons.filled.Refresh
 import androidx.compose.material.icons.filled.Search
-import androidx.compose.material3.CardDefaults
-import androidx.compose.material3.ElevatedCard
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.FilterChip
 import androidx.compose.material3.HorizontalDivider
@@ -48,6 +43,7 @@ import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.ModalBottomSheet
 import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.OutlinedTextField
+import androidx.compose.material3.OutlinedTextFieldDefaults
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.SmallFloatingActionButton
 import androidx.compose.material3.Surface
@@ -82,13 +78,12 @@ import id.majmu.pondok.R
 import id.majmu.pondok.data.CatalogLabels
 import id.majmu.pondok.data.CatalogState
 import id.majmu.pondok.data.Entry
-import id.majmu.pondok.ui.components.CategoryVisual
 import id.majmu.pondok.ui.components.ErrorPanel
 import id.majmu.pondok.ui.components.LoadingPanel
 import id.majmu.pondok.ui.components.categoryVisualFor
 import kotlinx.coroutines.launch
 
-private const val GRID_COLUMNS = 3
+private const val GROUP_COLUMNS = 2
 
 private data class HomeGroupSpec(
     val id: String,
@@ -106,7 +101,7 @@ private val HOME_GROUP_SPECS = listOf(
     ),
     HomeGroupSpec(
         id = "doa",
-        label = "Doa-Doa",
+        label = "Doa-doa",
         iconCategoryKey = "doa-salat",
         categoryKeys = listOf("doa-salat", "doa-waktu", "doa"),
     ),
@@ -167,7 +162,7 @@ fun HomeScreen(
     val listState = rememberLazyListState()
     val coroutineScope = rememberCoroutineScope()
     val showScrollToTop by remember {
-        derivedStateOf { listState.firstVisibleItemIndex > 1 }
+        derivedStateOf { listState.firstVisibleItemIndex > 2 }
     }
 
     Scaffold(
@@ -181,38 +176,21 @@ fun HomeScreen(
                         Image(
                             painter = painterResource(id = R.drawable.logo_pondok),
                             contentDescription = "Logo Pondok Pesantren Assyafiiyah",
-                            modifier = Modifier.size(40.dp),
+                            modifier = Modifier.size(36.dp),
                         )
                         Column {
-                            Text("Majmu Pondok", fontWeight = FontWeight.SemiBold)
+                            Text(
+                                text = "Majmu Pondok",
+                                style = MaterialTheme.typography.titleMedium,
+                            )
                             Text(
                                 text = editionLabel,
                                 style = MaterialTheme.typography.labelSmall,
                                 color = MaterialTheme.colorScheme.onSurfaceVariant,
+                                maxLines = 1,
+                                overflow = TextOverflow.Ellipsis,
                             )
                         }
-                    }
-                },
-                actions = {
-                    IconButton(
-                        onClick = { favoritesOnly = !favoritesOnly },
-                        modifier = Modifier.semantics {
-                            contentDescription = if (favoritesOnly) {
-                                "Tampilkan semua bacaan"
-                            } else {
-                                "Tampilkan bacaan favorit"
-                            }
-                        },
-                    ) {
-                        Icon(
-                            imageVector = if (favoritesOnly) Icons.Filled.Favorite else Icons.Filled.FavoriteBorder,
-                            contentDescription = null,
-                            tint = if (favoritesOnly) {
-                                MaterialTheme.colorScheme.secondary
-                            } else {
-                                MaterialTheme.colorScheme.onSurfaceVariant
-                            },
-                        )
                     }
                 },
                 colors = TopAppBarDefaults.topAppBarColors(
@@ -327,7 +305,7 @@ fun HomeScreen(
                     modifier = Modifier
                         .padding(innerPadding)
                         .fillMaxSize(),
-                    contentPadding = PaddingValues(bottom = 32.dp),
+                    contentPadding = PaddingValues(bottom = 36.dp),
                     verticalArrangement = Arrangement.spacedBy(12.dp),
                 ) {
                     item(key = "search") {
@@ -336,7 +314,7 @@ fun HomeScreen(
                             onValueChange = viewModel::onQueryChange,
                             modifier = Modifier
                                 .fillMaxWidth()
-                                .padding(start = 16.dp, end = 16.dp, top = 8.dp)
+                                .padding(start = 16.dp, end = 16.dp, top = 4.dp)
                                 .semantics { contentDescription = "Cari judul bacaan" },
                             singleLine = true,
                             leadingIcon = {
@@ -344,6 +322,7 @@ fun HomeScreen(
                                     imageVector = Icons.Filled.Search,
                                     contentDescription = null,
                                     tint = MaterialTheme.colorScheme.onSurfaceVariant,
+                                    modifier = Modifier.size(20.dp),
                                 )
                             },
                             trailingIcon = {
@@ -351,15 +330,29 @@ fun HomeScreen(
                                     IconButton(
                                         onClick = { viewModel.onQueryChange("") },
                                         modifier = Modifier.semantics {
-                                            contentDescription = "Hapus teks pencarian"
+                                            contentDescription = "Hapus pencarian"
                                         },
                                     ) {
-                                        Icon(Icons.Filled.Close, contentDescription = null)
+                                        Icon(
+                                            imageVector = Icons.Filled.Close,
+                                            contentDescription = null,
+                                            modifier = Modifier.size(18.dp),
+                                        )
                                     }
                                 }
                             },
-                            placeholder = { Text("Cari judul, mis. Duha, Yasin, Simthud Duror") },
-                            shape = RoundedCornerShape(14.dp),
+                            placeholder = {
+                                Text(
+                                    text = "Cari bacaan, mis. Yasin, Duha, Ratib",
+                                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                                )
+                            },
+                            shape = RoundedCornerShape(12.dp),
+                            colors = OutlinedTextFieldDefaults.colors(
+                                unfocusedBorderColor = MaterialTheme.colorScheme.outlineVariant,
+                                unfocusedContainerColor = MaterialTheme.colorScheme.surfaceContainerLowest,
+                                focusedContainerColor = MaterialTheme.colorScheme.surfaceContainerLowest,
+                            ),
                         )
                     }
 
@@ -371,37 +364,18 @@ fun HomeScreen(
                             FilterChip(
                                 selected = !favoritesOnly,
                                 onClick = { favoritesOnly = false },
-                                leadingIcon = {
-                                    Icon(
-                                        imageVector = if (!favoritesOnly) {
-                                            Icons.Filled.Check
-                                        } else {
-                                            Icons.AutoMirrored.Filled.List
-                                        },
-                                        contentDescription = null,
-                                        modifier = Modifier.size(18.dp),
-                                    )
-                                },
-                                label = { Text("Kelompok Majmu") },
+                                label = { Text("Semua") },
                                 modifier = Modifier.semantics {
-                                    contentDescription = "Tampilkan kelompok bacaan"
+                                    contentDescription = "Tampilkan semua kelompok bacaan"
                                 },
                             )
                             FilterChip(
                                 selected = favoritesOnly,
                                 onClick = { favoritesOnly = true },
-                                leadingIcon = {
-                                    Icon(
-                                        imageVector = if (favoritesOnly) {
-                                            Icons.Filled.Favorite
-                                        } else {
-                                            Icons.Filled.FavoriteBorder
-                                        },
-                                        contentDescription = null,
-                                        modifier = Modifier.size(18.dp),
-                                    )
+                                label = {
+                                    val count = state.favorites.size
+                                    Text(if (count > 0) "Favorit ($count)" else "Favorit")
                                 },
-                                label = { Text("Favorit (${state.favorites.size})") },
                                 modifier = Modifier.semantics {
                                     contentDescription = "Tampilkan bacaan favorit"
                                 },
@@ -412,7 +386,7 @@ fun HomeScreen(
                     val continueReading = state.continueReading
                     if (continueReading != null && !isDirectEntryMode) {
                         item(key = "continue") {
-                            ContinueReadingCard(
+                            ContinueReadingStrip(
                                 continueReading = continueReading,
                                 onClick = {
                                     onOpenEntry(continueReading.entryId, continueReading.segmentId)
@@ -433,8 +407,8 @@ fun HomeScreen(
                                 )
                             }
                         } else {
-                            item(key = "compact-groups-grid") {
-                                CompactGroupsGridCard(
+                            item(key = "groups-section") {
+                                CategoryGroupsGrid(
                                     groups = homeGroups,
                                     onOpenQuran = onOpenQuran,
                                     onGroupClick = { group ->
@@ -462,7 +436,7 @@ fun HomeScreen(
                             }
                         } else {
                             items(directSections, key = { "group-${it.categoryKey}" }) { section ->
-                                GroupGridCard(
+                                DirectEntrySection(
                                     section = section,
                                     favoriteIds = favoriteIds,
                                     onToggleFavorite = viewModel::onToggleFavorite,
@@ -481,6 +455,7 @@ fun HomeScreen(
                     ModalBottomSheet(
                         onDismissRequest = { activeGroupId = null },
                         sheetState = sheetState,
+                        containerColor = MaterialTheme.colorScheme.surface,
                     ) {
                         GroupEntriesSheet(
                             group = selectedGroup,
@@ -499,7 +474,7 @@ fun HomeScreen(
 }
 
 @Composable
-private fun CompactGroupsGridCard(
+private fun CategoryGroupsGrid(
     groups: List<HomeGroup>,
     onOpenQuran: () -> Unit,
     onGroupClick: (HomeGroup) -> Unit,
@@ -511,53 +486,44 @@ private fun CompactGroupsGridCard(
         sections = emptyList(),
     )
     val allTiles = remember(groups) { listOf(quranTile) + groups }
-    val rows = remember(allTiles) { allTiles.chunked(GRID_COLUMNS) }
+    val rows = remember(allTiles) { allTiles.chunked(GROUP_COLUMNS) }
 
-    ElevatedCard(
+    Column(
         modifier = Modifier
             .fillMaxWidth()
             .padding(horizontal = 16.dp),
-        colors = CardDefaults.elevatedCardColors(
-            containerColor = MaterialTheme.colorScheme.surface,
-        ),
-        elevation = CardDefaults.elevatedCardElevation(defaultElevation = 1.dp),
-        shape = RoundedCornerShape(18.dp),
+        verticalArrangement = Arrangement.spacedBy(10.dp),
     ) {
-        Column(Modifier.padding(16.dp)) {
-            Text(
-                text = "Pilih Kelompok Bacaan",
-                style = MaterialTheme.typography.titleSmall,
-                fontWeight = FontWeight.Bold,
-                color = MaterialTheme.colorScheme.onSurface,
-            )
-            Spacer(Modifier.height(14.dp))
-            Column(verticalArrangement = Arrangement.spacedBy(14.dp)) {
-                rows.forEach { rowGroups ->
-                    Row(
-                        modifier = Modifier.fillMaxWidth(),
-                        horizontalArrangement = Arrangement.spacedBy(8.dp),
-                    ) {
-                        rowGroups.forEach { group ->
-                            if (group.id == "__quran_30_juz__") {
-                                GroupFolderTile(
-                                    group = group,
-                                    badgeText = "114",
-                                    onClick = onOpenQuran,
-                                    modifier = Modifier.weight(1f),
-                                )
-                            } else {
-                                GroupFolderTile(
-                                    group = group,
-                                    badgeText = "${group.totalEntries}",
-                                    onClick = { onGroupClick(group) },
-                                    modifier = Modifier.weight(1f),
-                                )
-                            }
-                        }
-                        repeat(GRID_COLUMNS - rowGroups.size) {
-                            Spacer(Modifier.weight(1f))
-                        }
+        Text(
+            text = "Daftar bacaan",
+            style = MaterialTheme.typography.titleSmall,
+            color = MaterialTheme.colorScheme.onSurfaceVariant,
+            modifier = Modifier.padding(top = 4.dp, bottom = 2.dp),
+        )
+        rows.forEach { rowGroups ->
+            Row(
+                modifier = Modifier.fillMaxWidth(),
+                horizontalArrangement = Arrangement.spacedBy(10.dp),
+            ) {
+                rowGroups.forEach { group ->
+                    if (group.id == "__quran_30_juz__") {
+                        CategoryTile(
+                            group = group,
+                            subtitle = "114 surat",
+                            onClick = onOpenQuran,
+                            modifier = Modifier.weight(1f),
+                        )
+                    } else {
+                        CategoryTile(
+                            group = group,
+                            subtitle = "${group.totalEntries} bacaan",
+                            onClick = { onGroupClick(group) },
+                            modifier = Modifier.weight(1f),
+                        )
                     }
+                }
+                repeat(GROUP_COLUMNS - rowGroups.size) {
+                    Spacer(Modifier.weight(1f))
                 }
             }
         }
@@ -565,71 +531,60 @@ private fun CompactGroupsGridCard(
 }
 
 @Composable
-private fun GroupFolderTile(
+private fun CategoryTile(
     group: HomeGroup,
-    badgeText: String,
+    subtitle: String,
     onClick: () -> Unit,
     modifier: Modifier = Modifier,
 ) {
     val visual = categoryVisualFor(group.iconCategoryKey)
 
-    Column(
+    Surface(
         modifier = modifier
             .clip(RoundedCornerShape(14.dp))
             .clickable(onClick = onClick)
-            .padding(horizontal = 4.dp, vertical = 6.dp)
             .semantics {
-                contentDescription = "Buka ${group.label}"
+                contentDescription = "Buka ${group.label}, $subtitle"
             },
-        horizontalAlignment = Alignment.CenterHorizontally,
+        color = MaterialTheme.colorScheme.surfaceContainerLowest,
+        shape = RoundedCornerShape(14.dp),
+        border = BorderStroke(1.dp, MaterialTheme.colorScheme.outlineVariant.copy(alpha = 0.75f)),
     ) {
-        Box(
-            modifier = Modifier.size(66.dp),
-            contentAlignment = Alignment.Center,
+        Column(
+            modifier = Modifier.padding(14.dp),
+            verticalArrangement = Arrangement.spacedBy(10.dp),
         ) {
             Surface(
-                shape = RoundedCornerShape(18.dp),
+                shape = RoundedCornerShape(10.dp),
                 color = visual.containerColor,
-                modifier = Modifier.size(58.dp),
+                modifier = Modifier.size(38.dp),
             ) {
                 Box(contentAlignment = Alignment.Center) {
                     Icon(
                         imageVector = visual.icon,
                         contentDescription = null,
                         tint = visual.iconTint,
-                        modifier = Modifier.size(30.dp),
+                        modifier = Modifier.size(20.dp),
                     )
                 }
             }
-            Surface(
-                shape = CircleShape,
-                color = MaterialTheme.colorScheme.primary,
-                shadowElevation = 2.dp,
-                modifier = Modifier
-                    .align(Alignment.TopEnd)
-                    .offset(x = 2.dp, y = (-2).dp),
-            ) {
+
+            Column(verticalArrangement = Arrangement.spacedBy(2.dp)) {
                 Text(
-                    text = badgeText,
-                    style = MaterialTheme.typography.labelSmall,
-                    fontWeight = FontWeight.Bold,
-                    color = MaterialTheme.colorScheme.onPrimary,
-                    modifier = Modifier.padding(horizontal = 6.dp, vertical = 1.dp),
+                    text = group.label,
+                    style = MaterialTheme.typography.titleSmall,
+                    color = MaterialTheme.colorScheme.onSurface,
+                    maxLines = 1,
+                    overflow = TextOverflow.Ellipsis,
+                )
+                Text(
+                    text = subtitle,
+                    style = MaterialTheme.typography.bodySmall,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                    maxLines = 1,
                 )
             }
         }
-
-        Spacer(Modifier.height(6.dp))
-
-        Text(
-            text = group.label,
-            style = MaterialTheme.typography.labelMedium,
-            fontWeight = FontWeight.SemiBold,
-            textAlign = TextAlign.Center,
-            maxLines = 2,
-            overflow = TextOverflow.Ellipsis,
-            color = MaterialTheme.colorScheme.onSurface,
-        )
     }
 }
 
@@ -640,174 +595,104 @@ private fun GroupEntriesSheet(
     onToggleFavorite: (String) -> Unit,
     onOpenEntry: (String) -> Unit,
 ) {
-    val groupVisual = categoryVisualFor(group.iconCategoryKey)
-
     LazyColumn(
         contentPadding = PaddingValues(start = 16.dp, end = 16.dp, bottom = 36.dp),
-        verticalArrangement = Arrangement.spacedBy(12.dp),
     ) {
         item(key = "sheet-header") {
-            Row(
-                verticalAlignment = Alignment.CenterVertically,
-                horizontalArrangement = Arrangement.spacedBy(12.dp),
-            ) {
-                Surface(
-                    shape = RoundedCornerShape(12.dp),
-                    color = groupVisual.containerColor,
-                    modifier = Modifier.size(40.dp),
-                ) {
-                    Box(contentAlignment = Alignment.Center) {
-                        Icon(
-                            imageVector = groupVisual.icon,
-                            contentDescription = null,
-                            tint = groupVisual.iconTint,
-                            modifier = Modifier.size(22.dp),
-                        )
-                    }
-                }
-                Column(Modifier.weight(1f)) {
+            Column(Modifier.padding(horizontal = 4.dp, vertical = 4.dp)) {
+                Text(
+                    text = group.label,
+                    style = MaterialTheme.typography.titleLarge,
+                )
+                Spacer(Modifier.height(2.dp))
+                Text(
+                    text = "${group.totalEntries} bacaan",
+                    style = MaterialTheme.typography.bodySmall,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                )
+            }
+            Spacer(Modifier.height(12.dp))
+            HorizontalDivider(
+                thickness = 0.5.dp,
+                color = MaterialTheme.colorScheme.outlineVariant.copy(alpha = 0.7f),
+            )
+        }
+
+        group.sections.forEach { section ->
+            if (group.sections.size > 1) {
+                item(key = "sheet-sec-header-${section.categoryKey}") {
                     Text(
-                        text = group.label,
-                        style = MaterialTheme.typography.titleLarge,
-                        fontWeight = FontWeight.Bold,
-                    )
-                    Text(
-                        text = "${group.totalEntries} bacaan tersedia",
-                        style = MaterialTheme.typography.bodySmall,
-                        color = MaterialTheme.colorScheme.onSurfaceVariant,
+                        text = section.label,
+                        style = MaterialTheme.typography.labelLarge,
+                        color = MaterialTheme.colorScheme.primary,
+                        modifier = Modifier.padding(start = 4.dp, top = 16.dp, bottom = 6.dp),
                     )
                 }
             }
-            Spacer(Modifier.height(10.dp))
-            HorizontalDivider(color = MaterialTheme.colorScheme.surfaceVariant)
-        }
 
-        items(group.sections, key = { "sheet-sec-${it.categoryKey}" }) { section ->
-            val secVisual = categoryVisualFor(section.categoryKey)
-            val rows = remember(section.entries) { section.entries.chunked(GRID_COLUMNS) }
-
-            Column(Modifier.fillMaxWidth()) {
-                if (group.sections.size > 1) {
-                    Text(
-                        text = section.label,
-                        style = MaterialTheme.typography.titleSmall,
-                        fontWeight = FontWeight.SemiBold,
-                        color = MaterialTheme.colorScheme.primary,
-                        modifier = Modifier.padding(bottom = 8.dp),
-                    )
-                }
-
-                Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
-                    rows.forEach { rowEntries ->
-                        Row(
-                            modifier = Modifier.fillMaxWidth(),
-                            horizontalArrangement = Arrangement.spacedBy(8.dp),
-                        ) {
-                            rowEntries.forEach { entry ->
-                                EntryGridTile(
-                                    entry = entry,
-                                    visual = secVisual,
-                                    isFavorite = entry.id in favoriteIds,
-                                    onToggleFavorite = { onToggleFavorite(entry.id) },
-                                    onClick = { onOpenEntry(entry.id) },
-                                    modifier = Modifier.weight(1f),
-                                )
-                            }
-                            repeat(GRID_COLUMNS - rowEntries.size) {
-                                Spacer(Modifier.weight(1f))
-                            }
-                        }
-                    }
-                }
+            itemsIndexed(
+                items = section.entries,
+                key = { _, entry -> "sheet-entry-${entry.id}" },
+            ) { index, entry ->
+                EntryListRow(
+                    entry = entry,
+                    isFavorite = entry.id in favoriteIds,
+                    onToggleFavorite = { onToggleFavorite(entry.id) },
+                    onClick = { onOpenEntry(entry.id) },
+                    showDivider = index < section.entries.lastIndex,
+                )
             }
         }
     }
 }
 
 @Composable
-private fun GroupGridCard(
+private fun DirectEntrySection(
     section: HomeSection,
     favoriteIds: Set<String>,
     onToggleFavorite: (String) -> Unit,
     onOpenEntry: (String) -> Unit,
     modifier: Modifier = Modifier,
 ) {
-    val visual = categoryVisualFor(section.categoryKey)
-    val rows = remember(section.entries) { section.entries.chunked(GRID_COLUMNS) }
-
-    ElevatedCard(
+    Column(
         modifier = modifier
             .fillMaxWidth()
             .padding(horizontal = 16.dp),
-        colors = CardDefaults.elevatedCardColors(
-            containerColor = MaterialTheme.colorScheme.surface,
-        ),
-        elevation = CardDefaults.elevatedCardElevation(defaultElevation = 1.dp),
-        shape = RoundedCornerShape(18.dp),
     ) {
-        Column(Modifier.padding(14.dp)) {
-            Row(
-                modifier = Modifier.fillMaxWidth(),
-                verticalAlignment = Alignment.CenterVertically,
-                horizontalArrangement = Arrangement.spacedBy(10.dp),
-            ) {
-                Surface(
-                    shape = RoundedCornerShape(10.dp),
-                    color = visual.containerColor,
-                    modifier = Modifier.size(30.dp),
-                ) {
-                    Box(contentAlignment = Alignment.Center) {
-                        Icon(
-                            imageVector = visual.icon,
-                            contentDescription = null,
-                            tint = visual.iconTint,
-                            modifier = Modifier.size(18.dp),
-                        )
-                    }
-                }
-                Text(
-                    text = section.label,
-                    style = MaterialTheme.typography.titleSmall,
-                    fontWeight = FontWeight.Bold,
-                    color = MaterialTheme.colorScheme.onSurface,
-                    modifier = Modifier.weight(1f),
-                )
-                Surface(
-                    color = MaterialTheme.colorScheme.surfaceVariant,
-                    shape = RoundedCornerShape(10.dp),
-                ) {
-                    Text(
-                        text = "${section.entries.size}",
-                        style = MaterialTheme.typography.labelSmall,
-                        fontWeight = FontWeight.SemiBold,
-                        color = MaterialTheme.colorScheme.onSurfaceVariant,
-                        modifier = Modifier.padding(horizontal = 8.dp, vertical = 3.dp),
+        Row(
+            modifier = Modifier
+                .fillMaxWidth()
+                .padding(horizontal = 4.dp, vertical = 6.dp),
+            verticalAlignment = Alignment.CenterVertically,
+            horizontalArrangement = Arrangement.SpaceBetween,
+        ) {
+            Text(
+                text = section.label,
+                style = MaterialTheme.typography.titleSmall,
+                color = MaterialTheme.colorScheme.primary,
+            )
+            Text(
+                text = "${section.entries.size}",
+                style = MaterialTheme.typography.labelMedium,
+                color = MaterialTheme.colorScheme.onSurfaceVariant,
+            )
+        }
+
+        Surface(
+            color = MaterialTheme.colorScheme.surfaceContainerLowest,
+            shape = RoundedCornerShape(14.dp),
+            border = BorderStroke(1.dp, MaterialTheme.colorScheme.outlineVariant.copy(alpha = 0.7f)),
+        ) {
+            Column {
+                section.entries.forEachIndexed { index, entry ->
+                    EntryListRow(
+                        entry = entry,
+                        isFavorite = entry.id in favoriteIds,
+                        onToggleFavorite = { onToggleFavorite(entry.id) },
+                        onClick = { onOpenEntry(entry.id) },
+                        showDivider = index < section.entries.lastIndex,
+                        horizontalPadding = 14.dp,
                     )
-                }
-            }
-
-            Spacer(Modifier.height(14.dp))
-
-            Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
-                rows.forEach { rowEntries ->
-                    Row(
-                        modifier = Modifier.fillMaxWidth(),
-                        horizontalArrangement = Arrangement.spacedBy(8.dp),
-                    ) {
-                        rowEntries.forEach { entry ->
-                            EntryGridTile(
-                                entry = entry,
-                                visual = visual,
-                                isFavorite = entry.id in favoriteIds,
-                                onToggleFavorite = { onToggleFavorite(entry.id) },
-                                onClick = { onOpenEntry(entry.id) },
-                                modifier = Modifier.weight(1f),
-                            )
-                        }
-                        repeat(GRID_COLUMNS - rowEntries.size) {
-                            Spacer(Modifier.weight(1f))
-                        }
-                    }
                 }
             }
         }
@@ -815,13 +700,13 @@ private fun GroupGridCard(
 }
 
 @Composable
-private fun EntryGridTile(
+private fun EntryListRow(
     entry: Entry,
-    visual: CategoryVisual,
     isFavorite: Boolean,
     onToggleFavorite: () -> Unit,
     onClick: () -> Unit,
-    modifier: Modifier = Modifier,
+    showDivider: Boolean,
+    horizontalPadding: androidx.compose.ui.unit.Dp = 4.dp,
 ) {
     val haptic = LocalHapticFeedback.current
     val favColor by animateColorAsState(
@@ -830,140 +715,119 @@ private fun EntryGridTile(
         } else {
             MaterialTheme.colorScheme.onSurfaceVariant.copy(alpha = 0.45f)
         },
-        label = "tileFavoriteTint",
+        label = "entryFavoriteTint",
     )
 
-    Column(
-        modifier = modifier
-            .clip(RoundedCornerShape(14.dp))
-            .clickable(onClick = onClick)
-            .padding(horizontal = 4.dp, vertical = 6.dp)
-            .semantics { contentDescription = "Buka ${entry.titleId}, ${entry.segments.size} bagian" },
-        horizontalAlignment = Alignment.CenterHorizontally,
-    ) {
-        Box(
-            modifier = Modifier.size(64.dp),
-            contentAlignment = Alignment.Center,
+    Column {
+        Row(
+            modifier = Modifier
+                .fillMaxWidth()
+                .clickable(onClick = onClick)
+                .padding(start = horizontalPadding, end = horizontalPadding.coerceAtLeast(4.dp), top = 10.dp, bottom = 10.dp)
+                .semantics {
+                    contentDescription = "Buka ${entry.titleId}, ${entry.segments.size} bagian"
+                },
+            verticalAlignment = Alignment.CenterVertically,
+            horizontalArrangement = Arrangement.spacedBy(8.dp),
         ) {
-            Surface(
-                shape = RoundedCornerShape(18.dp),
-                color = visual.containerColor,
-                modifier = Modifier.size(56.dp),
+            Column(
+                modifier = Modifier.weight(1f),
+                verticalArrangement = Arrangement.spacedBy(2.dp),
             ) {
-                Box(contentAlignment = Alignment.Center) {
-                    Icon(
-                        imageVector = visual.icon,
-                        contentDescription = null,
-                        tint = visual.iconTint,
-                        modifier = Modifier.size(28.dp),
-                    )
-                }
+                Text(
+                    text = entry.titleId,
+                    style = MaterialTheme.typography.bodyLarge.copy(textDirection = TextDirection.Ltr),
+                    fontWeight = FontWeight.Medium,
+                    color = MaterialTheme.colorScheme.onSurface,
+                    maxLines = 2,
+                    overflow = TextOverflow.Ellipsis,
+                )
+                Text(
+                    text = "${entry.segments.size} bagian",
+                    style = MaterialTheme.typography.bodySmall,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                )
             }
-            Surface(
-                shape = CircleShape,
-                color = MaterialTheme.colorScheme.surface,
-                shadowElevation = 2.dp,
-                modifier = Modifier
-                    .align(Alignment.TopEnd)
-                    .offset(x = 2.dp, y = (-2).dp)
-                    .size(24.dp)
-                    .clip(CircleShape)
-                    .clickable {
-                        haptic.performHapticFeedback(HapticFeedbackType.TextHandleMove)
-                        onToggleFavorite()
+
+            IconButton(
+                onClick = {
+                    haptic.performHapticFeedback(HapticFeedbackType.TextHandleMove)
+                    onToggleFavorite()
+                },
+                modifier = Modifier.semantics {
+                    contentDescription = if (isFavorite) {
+                        "Hapus ${entry.titleId} dari favorit"
+                    } else {
+                        "Simpan ${entry.titleId} ke favorit"
                     }
-                    .semantics {
-                        contentDescription = if (isFavorite) {
-                            "Hapus ${entry.titleId} dari favorit"
-                        } else {
-                            "Simpan ${entry.titleId} ke favorit"
-                        }
-                    },
+                },
             ) {
-                Box(contentAlignment = Alignment.Center) {
-                    Icon(
-                        imageVector = if (isFavorite) Icons.Filled.Favorite else Icons.Filled.FavoriteBorder,
-                        contentDescription = null,
-                        tint = favColor,
-                        modifier = Modifier.size(14.dp),
-                    )
-                }
+                Icon(
+                    imageVector = if (isFavorite) Icons.Filled.Favorite else Icons.Filled.FavoriteBorder,
+                    contentDescription = null,
+                    tint = favColor,
+                    modifier = Modifier.size(20.dp),
+                )
             }
         }
-
-        Spacer(Modifier.height(6.dp))
-
-        Text(
-            text = entry.titleId,
-            style = MaterialTheme.typography.labelMedium.copy(textDirection = TextDirection.Ltr),
-            fontWeight = FontWeight.Medium,
-            textAlign = TextAlign.Center,
-            maxLines = 2,
-            overflow = TextOverflow.Ellipsis,
-            color = MaterialTheme.colorScheme.onSurface,
-        )
-
-        Spacer(Modifier.height(2.dp))
-
-        Text(
-            text = "${entry.segments.size} bag.",
-            style = MaterialTheme.typography.labelSmall,
-            color = MaterialTheme.colorScheme.onSurfaceVariant,
-            textAlign = TextAlign.Center,
-        )
+        if (showDivider) {
+            HorizontalDivider(
+                modifier = Modifier.padding(horizontal = horizontalPadding),
+                thickness = 0.5.dp,
+                color = MaterialTheme.colorScheme.outlineVariant.copy(alpha = 0.55f),
+            )
+        }
     }
 }
 
 @Composable
-private fun ContinueReadingCard(
+private fun ContinueReadingStrip(
     continueReading: ContinueReading,
     onClick: () -> Unit,
 ) {
-    ElevatedCard(
+    Surface(
         modifier = Modifier
             .fillMaxWidth()
             .padding(horizontal = 16.dp)
+            .clip(RoundedCornerShape(14.dp))
             .clickable(onClick = onClick)
             .semantics {
                 contentDescription =
-                    "Lanjut baca ${continueReading.title}. Ketuk untuk membuka posisi terakhir."
+                    "Lanjutkan membaca ${continueReading.title}. Ketuk untuk membuka posisi terakhir."
             },
-        colors = CardDefaults.elevatedCardColors(
-            containerColor = MaterialTheme.colorScheme.primaryContainer,
-        ),
-        shape = RoundedCornerShape(16.dp),
+        color = MaterialTheme.colorScheme.primaryContainer.copy(alpha = 0.55f),
+        shape = RoundedCornerShape(14.dp),
+        border = BorderStroke(1.dp, MaterialTheme.colorScheme.primary.copy(alpha = 0.18f)),
     ) {
         Row(
-            modifier = Modifier.padding(14.dp),
+            modifier = Modifier.padding(horizontal = 14.dp, vertical = 12.dp),
             verticalAlignment = Alignment.CenterVertically,
             horizontalArrangement = Arrangement.spacedBy(12.dp),
         ) {
             Surface(
-                shape = CircleShape,
+                shape = RoundedCornerShape(10.dp),
                 color = MaterialTheme.colorScheme.primary,
-                modifier = Modifier.size(40.dp),
+                modifier = Modifier.size(36.dp),
             ) {
                 Box(contentAlignment = Alignment.Center) {
                     Icon(
                         imageVector = Icons.Filled.PlayArrow,
                         contentDescription = null,
                         tint = MaterialTheme.colorScheme.onPrimary,
-                        modifier = Modifier.size(22.dp),
+                        modifier = Modifier.size(20.dp),
                     )
                 }
             }
             Column(Modifier.weight(1f)) {
                 Text(
-                    text = "LANJUT BACA",
+                    text = "Terakhir dibaca",
                     style = MaterialTheme.typography.labelSmall,
-                    color = MaterialTheme.colorScheme.onPrimaryContainer,
-                    fontWeight = FontWeight.SemiBold,
+                    color = MaterialTheme.colorScheme.primary,
                 )
                 Text(
                     text = continueReading.title,
                     style = MaterialTheme.typography.titleSmall.copy(textDirection = TextDirection.Ltr),
                     color = MaterialTheme.colorScheme.onPrimaryContainer,
-                    fontWeight = FontWeight.SemiBold,
                     maxLines = 1,
                     overflow = TextOverflow.Ellipsis,
                 )
@@ -971,7 +835,7 @@ private fun ContinueReadingCard(
                     Text(
                         text = continueReading.segmentLabel,
                         style = MaterialTheme.typography.bodySmall.copy(textDirection = TextDirection.Ltr),
-                        color = MaterialTheme.colorScheme.onPrimaryContainer.copy(alpha = 0.85f),
+                        color = MaterialTheme.colorScheme.onPrimaryContainer.copy(alpha = 0.78f),
                         maxLines = 1,
                         overflow = TextOverflow.Ellipsis,
                     )
@@ -980,7 +844,8 @@ private fun ContinueReadingCard(
             Icon(
                 imageVector = Icons.AutoMirrored.Filled.KeyboardArrowRight,
                 contentDescription = null,
-                tint = MaterialTheme.colorScheme.onPrimaryContainer,
+                tint = MaterialTheme.colorScheme.onPrimaryContainer.copy(alpha = 0.7f),
+                modifier = Modifier.size(20.dp),
             )
         }
     }
@@ -997,9 +862,10 @@ private fun EmptyCatalogMessage(
     Surface(
         modifier = Modifier
             .fillMaxWidth()
-            .padding(24.dp),
-        color = MaterialTheme.colorScheme.surfaceVariant,
-        shape = RoundedCornerShape(16.dp),
+            .padding(horizontal = 16.dp, vertical = 12.dp),
+        color = MaterialTheme.colorScheme.surfaceContainerLow,
+        shape = RoundedCornerShape(14.dp),
+        border = BorderStroke(1.dp, MaterialTheme.colorScheme.outlineVariant.copy(alpha = 0.65f)),
     ) {
         Column(
             modifier = Modifier.padding(24.dp),
@@ -1008,50 +874,39 @@ private fun EmptyCatalogMessage(
             Icon(
                 imageVector = if (favoritesOnly) Icons.Filled.FavoriteBorder else Icons.Filled.Search,
                 contentDescription = null,
-                tint = MaterialTheme.colorScheme.primary,
-                modifier = Modifier.size(36.dp),
+                tint = MaterialTheme.colorScheme.onSurfaceVariant,
+                modifier = Modifier.size(28.dp),
             )
-            Spacer(Modifier.height(12.dp))
+            Spacer(Modifier.height(10.dp))
             val message = when {
-                !hasAnyEntry -> "Belum ada bacaan yang dapat ditampilkan pada build ini."
+                !hasAnyEntry -> "Belum ada bacaan yang tersedia saat ini."
                 favoritesOnly && query.isBlank() ->
-                    "Belum ada bacaan favorit. Ketuk ikon hati pada bacaan untuk menyimpannya."
-                query.isNotBlank() -> "Tidak ada judul yang cocok dengan \"$query\"."
+                    "Belum ada favorit. Ketuk ikon hati pada bacaan untuk menyimpannya."
+                query.isNotBlank() -> "Tidak ada bacaan yang cocok dengan \"$query\"."
                 else -> "Tidak ada bacaan untuk ditampilkan."
             }
             Text(
                 text = message,
                 style = MaterialTheme.typography.bodyMedium,
+                color = MaterialTheme.colorScheme.onSurface,
                 textAlign = TextAlign.Center,
             )
             if (query.isNotBlank()) {
-                Spacer(Modifier.height(8.dp))
+                Spacer(Modifier.height(6.dp))
                 Text(
-                    text = "Coba kata lain, misalnya Duha, Ratib, atau Simthud Duror.",
+                    text = "Coba kata lain seperti Yasin, Duha, atau Ratib.",
                     style = MaterialTheme.typography.bodySmall,
                     color = MaterialTheme.colorScheme.onSurfaceVariant,
                     textAlign = TextAlign.Center,
                 )
-                Spacer(Modifier.height(12.dp))
+                Spacer(Modifier.height(14.dp))
                 OutlinedButton(onClick = onClearQuery) {
-                    Icon(
-                        imageVector = Icons.Filled.Refresh,
-                        contentDescription = null,
-                        modifier = Modifier.size(16.dp),
-                    )
-                    Spacer(Modifier.width(6.dp))
-                    Text("Reset pencarian")
+                    Text("Hapus pencarian")
                 }
             } else if (favoritesOnly && hasAnyEntry) {
-                Spacer(Modifier.height(12.dp))
+                Spacer(Modifier.height(14.dp))
                 OutlinedButton(onClick = onShowAll) {
-                    Icon(
-                        imageVector = Icons.AutoMirrored.Filled.List,
-                        contentDescription = null,
-                        modifier = Modifier.size(16.dp),
-                    )
-                    Spacer(Modifier.width(6.dp))
-                    Text("Lihat kelompok bacaan")
+                    Text("Lihat semua bacaan")
                 }
             }
         }

@@ -7,6 +7,7 @@ import androidx.compose.animation.fadeIn
 import androidx.compose.animation.fadeOut
 import androidx.compose.animation.scaleIn
 import androidx.compose.animation.scaleOut
+import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -33,13 +34,10 @@ import androidx.compose.material.icons.automirrored.filled.ArrowBack
 import androidx.compose.material.icons.automirrored.filled.KeyboardArrowLeft
 import androidx.compose.material.icons.automirrored.filled.KeyboardArrowRight
 import androidx.compose.material.icons.automirrored.filled.List
-import androidx.compose.material.icons.filled.Check
 import androidx.compose.material.icons.filled.Close
 import androidx.compose.material.icons.filled.Info
 import androidx.compose.material.icons.filled.KeyboardArrowUp
 import androidx.compose.material.icons.filled.PlayArrow
-import androidx.compose.material3.CardDefaults
-import androidx.compose.material3.ElevatedCard
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.FilledTonalIconButton
 import androidx.compose.material3.FilterChip
@@ -55,6 +53,7 @@ import androidx.compose.material3.Slider
 import androidx.compose.material3.SmallFloatingActionButton
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
 import androidx.compose.material3.TopAppBar
 import androidx.compose.material3.TopAppBarDefaults
 import androidx.compose.material3.rememberModalBottomSheetState
@@ -69,6 +68,7 @@ import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.SpanStyle
@@ -89,7 +89,6 @@ import id.majmu.pondok.data.quran.QuranReadingMode
 import id.majmu.pondok.data.quran.SurahDetail
 import id.majmu.pondok.ui.components.ErrorPanel
 import id.majmu.pondok.ui.components.LoadingPanel
-import id.majmu.pondok.ui.components.MajmuIcons
 import id.majmu.pondok.ui.theme.arabicTextStyle
 import kotlinx.coroutines.launch
 import kotlin.math.roundToInt
@@ -138,10 +137,11 @@ fun QuranReaderScreen(
     val coroutineScope = rememberCoroutineScope()
     var showAyahJump by remember { mutableStateOf(false) }
     var showInfo by remember { mutableStateOf(false) }
+    var showTextSettings by remember { mutableStateOf(false) }
     val jumpSheetState = rememberModalBottomSheetState(skipPartiallyExpanded = true)
     val infoSheetState = rememberModalBottomSheetState(skipPartiallyExpanded = true)
+    val textSheetState = rememberModalBottomSheetState(skipPartiallyExpanded = true)
 
-    // Audio player state for per-ayah / full-surah murottal (Misyari Rasyid "05" or first available)
     var playingAyah by remember { mutableIntStateOf(-1) }
     var mediaPlayer by remember { mutableStateOf<MediaPlayer?>(null) }
 
@@ -215,11 +215,10 @@ fun QuranReaderScreen(
                                 maxLines = 1,
                                 overflow = TextOverflow.Ellipsis,
                                 style = MaterialTheme.typography.titleMedium.copy(textDirection = TextDirection.Ltr),
-                                fontWeight = FontWeight.SemiBold,
                             )
                             if (surah != null) {
                                 Text(
-                                    text = "${surah.arti} • ${surah.jumlahAyat} Ayat",
+                                    text = "${surah.arti} • ${surah.jumlahAyat} ayat",
                                     style = MaterialTheme.typography.labelSmall,
                                     color = MaterialTheme.colorScheme.onSurfaceVariant,
                                     maxLines = 1,
@@ -238,9 +237,19 @@ fun QuranReaderScreen(
                     },
                     actions = {
                         if (surah != null) {
+                            TextButton(
+                                onClick = { showTextSettings = true },
+                                modifier = Modifier.semantics { contentDescription = "Atur ukuran huruf Arab" },
+                            ) {
+                                Text(
+                                    text = "Aa",
+                                    style = MaterialTheme.typography.titleSmall,
+                                    color = MaterialTheme.colorScheme.onSurface,
+                                )
+                            }
                             IconButton(
                                 onClick = { showAyahJump = true },
-                                modifier = Modifier.semantics { contentDescription = "Loncat ke ayat" },
+                                modifier = Modifier.semantics { contentDescription = "Pilih ayat" },
                             ) {
                                 Icon(Icons.AutoMirrored.Filled.List, contentDescription = null)
                             }
@@ -262,7 +271,7 @@ fun QuranReaderScreen(
                         modifier = Modifier
                             .fillMaxWidth()
                             .height(2.dp),
-                        trackColor = MaterialTheme.colorScheme.surfaceVariant,
+                        trackColor = MaterialTheme.colorScheme.outlineVariant.copy(alpha = 0.4f),
                     )
                 }
             }
@@ -292,7 +301,7 @@ fun QuranReaderScreen(
             when {
                 state.isLoading -> LoadingPanel(
                     modifier = Modifier.fillMaxSize(),
-                    message = "Memuat ayat suci Al-Qur'an…",
+                    message = "Memuat surat…",
                 )
 
                 state.errorMessage != null -> Column(
@@ -300,7 +309,7 @@ fun QuranReaderScreen(
                     verticalArrangement = Arrangement.Center,
                 ) {
                     ErrorPanel(
-                        message = "Gagal memuat surat Al-Qur'an",
+                        message = "Surat gagal dimuat.",
                         detail = state.errorMessage,
                         onRetry = onRetry,
                     )
@@ -313,7 +322,6 @@ fun QuranReaderScreen(
                     playingAyah = playingAyah,
                     onModeChange = onModeChange,
                     onToggleLatin = onToggleLatin,
-                    onTextSizeChange = onTextSizeChange,
                     onPlayAudio = ::playAudio,
                     onNavigateSurah = onNavigateSurah,
                 )
@@ -321,14 +329,31 @@ fun QuranReaderScreen(
         }
     }
 
+    if (showTextSettings) {
+        ModalBottomSheet(
+            onDismissRequest = { showTextSettings = false },
+            sheetState = textSheetState,
+            containerColor = MaterialTheme.colorScheme.surface,
+        ) {
+            QuranTextSizeSheet(
+                currentSizeSp = state.arabicTextSizeSp,
+                onTextSizeChange = onTextSizeChange,
+            )
+        }
+    }
+
     if (showAyahJump && surah != null) {
-        ModalBottomSheet(onDismissRequest = { showAyahJump = false }, sheetState = jumpSheetState) {
+        ModalBottomSheet(
+            onDismissRequest = { showAyahJump = false },
+            sheetState = jumpSheetState,
+            containerColor = MaterialTheme.colorScheme.surface,
+        ) {
             AyahJumpSheet(
                 surah = surah,
                 onSelectAyah = { ayahIndex ->
                     showAyahJump = false
                     val targetIndex = if (state.mode == QuranReadingMode.TRANSLATION) {
-                        1 + ayahIndex // header + ayahIndex
+                        1 + ayahIndex
                     } else {
                         1 + (ayahIndex / MUSHAF_CHUNK_SIZE)
                     }
@@ -339,7 +364,11 @@ fun QuranReaderScreen(
     }
 
     if (showInfo && surah != null) {
-        ModalBottomSheet(onDismissRequest = { showInfo = false }, sheetState = infoSheetState) {
+        ModalBottomSheet(
+            onDismissRequest = { showInfo = false },
+            sheetState = infoSheetState,
+            containerColor = MaterialTheme.colorScheme.surface,
+        ) {
             SurahInfoSheet(surah = surah)
         }
     }
@@ -353,7 +382,6 @@ private fun QuranReaderContent(
     playingAyah: Int,
     onModeChange: (QuranReadingMode) -> Unit,
     onToggleLatin: () -> Unit,
-    onTextSizeChange: (Float) -> Unit,
     onPlayAudio: (Int, Map<String, String>) -> Unit,
     onNavigateSurah: (Int) -> Unit,
 ) {
@@ -372,7 +400,6 @@ private fun QuranReaderContent(
                 onPlayFull = { onPlayAudio(0, surah.audioFull) },
                 onModeChange = onModeChange,
                 onToggleLatin = onToggleLatin,
-                onTextSizeChange = onTextSizeChange,
             )
         }
 
@@ -413,174 +440,166 @@ private fun QuranHeaderAndControls(
     onPlayFull: () -> Unit,
     onModeChange: (QuranReadingMode) -> Unit,
     onToggleLatin: () -> Unit,
-    onTextSizeChange: (Float) -> Unit,
 ) {
     Column(
         modifier = Modifier.padding(horizontal = 16.dp, vertical = 12.dp),
-        verticalArrangement = Arrangement.spacedBy(10.dp),
+        verticalArrangement = Arrangement.spacedBy(12.dp),
     ) {
-        // Ornate Surah Header Banner
-        ElevatedCard(
-            colors = CardDefaults.elevatedCardColors(
-                containerColor = MaterialTheme.colorScheme.primaryContainer,
-            ),
-            shape = RoundedCornerShape(18.dp),
+        Surface(
+            color = MaterialTheme.colorScheme.primaryContainer.copy(alpha = 0.42f),
+            shape = RoundedCornerShape(14.dp),
+            border = BorderStroke(1.dp, MaterialTheme.colorScheme.primary.copy(alpha = 0.16f)),
             modifier = Modifier.fillMaxWidth(),
         ) {
             Column(
                 modifier = Modifier
                     .fillMaxWidth()
-                    .padding(16.dp),
+                    .padding(horizontal = 16.dp, vertical = 16.dp),
                 horizontalAlignment = Alignment.CenterHorizontally,
             ) {
                 Text(
                     text = surah.nama,
-                    style = arabicTextStyle(28f).copy(textDirection = TextDirection.Rtl),
+                    style = arabicTextStyle(26f).copy(textDirection = TextDirection.Rtl),
                     color = MaterialTheme.colorScheme.onPrimaryContainer,
-                    fontWeight = FontWeight.Bold,
+                    fontWeight = FontWeight.SemiBold,
                     textAlign = TextAlign.Center,
                 )
                 Spacer(Modifier.height(4.dp))
                 Text(
                     text = "${surah.namaLatin} • ${surah.arti}",
                     style = MaterialTheme.typography.titleSmall,
-                    fontWeight = FontWeight.SemiBold,
                     color = MaterialTheme.colorScheme.onPrimaryContainer,
                     textAlign = TextAlign.Center,
                 )
                 Spacer(Modifier.height(2.dp))
                 Text(
-                    text = "${surah.tempatTurun} • ${surah.jumlahAyat} Ayat",
+                    text = "${surah.tempatTurun} • ${surah.jumlahAyat} ayat",
                     style = MaterialTheme.typography.bodySmall,
-                    color = MaterialTheme.colorScheme.onPrimaryContainer.copy(alpha = 0.85f),
+                    color = MaterialTheme.colorScheme.onPrimaryContainer.copy(alpha = 0.78f),
                 )
                 if (surah.audioFull.isNotEmpty()) {
-                    Spacer(Modifier.height(10.dp))
+                    Spacer(Modifier.height(12.dp))
                     OutlinedButton(onClick = onPlayFull) {
                         Icon(
                             imageVector = if (playingFull) Icons.Filled.Close else Icons.Filled.PlayArrow,
                             contentDescription = null,
-                            modifier = Modifier.size(18.dp),
+                            modifier = Modifier.size(16.dp),
                         )
                         Spacer(Modifier.width(6.dp))
-                        Text(if (playingFull) "Hentikan Murottal" else "Putar Murottal Surat")
+                        Text(if (playingFull) "Hentikan murottal" else "Putar murottal")
                     }
                 }
             }
         }
 
-        // Mode & Display Controls Card
-        Surface(
-            color = MaterialTheme.colorScheme.surfaceVariant.copy(alpha = 0.55f),
-            shape = RoundedCornerShape(14.dp),
+        Row(
+            horizontalArrangement = Arrangement.spacedBy(8.dp),
             modifier = Modifier.fillMaxWidth(),
         ) {
-            Column(Modifier.padding(12.dp)) {
-                Row(
-                    horizontalArrangement = Arrangement.spacedBy(8.dp),
-                    modifier = Modifier.fillMaxWidth(),
-                ) {
-                    FilterChip(
-                        selected = state.mode == QuranReadingMode.TRANSLATION,
-                        onClick = { onModeChange(QuranReadingMode.TRANSLATION) },
-                        leadingIcon = {
-                            Icon(
-                                imageVector = if (state.mode == QuranReadingMode.TRANSLATION) {
-                                    Icons.Filled.Check
-                                } else {
-                                    Icons.AutoMirrored.Filled.List
-                                },
-                                contentDescription = null,
-                                modifier = Modifier.size(16.dp),
-                            )
-                        },
-                        label = { Text("Terjemahan") },
-                    )
-                    FilterChip(
-                        selected = state.mode == QuranReadingMode.MUSHAF,
-                        onClick = { onModeChange(QuranReadingMode.MUSHAF) },
-                        leadingIcon = {
-                            Icon(
-                                imageVector = if (state.mode == QuranReadingMode.MUSHAF) {
-                                    Icons.Filled.Check
-                                } else {
-                                    MajmuIcons.Mushaf
-                                },
-                                contentDescription = null,
-                                modifier = Modifier.size(16.dp),
-                            )
-                        },
-                        label = { Text("Al-Qur'an Biasa") },
-                    )
-                    if (state.mode == QuranReadingMode.TRANSLATION) {
-                        FilterChip(
-                            selected = state.showLatin,
-                            onClick = onToggleLatin,
-                            label = { Text("Latin") },
-                        )
-                    }
-                }
-
-                Spacer(Modifier.height(6.dp))
-
-                Row(
-                    verticalAlignment = Alignment.CenterVertically,
-                    horizontalArrangement = Arrangement.spacedBy(8.dp),
-                ) {
-                    Text(
-                        text = "Ukuran Arab",
-                        style = MaterialTheme.typography.labelLarge,
-                        modifier = Modifier.weight(1f),
-                    )
-                    FilledTonalIconButton(
-                        onClick = { onTextSizeChange(state.arabicTextSizeSp - QURAN_SIZE_STEP) },
-                        enabled = state.arabicTextSizeSp > UserPreferences.MIN_ARABIC_TEXT_SIZE,
-                        modifier = Modifier.size(32.dp),
-                    ) {
-                        Text("A−", style = MaterialTheme.typography.labelMedium, fontWeight = FontWeight.Bold)
-                    }
-                    Text(
-                        text = "${state.arabicTextSizeSp.toInt()} pt",
-                        style = MaterialTheme.typography.labelMedium,
-                        fontWeight = FontWeight.SemiBold,
-                    )
-                    FilledTonalIconButton(
-                        onClick = { onTextSizeChange(state.arabicTextSizeSp + QURAN_SIZE_STEP) },
-                        enabled = state.arabicTextSizeSp < UserPreferences.MAX_ARABIC_TEXT_SIZE,
-                        modifier = Modifier.size(32.dp),
-                    ) {
-                        Text("A+", style = MaterialTheme.typography.labelMedium, fontWeight = FontWeight.Bold)
-                    }
-                }
-                Slider(
-                    value = state.arabicTextSizeSp,
-                    onValueChange = { raw ->
-                        onTextSizeChange((raw / QURAN_SIZE_STEP).roundToInt() * QURAN_SIZE_STEP)
-                    },
-                    valueRange = UserPreferences.MIN_ARABIC_TEXT_SIZE..UserPreferences.MAX_ARABIC_TEXT_SIZE,
-                    modifier = Modifier.fillMaxWidth(),
+            FilterChip(
+                selected = state.mode == QuranReadingMode.TRANSLATION,
+                onClick = { onModeChange(QuranReadingMode.TRANSLATION) },
+                label = { Text("Terjemahan") },
+            )
+            FilterChip(
+                selected = state.mode == QuranReadingMode.MUSHAF,
+                onClick = { onModeChange(QuranReadingMode.MUSHAF) },
+                label = { Text("Mode mushaf") },
+            )
+            if (state.mode == QuranReadingMode.TRANSLATION) {
+                FilterChip(
+                    selected = state.showLatin,
+                    onClick = onToggleLatin,
+                    label = { Text("Latin") },
                 )
             }
         }
 
-        // Basmalah before Ayah 1 for all surahs except Al-Fatihah (1) and At-Taubah (9)
         if (surah.nomor != 1 && surah.nomor != 9) {
             Surface(
-                color = MaterialTheme.colorScheme.primaryContainer.copy(alpha = 0.35f),
+                color = MaterialTheme.colorScheme.primaryContainer.copy(alpha = 0.25f),
                 shape = RoundedCornerShape(12.dp),
+                border = BorderStroke(1.dp, MaterialTheme.colorScheme.primary.copy(alpha = 0.12f)),
                 modifier = Modifier.fillMaxWidth(),
             ) {
                 Text(
                     text = "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ",
-                    style = arabicTextStyle(state.arabicTextSizeSp * 1.05f)
+                    style = arabicTextStyle(state.arabicTextSizeSp * 1.04f)
                         .copy(textDirection = TextDirection.Rtl),
                     textAlign = TextAlign.Center,
-                    fontWeight = FontWeight.SemiBold,
+                    fontWeight = FontWeight.Medium,
                     modifier = Modifier
                         .fillMaxWidth()
-                        .padding(horizontal = 12.dp, vertical = 12.dp),
+                        .padding(horizontal = 14.dp, vertical = 12.dp),
                 )
             }
+        }
+    }
+}
+
+@Composable
+private fun QuranTextSizeSheet(
+    currentSizeSp: Float,
+    onTextSizeChange: (Float) -> Unit,
+) {
+    Column(
+        modifier = Modifier
+            .fillMaxWidth()
+            .padding(start = 20.dp, end = 20.dp, bottom = 36.dp),
+        verticalArrangement = Arrangement.spacedBy(12.dp),
+    ) {
+        Text(
+            text = "Ukuran huruf Arab",
+            style = MaterialTheme.typography.titleMedium,
+        )
+        Row(
+            verticalAlignment = Alignment.CenterVertically,
+            horizontalArrangement = Arrangement.spacedBy(12.dp),
+            modifier = Modifier.fillMaxWidth(),
+        ) {
+            FilledTonalIconButton(
+                onClick = { onTextSizeChange(currentSizeSp - QURAN_SIZE_STEP) },
+                enabled = currentSizeSp > UserPreferences.MIN_ARABIC_TEXT_SIZE,
+                modifier = Modifier
+                    .size(40.dp)
+                    .semantics { contentDescription = "Perkecil ukuran huruf Arab" },
+            ) {
+                Text("A−", style = MaterialTheme.typography.labelLarge)
+            }
+            Slider(
+                value = currentSizeSp,
+                onValueChange = { raw ->
+                    onTextSizeChange((raw / QURAN_SIZE_STEP).roundToInt() * QURAN_SIZE_STEP)
+                },
+                valueRange = UserPreferences.MIN_ARABIC_TEXT_SIZE..UserPreferences.MAX_ARABIC_TEXT_SIZE,
+                modifier = Modifier
+                    .weight(1f)
+                    .semantics { contentDescription = "Geser untuk mengatur ukuran huruf Arab" },
+            )
+            FilledTonalIconButton(
+                onClick = { onTextSizeChange(currentSizeSp + QURAN_SIZE_STEP) },
+                enabled = currentSizeSp < UserPreferences.MAX_ARABIC_TEXT_SIZE,
+                modifier = Modifier
+                    .size(40.dp)
+                    .semantics { contentDescription = "Perbesar ukuran huruf Arab" },
+            ) {
+                Text("A+", style = MaterialTheme.typography.labelLarge)
+            }
+        }
+        Surface(
+            color = MaterialTheme.colorScheme.surfaceContainerLow,
+            shape = RoundedCornerShape(12.dp),
+            border = BorderStroke(1.dp, MaterialTheme.colorScheme.outlineVariant.copy(alpha = 0.6f)),
+            modifier = Modifier.fillMaxWidth(),
+        ) {
+            Text(
+                text = "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ",
+                style = arabicTextStyle(currentSizeSp).copy(textDirection = TextDirection.Rtl),
+                textAlign = TextAlign.Center,
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .padding(horizontal = 16.dp, vertical = 14.dp),
+            )
         }
     }
 }
@@ -608,7 +627,7 @@ private fun AyahTranslationBlock(
     Column(
         modifier = Modifier
             .fillMaxWidth()
-            .padding(horizontal = 16.dp, vertical = 12.dp),
+            .padding(horizontal = 18.dp, vertical = 12.dp),
     ) {
         Row(
             verticalAlignment = Alignment.CenterVertically,
@@ -617,15 +636,15 @@ private fun AyahTranslationBlock(
         ) {
             Surface(
                 shape = CircleShape,
-                color = MaterialTheme.colorScheme.primaryContainer,
+                color = MaterialTheme.colorScheme.surfaceContainerLow,
+                border = BorderStroke(1.dp, MaterialTheme.colorScheme.outlineVariant.copy(alpha = 0.7f)),
                 modifier = Modifier.size(30.dp),
             ) {
                 Box(contentAlignment = Alignment.Center) {
                     Text(
                         text = "${ayat.nomorAyat}",
                         style = MaterialTheme.typography.labelMedium,
-                        fontWeight = FontWeight.Bold,
-                        color = MaterialTheme.colorScheme.onPrimaryContainer,
+                        color = MaterialTheme.colorScheme.primary,
                     )
                 }
             }
@@ -633,7 +652,7 @@ private fun AyahTranslationBlock(
                 IconButton(
                     onClick = onPlayClick,
                     modifier = Modifier
-                        .size(34.dp)
+                        .size(36.dp)
                         .semantics {
                             contentDescription = if (isPlaying) {
                                 "Hentikan audio ayat ${ayat.nomorAyat}"
@@ -679,7 +698,7 @@ private fun AyahTranslationBlock(
             Text(
                 text = ayat.teksIndonesia.trim(),
                 style = MaterialTheme.typography.bodyMedium.copy(textDirection = TextDirection.Ltr),
-                color = MaterialTheme.colorScheme.onSurface.copy(alpha = 0.88f),
+                color = MaterialTheme.colorScheme.onSurface.copy(alpha = 0.86f),
                 modifier = Modifier.fillMaxWidth(),
             )
         }
@@ -688,7 +707,7 @@ private fun AyahTranslationBlock(
             Spacer(Modifier.height(14.dp))
             HorizontalDivider(
                 thickness = 0.5.dp,
-                color = MaterialTheme.colorScheme.surfaceVariant,
+                color = MaterialTheme.colorScheme.outlineVariant.copy(alpha = 0.55f),
             )
         }
     }
@@ -705,7 +724,7 @@ private fun MushafChunkBlock(
             ayatChunk.forEachIndexed { idx, ayat ->
                 append(ayat.teksArab.trim())
                 append(" ")
-                withStyle(SpanStyle(color = primaryColor, fontWeight = FontWeight.Bold)) {
+                withStyle(SpanStyle(color = primaryColor, fontWeight = FontWeight.SemiBold)) {
                     append("﴿${toArabicIndicNumber(ayat.nomorAyat)}﴾")
                 }
                 if (idx < ayatChunk.lastIndex) append("  ")
@@ -713,21 +732,14 @@ private fun MushafChunkBlock(
         }
     }
 
-    Surface(
-        color = MaterialTheme.colorScheme.surface,
+    Text(
+        text = mushafText,
+        style = arabicTextStyle(arabicSizeSp).copy(textDirection = TextDirection.Rtl),
+        textAlign = TextAlign.Right,
         modifier = Modifier
             .fillMaxWidth()
-            .padding(horizontal = 16.dp, vertical = 4.dp),
-    ) {
-        Text(
-            text = mushafText,
-            style = arabicTextStyle(arabicSizeSp).copy(textDirection = TextDirection.Rtl),
-            textAlign = TextAlign.Right,
-            modifier = Modifier
-                .fillMaxWidth()
-                .padding(vertical = 4.dp),
-        )
-    }
+            .padding(horizontal = 18.dp, vertical = 6.dp),
+    )
 }
 
 @Composable
@@ -779,9 +791,10 @@ private fun AyahJumpSheet(
         contentPadding = PaddingValues(start = 20.dp, end = 20.dp, bottom = 36.dp),
     ) {
         item {
-            Text("Loncat ke Ayat", style = MaterialTheme.typography.titleLarge)
+            Text("Pilih ayat", style = MaterialTheme.typography.titleLarge)
+            Spacer(Modifier.height(2.dp))
             Text(
-                text = "${surah.namaLatin} (${surah.jumlahAyat} Ayat)",
+                text = "${surah.namaLatin} • ${surah.jumlahAyat} ayat",
                 style = MaterialTheme.typography.bodySmall,
                 color = MaterialTheme.colorScheme.onSurfaceVariant,
             )
@@ -793,17 +806,18 @@ private fun AyahJumpSheet(
                 surah.ayat.forEachIndexed { idx, ayat ->
                     Surface(
                         shape = RoundedCornerShape(10.dp),
-                        color = MaterialTheme.colorScheme.primaryContainer,
+                        color = MaterialTheme.colorScheme.surfaceContainerLow,
+                        border = BorderStroke(1.dp, MaterialTheme.colorScheme.outlineVariant.copy(alpha = 0.7f)),
                         modifier = Modifier
                             .size(width = 52.dp, height = 40.dp)
+                            .clip(RoundedCornerShape(10.dp))
                             .clickable { onSelectAyah(idx) },
                     ) {
                         Box(contentAlignment = Alignment.Center) {
                             Text(
                                 text = "${ayat.nomorAyat}",
                                 style = MaterialTheme.typography.labelLarge,
-                                fontWeight = FontWeight.SemiBold,
-                                color = MaterialTheme.colorScheme.onPrimaryContainer,
+                                color = MaterialTheme.colorScheme.primary,
                             )
                         }
                     }
@@ -827,8 +841,9 @@ private fun SurahInfoSheet(surah: SurahDetail) {
                 text = "${surah.nomor}. ${surah.namaLatin} (${surah.nama})",
                 style = MaterialTheme.typography.titleLarge,
             )
+            Spacer(Modifier.height(2.dp))
             Text(
-                text = "${surah.arti} • ${surah.tempatTurun} • ${surah.jumlahAyat} Ayat",
+                text = "${surah.arti} • ${surah.tempatTurun} • ${surah.jumlahAyat} ayat",
                 style = MaterialTheme.typography.bodyMedium,
                 color = MaterialTheme.colorScheme.primary,
             )
@@ -844,12 +859,13 @@ private fun SurahInfoSheet(surah: SurahDetail) {
         }
         item {
             Surface(
-                color = MaterialTheme.colorScheme.surfaceVariant,
+                color = MaterialTheme.colorScheme.surfaceContainerLow,
                 shape = RoundedCornerShape(12.dp),
+                border = BorderStroke(1.dp, MaterialTheme.colorScheme.outlineVariant.copy(alpha = 0.65f)),
                 modifier = Modifier.fillMaxWidth(),
             ) {
                 Text(
-                    text = "Sumber teks & audio Al-Qur'an: EQuran.id API v2 (https://equran.id/api/v2) — Kementerian Agama RI.",
+                    text = "Teks dan terjemahan bersumber dari Kementerian Agama RI melalui EQuran.id.",
                     style = MaterialTheme.typography.bodySmall,
                     color = MaterialTheme.colorScheme.onSurfaceVariant,
                     modifier = Modifier.padding(12.dp),

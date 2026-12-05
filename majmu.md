@@ -5,7 +5,7 @@
 Majmu Pondok adalah aplikasi Android native untuk santri, alumni, dan jamaah yang ingin menemukan dan membaca doa, wirid, maulid, serta bacaan pondok tanpa internet. MVP mengutamakan teks Arab yang nyaman dibaca, pencarian judul, favorit, dan lanjut baca.
 
 - **Platform:** Kotlin, Jetpack Compose, Material 3.
-- **Sumber runtime:** `majmu.json` v1.0.0. Dataset internal berisi 23 bacaan, 11 kategori, 830 segmen, dan 29 rujukan.
+- **Sumber runtime:** `majmu.json` v1.0.0. Dataset internal berisi 27 bacaan, 11 kategori, 1295 segmen, dan 35 rujukan.
 - **Referensi editorial dan QA:** `Majmu_Ratib_Maulid_rapi.docx`.
 - **Di luar MVP:** audio, pengingat, akun, sinkronisasi cloud, pencarian isi teks Arab, dan penghitung tasbih interaktif.
 
@@ -16,7 +16,7 @@ Majmu Pondok adalah aplikasi Android native untuk santri, alumni, dan jamaah yan
 | Katalog dan pencarian | Bacaan dikelompokkan menurut kategori. Pencarian judul tidak peka kapital dan mendukung alias terkurasi, seperti Duha/Dhuha. Jika kosong, tampilkan pesan yang jelas. |
 | Layar baca | Pertahankan urutan segmen. Teks Arab RTL, judul dan petunjuk Indonesia LTR. Harakat dan tanda ayat tidak terpotong pada layar kecil atau saat ukuran teks diperbesar. |
 | Ukuran teks | Pengguna bisa mengubah ukuran teks Arab dari layar baca. Pilihan bertahan setelah aplikasi ditutup. |
-| Pengulangan | Bedakan pengulangan segmen dan rangkaian. Pada Ratib al-Haddad, rangkaian Al-Ikhlas ditandai 3 kali sebagai satu kelompok, bukan 3 kali per ayat. |
+| Pengulangan | Bedakan pengulangan segmen dan rangkaian. Pada Amaliyah Pondok, rangkaian ayat Laqad dan Al-An'am ditandai 7 dan 3 kali sebagai satu kelompok, bukan per ayat. |
 | Varian | Gunakan teks Arab segmen sebagai bacaan bawaan. Pilihan alternatif hanya mengganti segmen terkait. Uji khusus Salat Jenazah dan Doa untuk Mayit. |
 | Favorit dan lanjut baca | Favorit tersimpan per bacaan. Satu tombol Lanjut baca membuka kembali segmen terakhir, termasuk setelah aplikasi ditutup. |
 | Sumber dan tashih | Tampilkan rujukan dan catatan penyunting yang tersedia. Versi internal menandai entri dan segmen berstatus `review`. Versi publik hanya memuat bacaan yang disetujui. |
@@ -28,7 +28,7 @@ Majmu Pondok adalah aplikasi Android native untuk santri, alumni, dan jamaah yan
 
 - Pertahankan string Arab apa adanya: jangan normalisasi, koreksi otomatis, atau hapus harakat. Gunakan `text_id` sebagai petunjuk atau terjemahan sesuai konteks. `original_documents` hanya untuk audit.
 - Verifikasi Yasin: 83 ayat berurutan, ditambah basmalah sebagai segmen terpisah yang tidak dihitung sebagai ayat.
-- Dari 23 bacaan, 12 berstatus `review`. Pada build internal, beri label **Perlu Tashih**. Status `edited` atau `matched` bukan persetujuan publikasi.
+- Dari 27 bacaan, 10 berstatus `review`. Pada build internal, beri label **Perlu Tashih**. Status `edited` atau `matched` bukan persetujuan publikasi.
 - Build publik hanya mengemas bacaan yang disetujui pengampu untuk versi dataset tersebut. Periksa hak distribusi dan pertahankan atribusi, tautan, serta pemberitahuan hak cipta Tanzil sesuai ketentuan sumber.
 
 **Urutan pengerjaan:** model dan validasi data → katalog dan layar baca → favorit, pengaturan, dan lanjut baca → QA internal → tashih → persiapan rilis publik.
@@ -52,7 +52,7 @@ STACK
 - UI berbahasa Indonesia. Parse aset di luar main thread dan jangan membaca ulang setiap pindah layar. Sediakan indikator pemuatan dan pesan kesalahan bila aset gagal dibaca.
 
 DATA DAN RENDERING
-1. Verifikasi skema v1.0.0, 23 entries, 830 segments, dan 29 sources. Modelkan entries, segments, sources, repeat_groups, dan variants sesuai file asli. Tangani field opsional. Jangan gunakan original_documents sebagai teks yang ditampilkan.
+1. Verifikasi skema v1.0.0, 27 entries, 1295 segments, dan 35 sources. Modelkan entries, segments, sources, repeat_groups, dan variants sesuai file asli. Tangani field opsional. Jangan gunakan original_documents sebagai teks yang ditampilkan.
 2. Pertahankan urutan entries dan segments. Tangani seluruh kind pada data, termasuk heading, instruction, name, dan ayah. Render arabic dan name_ar RTL bila tersedia; render judul dan text_id LTR. Jangan mengubah string Arab. Jika menambahkan font, periksa izin bundling dan uji agar harakat serta tanda ayat tidak terpotong.
 3. repeat berlaku pada segmen tunggal. repeat_group merujuk ke repeat_groups dalam entri. Tampilkan penanda di awal rangkaian; jangan gandakan segmen atau terapkan pengulangan ke tiap ayat dalam grup.
 4. Pada segmen dengan default_variant, gunakan arabic di level segmen sebagai bacaan bawaan. ID bawaan tidak harus ditemukan di array variants. Tampilkan pilihan yang benar-benar tersedia dengan label Indonesia; gunakan teks Arab alternatif apa adanya.

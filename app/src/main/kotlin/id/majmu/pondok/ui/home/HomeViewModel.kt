@@ -90,7 +90,7 @@ class HomeViewModel(
                 onSuccess = { CatalogState.Ready(it) },
                 onFailure = { error ->
                     CatalogState.Error(
-                        message = "Data bacaan tidak dapat dibaca. Pastikan berkas majmu.json ada di aset aplikasi.",
+                        message = "Daftar bacaan gagal dimuat. Coba lagi beberapa saat.",
                         detail = error.message,
                     )
                 },

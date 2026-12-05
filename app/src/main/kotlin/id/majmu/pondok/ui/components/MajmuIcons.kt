@@ -18,67 +18,32 @@ data class CategoryVisual(
 
 @Composable
 fun categoryVisualFor(categoryKey: String, darkTheme: Boolean = isSystemInDarkTheme()): CategoryVisual {
+    // Palet kitab yang tenang: hijau manuskrip, kuningan hangat, dan tanah/batu netral.
+    val sageContainer = if (darkTheme) Color(0xFF1A3C2F) else Color(0xFFE4EFE9)
+    val sageTint = if (darkTheme) Color(0xFF93CEB2) else Color(0xFF14533D)
+
+    val brassContainer = if (darkTheme) Color(0xFF3C3119) else Color(0xFFF3EAD4)
+    val brassTint = if (darkTheme) Color(0xFFDEC58D) else Color(0xFF846326)
+
+    val clayContainer = if (darkTheme) Color(0xFF3A2922) else Color(0xFFF2E6DF)
+    val clayTint = if (darkTheme) Color(0xFFE2BBA9) else Color(0xFF7B4832)
+
+    val stoneContainer = if (darkTheme) Color(0xFF2A2925) else Color(0xFFECE7DD)
+    val stoneTint = if (darkTheme) Color(0xFFC8C1B2) else Color(0xFF4F4A3E)
+
     return when (categoryKey) {
-        "al-quran" -> CategoryVisual(
-            icon = MajmuIcons.Mushaf,
-            containerColor = if (darkTheme) Color(0xFF144D3B) else Color(0xFFD6EFE4),
-            iconTint = if (darkTheme) Color(0xFF9BE3C7) else Color(0xFF0E5A42),
-        )
-        "wirid" -> CategoryVisual(
-            icon = MajmuIcons.Tasbih,
-            containerColor = if (darkTheme) Color(0xFF1A4B45) else Color(0xFFD7ECE9),
-            iconTint = if (darkTheme) Color(0xFF95DFD6) else Color(0xFF0F5C54),
-        )
-        "zikir" -> CategoryVisual(
-            icon = MajmuIcons.Tasbih,
-            containerColor = if (darkTheme) Color(0xFF214A38) else Color(0xFFDCF0E2),
-            iconTint = if (darkTheme) Color(0xFFA2E2B8) else Color(0xFF1B5E34),
-        )
-        "doa-salat" -> CategoryVisual(
-            icon = MajmuIcons.Mihrab,
-            containerColor = if (darkTheme) Color(0xFF1A4554) else Color(0xFFD8ECF4),
-            iconTint = if (darkTheme) Color(0xFF9CD8EE) else Color(0xFF11556E),
-        )
-        "doa-waktu" -> CategoryVisual(
-            icon = MajmuIcons.CrescentStar,
-            containerColor = if (darkTheme) Color(0xFF2A3D59) else Color(0xFFDEE7F5),
-            iconTint = if (darkTheme) Color(0xFFACC6F0) else Color(0xFF24467A),
-        )
-        "doa" -> CategoryVisual(
-            icon = MajmuIcons.DuaHands,
-            containerColor = if (darkTheme) Color(0xFF26474E) else Color(0xFFDBEBEF),
-            iconTint = if (darkTheme) Color(0xFFA0D9E3) else Color(0xFF195863),
-        )
-        "asmaul-husna" -> CategoryVisual(
-            icon = MajmuIcons.RubElHizb,
-            containerColor = if (darkTheme) Color(0xFF4F3E14) else Color(0xFFF5E9C8),
-            iconTint = if (darkTheme) Color(0xFFEBD08A) else Color(0xFF7B5B13),
-        )
-        "shalawat" -> CategoryVisual(
-            icon = MajmuIcons.ShalawatStar,
-            containerColor = if (darkTheme) Color(0xFF4C3921) else Color(0xFFF6E4CD),
-            iconTint = if (darkTheme) Color(0xFFF0C89A) else Color(0xFF824F1B),
-        )
-        "maulid" -> CategoryVisual(
-            icon = MajmuIcons.Mushaf,
-            containerColor = if (darkTheme) Color(0xFF4A3528) else Color(0xFFF5DFD3),
-            iconTint = if (darkTheme) Color(0xFFEDC2AA) else Color(0xFF7D4125),
-        )
-        "qasidah" -> CategoryVisual(
-            icon = MajmuIcons.RubElHizb,
-            containerColor = if (darkTheme) Color(0xFF463547) else Color(0xFFEDE0EF),
-            iconTint = if (darkTheme) Color(0xFFE0BEE6) else Color(0xFF63396B),
-        )
-        "jenazah" -> CategoryVisual(
-            icon = MajmuIcons.MosqueDome,
-            containerColor = if (darkTheme) Color(0xFF363C40) else Color(0xFFE3E7EA),
-            iconTint = if (darkTheme) Color(0xFFC3CCD1) else Color(0xFF3E4B52),
-        )
-        else -> CategoryVisual(
-            icon = MajmuIcons.Mushaf,
-            containerColor = if (darkTheme) Color(0xFF14523F) else Color(0xFFD7E8DF),
-            iconTint = if (darkTheme) Color(0xFF9FD4BD) else Color(0xFF0F4C3A),
-        )
+        "al-quran" -> CategoryVisual(MajmuIcons.Mushaf, sageContainer, sageTint)
+        "wirid" -> CategoryVisual(MajmuIcons.Tasbih, sageContainer, sageTint)
+        "zikir" -> CategoryVisual(MajmuIcons.Tasbih, sageContainer, sageTint)
+        "doa-salat" -> CategoryVisual(MajmuIcons.Mihrab, stoneContainer, stoneTint)
+        "doa-waktu" -> CategoryVisual(MajmuIcons.CrescentStar, stoneContainer, stoneTint)
+        "doa" -> CategoryVisual(MajmuIcons.DuaHands, stoneContainer, stoneTint)
+        "asmaul-husna" -> CategoryVisual(MajmuIcons.RubElHizb, brassContainer, brassTint)
+        "shalawat" -> CategoryVisual(MajmuIcons.ShalawatStar, brassContainer, brassTint)
+        "maulid" -> CategoryVisual(MajmuIcons.Mushaf, clayContainer, clayTint)
+        "qasidah" -> CategoryVisual(MajmuIcons.RubElHizb, clayContainer, clayTint)
+        "jenazah" -> CategoryVisual(MajmuIcons.MosqueDome, stoneContainer, stoneTint)
+        else -> CategoryVisual(MajmuIcons.Mushaf, sageContainer, sageTint)
     }
 }
 

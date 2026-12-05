@@ -43,7 +43,11 @@ class MainActivity : ComponentActivity() {
                             MajmuNavHost(
                                 container = container,
                                 showTashih = !BuildConfig.PUBLIC_ONLY,
-                                editionLabel = if (BuildConfig.PUBLIC_ONLY) "Edisi publik" else "Build internal",
+                                editionLabel = if (BuildConfig.PUBLIC_ONLY) {
+                                    "Pondok Pesantren Assyafiiyah"
+                                } else {
+                                    "Assyafiiyah • Internal"
+                                },
                             )
                         }
                     }

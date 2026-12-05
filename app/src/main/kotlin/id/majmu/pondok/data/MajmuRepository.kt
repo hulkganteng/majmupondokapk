@@ -28,10 +28,6 @@ data class Catalog(
 
     fun source(sourceId: String): Source? = sourcesById[sourceId]
 
-    fun sourcesOf(entry: Entry): List<Source> = entry.sourceIds.mapNotNull { sourcesById[it] }
-
-    fun sourcesOf(segment: Segment): List<Source> = segment.sourceIds.mapNotNull { sourcesById[it] }
-
     /** Sumber Tanzil wajib tampil utuh beserta copyright notice. */
     fun isTanzil(source: Source): Boolean = source.id == TANZIL_SOURCE_ID
 

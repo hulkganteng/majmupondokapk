@@ -5,6 +5,7 @@ import androidx.compose.animation.fadeIn
 import androidx.compose.animation.fadeOut
 import androidx.compose.animation.scaleIn
 import androidx.compose.animation.scaleOut
+import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -18,12 +19,11 @@ import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.lazy.LazyColumn
-import androidx.compose.foundation.lazy.items
+import androidx.compose.foundation.lazy.itemsIndexed
 import androidx.compose.foundation.lazy.rememberLazyListState
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.ArrowBack
-import androidx.compose.material.icons.filled.Check
 import androidx.compose.material.icons.filled.Close
 import androidx.compose.material.icons.filled.KeyboardArrowUp
 import androidx.compose.material.icons.filled.Search
@@ -33,7 +33,9 @@ import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.OutlinedTextField
+import androidx.compose.material3.OutlinedTextFieldDefaults
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.SmallFloatingActionButton
 import androidx.compose.material3.Surface
@@ -60,7 +62,6 @@ import id.majmu.pondok.AppContainer
 import id.majmu.pondok.data.quran.SurahSummary
 import id.majmu.pondok.ui.components.ErrorPanel
 import id.majmu.pondok.ui.components.LoadingPanel
-import id.majmu.pondok.ui.components.MajmuIcons
 import id.majmu.pondok.ui.theme.arabicTextStyle
 import kotlinx.coroutines.launch
 
@@ -106,24 +107,16 @@ fun QuranSurahListScreen(
         topBar = {
             TopAppBar(
                 title = {
-                    Row(
-                        verticalAlignment = Alignment.CenterVertically,
-                        horizontalArrangement = Arrangement.spacedBy(10.dp),
-                    ) {
-                        Icon(
-                            imageVector = MajmuIcons.Mushaf,
-                            contentDescription = null,
-                            tint = MaterialTheme.colorScheme.primary,
-                            modifier = Modifier.size(22.dp),
+                    Column {
+                        Text(
+                            text = "Al-Qur'an",
+                            style = MaterialTheme.typography.titleMedium,
                         )
-                        Column {
-                            Text("Al-Qur'an 30 Juz", fontWeight = FontWeight.SemiBold)
-                            Text(
-                                text = "114 Surat • EQuran.id",
-                                style = MaterialTheme.typography.labelSmall,
-                                color = MaterialTheme.colorScheme.onSurfaceVariant,
-                            )
-                        }
+                        Text(
+                            text = "114 surat",
+                            style = MaterialTheme.typography.labelSmall,
+                            color = MaterialTheme.colorScheme.onSurfaceVariant,
+                        )
                     }
                 },
                 navigationIcon = {
@@ -161,7 +154,7 @@ fun QuranSurahListScreen(
                 modifier = Modifier
                     .padding(innerPadding)
                     .fillMaxSize(),
-                message = "Memuat daftar 114 surat Al-Qur'an…",
+                message = "Memuat daftar surat…",
             )
 
             state.errorMessage != null -> Column(
@@ -171,7 +164,7 @@ fun QuranSurahListScreen(
                 verticalArrangement = Arrangement.Center,
             ) {
                 ErrorPanel(
-                    message = "Gagal memuat daftar Al-Qur'an",
+                    message = "Daftar surat gagal dimuat.",
                     detail = state.errorMessage,
                     onRetry = onRetry,
                 )
@@ -190,7 +183,7 @@ fun QuranSurahListScreen(
                         onValueChange = onQueryChange,
                         modifier = Modifier
                             .fillMaxWidth()
-                            .padding(horizontal = 16.dp, vertical = 8.dp)
+                            .padding(horizontal = 16.dp, vertical = 6.dp)
                             .semantics { contentDescription = "Cari surat Al-Qur'an" },
                         singleLine = true,
                         leadingIcon = {
@@ -198,6 +191,7 @@ fun QuranSurahListScreen(
                                 imageVector = Icons.Filled.Search,
                                 contentDescription = null,
                                 tint = MaterialTheme.colorScheme.onSurfaceVariant,
+                                modifier = Modifier.size(20.dp),
                             )
                         },
                         trailingIcon = {
@@ -206,36 +200,42 @@ fun QuranSurahListScreen(
                                     onClick = { onQueryChange("") },
                                     modifier = Modifier.semantics { contentDescription = "Hapus pencarian" },
                                 ) {
-                                    Icon(Icons.Filled.Close, contentDescription = null)
+                                    Icon(
+                                        imageVector = Icons.Filled.Close,
+                                        contentDescription = null,
+                                        modifier = Modifier.size(18.dp),
+                                    )
                                 }
                             }
                         },
-                        placeholder = { Text("Cari surat, mis. Yasin, Kahfi, atau 36") },
-                        shape = RoundedCornerShape(14.dp),
+                        placeholder = {
+                            Text(
+                                text = "Cari surat atau nomor, mis. Yasin, 36",
+                                color = MaterialTheme.colorScheme.onSurfaceVariant,
+                            )
+                        },
+                        shape = RoundedCornerShape(12.dp),
+                        colors = OutlinedTextFieldDefaults.colors(
+                            unfocusedBorderColor = MaterialTheme.colorScheme.outlineVariant,
+                            unfocusedContainerColor = MaterialTheme.colorScheme.surfaceContainerLowest,
+                            focusedContainerColor = MaterialTheme.colorScheme.surfaceContainerLowest,
+                        ),
                     )
                 }
 
                 item(key = "filters") {
                     Row(
-                        modifier = Modifier.padding(horizontal = 16.dp, vertical = 4.dp),
+                        modifier = Modifier.padding(horizontal = 16.dp, vertical = 6.dp),
                         horizontalArrangement = Arrangement.spacedBy(8.dp),
                     ) {
-                        listOf(null to "Semua (114)", "Mekah" to "Makkiyah", "Madinah" to "Madaniyah").forEach { (key, label) ->
-                            val selected = state.tempatFilter == key
+                        listOf(
+                            null to "Semua",
+                            "Mekah" to "Makkiyah",
+                            "Madinah" to "Madaniyah",
+                        ).forEach { (key, label) ->
                             FilterChip(
-                                selected = selected,
+                                selected = state.tempatFilter == key,
                                 onClick = { onTempatFilterChange(key) },
-                                leadingIcon = if (selected) {
-                                    {
-                                        Icon(
-                                            imageVector = Icons.Filled.Check,
-                                            contentDescription = null,
-                                            modifier = Modifier.size(16.dp),
-                                        )
-                                    }
-                                } else {
-                                    null
-                                },
                                 label = { Text(label) },
                             )
                         }
@@ -247,30 +247,43 @@ fun QuranSurahListScreen(
                         Surface(
                             modifier = Modifier
                                 .fillMaxWidth()
-                                .padding(24.dp),
-                            color = MaterialTheme.colorScheme.surfaceVariant,
-                            shape = RoundedCornerShape(16.dp),
+                                .padding(horizontal = 16.dp, vertical = 12.dp),
+                            color = MaterialTheme.colorScheme.surfaceContainerLow,
+                            shape = RoundedCornerShape(14.dp),
+                            border = BorderStroke(1.dp, MaterialTheme.colorScheme.outlineVariant.copy(alpha = 0.65f)),
                         ) {
-                            Text(
-                                text = "Tidak ada surat yang cocok dengan \"${state.query}\".",
-                                style = MaterialTheme.typography.bodyMedium,
-                                textAlign = TextAlign.Center,
+                            Column(
                                 modifier = Modifier.padding(24.dp),
-                            )
+                                horizontalAlignment = Alignment.CenterHorizontally,
+                            ) {
+                                Text(
+                                    text = "Tidak ada surat yang cocok dengan \"${state.query}\".",
+                                    style = MaterialTheme.typography.bodyMedium,
+                                    textAlign = TextAlign.Center,
+                                )
+                                if (state.query.isNotBlank()) {
+                                    Spacer(Modifier.height(12.dp))
+                                    OutlinedButton(onClick = { onQueryChange("") }) {
+                                        Text("Hapus pencarian")
+                                    }
+                                }
+                            }
                         }
                     }
                 }
 
-                items(state.surahs, key = { it.nomor }) { surah ->
+                itemsIndexed(state.surahs, key = { _, it -> it.nomor }) { index, surah ->
                     SurahRow(
                         surah = surah,
                         onClick = { onOpenSurah(surah.nomor) },
                     )
-                    HorizontalDivider(
-                        modifier = Modifier.padding(start = 72.dp, end = 16.dp),
-                        thickness = 0.5.dp,
-                        color = MaterialTheme.colorScheme.surfaceVariant,
-                    )
+                    if (index < state.surahs.lastIndex) {
+                        HorizontalDivider(
+                            modifier = Modifier.padding(start = 68.dp, end = 16.dp),
+                            thickness = 0.5.dp,
+                            color = MaterialTheme.colorScheme.outlineVariant.copy(alpha = 0.55f),
+                        )
+                    }
                 }
             }
         }
@@ -294,16 +307,17 @@ private fun SurahRow(
         horizontalArrangement = Arrangement.spacedBy(14.dp),
     ) {
         Surface(
-            shape = RoundedCornerShape(12.dp),
-            color = MaterialTheme.colorScheme.primaryContainer,
-            modifier = Modifier.size(42.dp),
+            shape = RoundedCornerShape(10.dp),
+            color = MaterialTheme.colorScheme.surfaceContainerLow,
+            border = BorderStroke(1.dp, MaterialTheme.colorScheme.outlineVariant.copy(alpha = 0.7f)),
+            modifier = Modifier.size(38.dp),
         ) {
             Box(contentAlignment = Alignment.Center) {
                 Text(
                     text = "${surah.nomor}",
-                    style = MaterialTheme.typography.titleSmall,
-                    fontWeight = FontWeight.Bold,
-                    color = MaterialTheme.colorScheme.onPrimaryContainer,
+                    style = MaterialTheme.typography.labelLarge,
+                    fontWeight = FontWeight.SemiBold,
+                    color = MaterialTheme.colorScheme.primary,
                 )
             }
         }
@@ -311,14 +325,13 @@ private fun SurahRow(
         Column(Modifier.weight(1f)) {
             Text(
                 text = surah.namaLatin,
-                style = MaterialTheme.typography.titleMedium.copy(textDirection = TextDirection.Ltr),
-                fontWeight = FontWeight.SemiBold,
+                style = MaterialTheme.typography.titleSmall.copy(textDirection = TextDirection.Ltr),
                 maxLines = 1,
                 overflow = TextOverflow.Ellipsis,
             )
             Spacer(Modifier.height(2.dp))
             Text(
-                text = "${surah.arti} • ${surah.tempatTurun} • ${surah.jumlahAyat} Ayat",
+                text = "${surah.arti} • ${surah.jumlahAyat} ayat",
                 style = MaterialTheme.typography.bodySmall,
                 color = MaterialTheme.colorScheme.onSurfaceVariant,
                 maxLines = 1,
@@ -328,9 +341,9 @@ private fun SurahRow(
 
         Text(
             text = surah.nama,
-            style = arabicTextStyle(22f).copy(textDirection = TextDirection.Rtl),
+            style = arabicTextStyle(21f).copy(textDirection = TextDirection.Rtl),
             color = MaterialTheme.colorScheme.primary,
-            fontWeight = FontWeight.SemiBold,
+            fontWeight = FontWeight.Medium,
             textAlign = TextAlign.Right,
         )
     }

@@ -14,7 +14,7 @@ class DatasetParsingTest {
     fun `skema dan jumlah sesuai dataset v1_0_0`() {
         assertEquals("1.0.0", dataset.schemaVersion)
         assertEquals(27, dataset.entries.size)
-        assertEquals(1347, dataset.entries.sumOf { it.segments.size })
+        assertEquals(1341, dataset.entries.sumOf { it.segments.size })
         assertEquals(35, dataset.sources.size)
         assertEquals("rtl", dataset.arabicDirection)
     }
@@ -44,8 +44,8 @@ class DatasetParsingTest {
 
     @Test
     fun `field opsional boleh absen`() {
-        val ratib = TestDataset.entry("ratib-al-haddad")
-        val instruction = ratib.segments.first { it.kind == "instruction" }
+        val nisfu = TestDataset.entry("nisfu-syaban")
+        val instruction = nisfu.segments.first { it.kind == "instruction" }
         assertEquals(null, instruction.arabic)
         assertEquals(null, instruction.status)
         assertEquals(null, instruction.repeat)

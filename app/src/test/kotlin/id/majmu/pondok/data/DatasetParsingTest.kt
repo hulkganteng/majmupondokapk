@@ -13,9 +13,9 @@ class DatasetParsingTest {
     @Test
     fun `skema dan jumlah sesuai dataset v1_0_0`() {
         assertEquals("1.0.0", dataset.schemaVersion)
-        assertEquals(27, dataset.entries.size)
-        assertEquals(1341, dataset.entries.sumOf { it.segments.size })
-        assertEquals(35, dataset.sources.size)
+        assertEquals(28, dataset.entries.size)
+        assertEquals(1368, dataset.entries.sumOf { it.segments.size })
+        assertEquals(36, dataset.sources.size)
         assertEquals("rtl", dataset.arabicDirection)
     }
 
@@ -90,7 +90,7 @@ class DatasetParsingTest {
                 "al-munfarijah", "qasidah-burdah",
                 "ratib-al-haddad", "sayyidul-istighfar", "salat-jenazah", "yasin",
                 "amaliyah-pondok", "asmaul-husna", "shalawat", "tahlil", "akhir-tahun",
-                "awal-tahun", "doa-burdah", "asyura", "doa-mayit", "nisfu-syaban",
+                "awal-tahun", "doa-burdah", "asyura", "doa-mayit", "nisfu-syaban", "istighotsah",
             ),
             dataset.entries.map { it.id },
         )

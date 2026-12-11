@@ -13,7 +13,7 @@ class ReleasePolicyTest {
 
     @Test
     fun `build internal menampilkan semua entri`() {
-        assertEquals(27, ReleasePolicy.INTERNAL.filter(dataset).size)
+        assertEquals(28, ReleasePolicy.INTERNAL.filter(dataset).size)
         assertTrue(ReleasePolicy.INTERNAL.allows(dataset.schemaVersion, "yasin"))
         assertTrue(ReleasePolicy.INTERNAL.allows("versi-lain", "apa-saja"))
     }

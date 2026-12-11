@@ -53,6 +53,13 @@ class SearchTest {
     }
 
     @Test
+    fun `alias istighosah menemukan istighotsah`() {
+        assertTrue("istighotsah" in ids("istighosah"))
+        assertTrue("istighotsah" in ids("istighotsah"))
+        assertEquals("Istighotsah", entries.first { it.id == "istighotsah" }.titleId)
+    }
+
+    @Test
     fun `pencarian tidak menyentuh isi teks Arab`() {
         // Cari potongan Arab tidak menemukan entri: pencarian hanya judul dan alias.
         assertTrue(ids("اللهم").isEmpty())

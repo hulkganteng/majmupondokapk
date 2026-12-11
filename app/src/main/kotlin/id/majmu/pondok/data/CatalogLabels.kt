@@ -41,6 +41,7 @@ object CatalogLabels {
         "salat-jenazah" to listOf("sholat jenazah", "jenazah"),
         "doa-mayit" to listOf("doa mayit", "doa untuk mayit"),
         "tahlil" to listOf("tahlilan"),
+        "istighotsah" to listOf("istighosah", "istighasah", "istighatsah", "romli tamim", "kh romli tamim"),
         "asyura" to listOf("asyuro", "ashyura"),
         "akhir-tahun" to listOf("doa akhir tahun"),
         "awal-tahun" to listOf("doa awal tahun"),

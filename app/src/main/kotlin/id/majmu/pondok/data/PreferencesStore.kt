@@ -19,6 +19,7 @@ data class ReadingPosition(
 
 data class UserPreferences(
     val favoriteEntryIds: Set<String> = emptySet(),
+    val favoriteQasidahIds: Set<Int> = emptySet(),
     val arabicTextSizeSp: Float = DEFAULT_ARABIC_TEXT_SIZE,
     val lastPosition: ReadingPosition? = null,
 ) {
@@ -35,6 +36,7 @@ class PreferencesStore(private val context: Context) {
 
     private object Keys {
         val favorites = stringSetPreferencesKey("favorite_entry_ids")
+        val qasidahFavorites = stringSetPreferencesKey("favorite_qasidah_ids")
         val arabicTextSize = floatPreferencesKey("arabic_text_size_sp")
         val lastEntryId = stringPreferencesKey("last_entry_id")
         val lastSegmentId = stringPreferencesKey("last_segment_id")
@@ -44,6 +46,9 @@ class PreferencesStore(private val context: Context) {
         val entryId = prefs[Keys.lastEntryId]
         UserPreferences(
             favoriteEntryIds = prefs[Keys.favorites].orEmpty(),
+            favoriteQasidahIds = prefs[Keys.qasidahFavorites].orEmpty()
+                .mapNotNull { it.toIntOrNull() }
+                .toSet(),
             arabicTextSizeSp = prefs[Keys.arabicTextSize]
                 ?.coerceIn(UserPreferences.MIN_ARABIC_TEXT_SIZE, UserPreferences.MAX_ARABIC_TEXT_SIZE)
                 ?: UserPreferences.DEFAULT_ARABIC_TEXT_SIZE,
@@ -55,6 +60,14 @@ class PreferencesStore(private val context: Context) {
         context.preferencesDataStore.edit { prefs ->
             val current = prefs[Keys.favorites].orEmpty()
             prefs[Keys.favorites] = if (entryId in current) current - entryId else current + entryId
+        }
+    }
+
+    suspend fun toggleQasidahFavorite(qasidahId: Int) {
+        val key = qasidahId.toString()
+        context.preferencesDataStore.edit { prefs ->
+            val current = prefs[Keys.qasidahFavorites].orEmpty()
+            prefs[Keys.qasidahFavorites] = if (key in current) current - key else current + key
         }
     }
 

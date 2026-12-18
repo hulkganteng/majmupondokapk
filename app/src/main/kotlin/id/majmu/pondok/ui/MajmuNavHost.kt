@@ -9,6 +9,8 @@ import androidx.navigation.compose.rememberNavController
 import androidx.navigation.navArgument
 import id.majmu.pondok.AppContainer
 import id.majmu.pondok.ui.home.HomeRoute
+import id.majmu.pondok.ui.qasidah.QasidahListRoute
+import id.majmu.pondok.ui.qasidah.QasidahReaderRoute
 import id.majmu.pondok.ui.quran.QuranReaderRoute
 import id.majmu.pondok.ui.quran.QuranSurahListRoute
 import id.majmu.pondok.ui.reader.ReaderRoute
@@ -18,15 +20,20 @@ object Routes {
     const val READER = "reader/{entryId}?segmentId={segmentId}"
     const val QURAN_LIST = "quran"
     const val QURAN_READER = "quran/{nomor}"
+    const val QASIDAH_LIST = "qasidah"
+    const val QASIDAH_READER = "qasidah/{qasidahId}"
     const val ARG_ENTRY = "entryId"
     const val ARG_SEGMENT = "segmentId"
     const val ARG_SURAH_NOMOR = "nomor"
+    const val ARG_QASIDAH_ID = "qasidahId"
 
     fun reader(entryId: String, segmentId: String? = null): String =
         "reader/${java.net.URLEncoder.encode(entryId, "UTF-8")}?segmentId=" +
             java.net.URLEncoder.encode(segmentId.orEmpty(), "UTF-8")
 
     fun quranReader(nomor: Int): String = "quran/$nomor"
+
+    fun qasidahReader(qasidahId: Int): String = "qasidah/$qasidahId"
 }
 
 @Composable
@@ -53,6 +60,36 @@ fun MajmuNavHost(
                 },
                 onOpenQuran = {
                     navController.navigate(Routes.QURAN_LIST)
+                },
+                onOpenQasidah = {
+                    navController.navigate(Routes.QASIDAH_LIST)
+                },
+            )
+        }
+
+        composable(Routes.QASIDAH_LIST) {
+            QasidahListRoute(
+                container = container,
+                onBack = { navController.popBackStack() },
+                onOpenQasidah = { qasidahId ->
+                    navController.navigate(Routes.qasidahReader(qasidahId))
+                },
+            )
+        }
+
+        composable(
+            route = Routes.QASIDAH_READER,
+            arguments = listOf(navArgument(Routes.ARG_QASIDAH_ID) { type = NavType.IntType }),
+        ) { backStackEntry ->
+            val qasidahId = backStackEntry.arguments?.getInt(Routes.ARG_QASIDAH_ID) ?: 1
+            QasidahReaderRoute(
+                container = container,
+                qasidahId = qasidahId,
+                onBack = { navController.popBackStack() },
+                onNavigateQasidah = { nextId ->
+                    navController.navigate(Routes.qasidahReader(nextId)) {
+                        popUpTo(Routes.QASIDAH_LIST)
+                    }
                 },
             )
         }

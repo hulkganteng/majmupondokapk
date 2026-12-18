@@ -5,6 +5,7 @@ import android.content.Context
 import id.majmu.pondok.data.MajmuRepository
 import id.majmu.pondok.data.PreferencesStore
 import id.majmu.pondok.data.ReleasePolicy
+import id.majmu.pondok.data.qasidah.QasidahRepository
 import id.majmu.pondok.data.quran.QuranRepository
 
 class MajmuApplication : Application() {
@@ -36,6 +37,8 @@ class AppContainer(context: Context) {
     val repository: MajmuRepository = MajmuRepository(appContext, releasePolicy)
 
     val quranRepository: QuranRepository = QuranRepository(appContext)
+
+    val qasidahRepository: QasidahRepository = QasidahRepository(appContext)
 
     val preferences: PreferencesStore = PreferencesStore(appContext)
 }

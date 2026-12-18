@@ -154,6 +154,7 @@ fun HomeScreen(
     editionLabel: String,
     onOpenEntry: (entryId: String, segmentId: String?) -> Unit,
     onOpenQuran: () -> Unit,
+    onOpenQasidah: () -> Unit,
 ) {
     val state by viewModel.uiState.collectAsStateWithLifecycle()
     var favoritesOnly by remember { mutableStateOf(false) }
@@ -411,6 +412,7 @@ fun HomeScreen(
                                 CategoryGroupsGrid(
                                     groups = homeGroups,
                                     onOpenQuran = onOpenQuran,
+                                    onOpenQasidah = onOpenQasidah,
                                     onGroupClick = { group ->
                                         if (group.totalEntries == 1) {
                                             val single = group.sections.first().entries.first()
@@ -477,6 +479,7 @@ fun HomeScreen(
 private fun CategoryGroupsGrid(
     groups: List<HomeGroup>,
     onOpenQuran: () -> Unit,
+    onOpenQasidah: () -> Unit,
     onGroupClick: (HomeGroup) -> Unit,
 ) {
     val quranTile = HomeGroup(
@@ -485,7 +488,13 @@ private fun CategoryGroupsGrid(
         iconCategoryKey = "al-quran",
         sections = emptyList(),
     )
-    val allTiles = remember(groups) { listOf(quranTile) + groups }
+    val qasidahTile = HomeGroup(
+        id = "__kumpulan_qasidah__",
+        label = "Kumpulan Qasidah",
+        iconCategoryKey = "qasidah",
+        sections = emptyList(),
+    )
+    val allTiles = remember(groups) { listOf(quranTile, qasidahTile) + groups }
     val rows = remember(allTiles) { allTiles.chunked(GROUP_COLUMNS) }
 
     Column(
@@ -506,15 +515,20 @@ private fun CategoryGroupsGrid(
                 horizontalArrangement = Arrangement.spacedBy(10.dp),
             ) {
                 rowGroups.forEach { group ->
-                    if (group.id == "__quran_30_juz__") {
-                        CategoryTile(
+                    when (group.id) {
+                        "__quran_30_juz__" -> CategoryTile(
                             group = group,
                             subtitle = "114 surat",
                             onClick = onOpenQuran,
                             modifier = Modifier.weight(1f),
                         )
-                    } else {
-                        CategoryTile(
+                        "__kumpulan_qasidah__" -> CategoryTile(
+                            group = group,
+                            subtitle = "459 qasidah",
+                            onClick = onOpenQasidah,
+                            modifier = Modifier.weight(1f),
+                        )
+                        else -> CategoryTile(
                             group = group,
                             subtitle = "${group.totalEntries} bacaan",
                             onClick = { onGroupClick(group) },
@@ -920,6 +934,7 @@ fun HomeRoute(
     editionLabel: String,
     onOpenEntry: (String, String?) -> Unit,
     onOpenQuran: () -> Unit,
+    onOpenQasidah: () -> Unit,
 ) {
     val viewModel: HomeViewModel = viewModel(factory = HomeViewModel.factory(container))
     HomeScreen(
@@ -928,5 +943,6 @@ fun HomeRoute(
         editionLabel = editionLabel,
         onOpenEntry = onOpenEntry,
         onOpenQuran = onOpenQuran,
+        onOpenQasidah = onOpenQasidah,
     )
 }
